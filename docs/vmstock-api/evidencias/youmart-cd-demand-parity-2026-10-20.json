@@ -1,0 +1,252 @@
+{
+  "at": "2026-10-20T19:56:04.777Z",
+  "readOnly": true,
+  "machineId": 51634,
+  "installationId": 147025,
+  "distributionCenterId": 2313,
+  "rows": [
+    {
+      "code": "0039",
+      "name": "Pipoca Mitoka Doce 15G",
+      "expected": {
+        "par": 10,
+        "balance": 2,
+        "available": 110,
+        "quantity": 8
+      },
+      "actual": {
+        "par": 10,
+        "balance": 2,
+        "available": 110,
+        "quantity": 8,
+        "packing": null
+      },
+      "matches": true
+    },
+    {
+      "code": "0121",
+      "name": "Pipoca Mitoka Salgada 25G",
+      "expected": {
+        "par": 10,
+        "balance": 5,
+        "available": 7,
+        "quantity": 5
+      },
+      "actual": {
+        "par": 10,
+        "balance": 5,
+        "available": 7,
+        "quantity": 5,
+        "packing": null
+      },
+      "matches": true
+    },
+    {
+      "code": "0152",
+      "name": "Salg Mittos de Queijo 35G",
+      "expected": {
+        "par": 12,
+        "balance": 4,
+        "available": 11,
+        "quantity": 8
+      },
+      "actual": {
+        "par": 12,
+        "balance": 4,
+        "available": 11,
+        "quantity": 8,
+        "packing": null
+      },
+      "matches": true
+    },
+    {
+      "code": "0176",
+      "name": "Salg Mittos Churrasco 35G",
+      "expected": {
+        "par": 12,
+        "balance": 6,
+        "available": 67,
+        "quantity": 6
+      },
+      "actual": {
+        "par": 12,
+        "balance": 6,
+        "available": 67,
+        "quantity": 6,
+        "packing": null
+      },
+      "matches": true
+    },
+    {
+      "code": "205",
+      "name": "Faca Refeicao Pacote Com 50 Un",
+      "expected": {
+        "par": 6,
+        "balance": 0,
+        "available": 0,
+        "quantity": 0
+      },
+      "actual": {
+        "par": 6,
+        "balance": 0,
+        "available": 0,
+        "quantity": 0,
+        "packing": null
+      },
+      "matches": true
+    },
+    {
+      "code": "350",
+      "name": "Saco de Lixo Ecoforte 50Lt - 10 und",
+      "expected": {
+        "par": 6,
+        "balance": 0,
+        "available": 200,
+        "quantity": 6
+      },
+      "actual": {
+        "par": 6,
+        "balance": 0,
+        "available": 200,
+        "quantity": 6,
+        "packing": null
+      },
+      "matches": true
+    },
+    {
+      "code": "0413",
+      "name": "Leite Condensado Italac Semidesnatado 395g",
+      "expected": {
+        "par": 4,
+        "balance": 0,
+        "available": 0,
+        "quantity": 0
+      },
+      "actual": {
+        "par": 4,
+        "balance": 0,
+        "available": 0,
+        "quantity": 0,
+        "packing": null
+      },
+      "matches": true
+    },
+    {
+      "code": "523",
+      "name": "Cracker Dux Original 110g",
+      "expected": {
+        "par": 4,
+        "balance": 0,
+        "available": 0,
+        "quantity": 0
+      },
+      "actual": {
+        "par": 4,
+        "balance": 0,
+        "available": 0,
+        "quantity": 0,
+        "packing": null
+      },
+      "matches": true
+    },
+    {
+      "code": "0976",
+      "name": "Pipoca Yoki Manteiga De Cinema 100g",
+      "expected": {
+        "par": 4,
+        "balance": 0,
+        "available": 0,
+        "quantity": 0
+      },
+      "actual": {
+        "par": 4,
+        "balance": 0,
+        "available": 0,
+        "quantity": 0,
+        "packing": null
+      },
+      "matches": true
+    },
+    {
+      "code": "1599",
+      "name": "Creme de Leite Italac TP 200g",
+      "expected": {
+        "par": 4,
+        "balance": 0,
+        "available": 36,
+        "quantity": 4
+      },
+      "actual": {
+        "par": 4,
+        "balance": 0,
+        "available": 36,
+        "quantity": 4,
+        "packing": null
+      },
+      "matches": true
+    },
+    {
+      "code": "1739",
+      "name": "Stick Look Cookies & Cream Wafer 55g",
+      "expected": {
+        "par": 4,
+        "balance": 0,
+        "available": 0,
+        "quantity": 0
+      },
+      "actual": {
+        "par": 4,
+        "balance": 0,
+        "available": 0,
+        "quantity": 0,
+        "packing": null
+      },
+      "matches": true
+    },
+    {
+      "code": "1740",
+      "name": "Chocolate Stick Look Wafer 55g",
+      "expected": {
+        "par": 6,
+        "balance": 0,
+        "available": 93,
+        "quantity": 6
+      },
+      "actual": {
+        "par": 6,
+        "balance": 0,
+        "available": 93,
+        "quantity": 6,
+        "packing": null
+      },
+      "matches": true
+    },
+    {
+      "code": "2012a",
+      "expected": {
+        "par": 16,
+        "balance": 0,
+        "available": 72,
+        "quantity": 12
+      },
+      "actual": {
+        "par": 16,
+        "balance": 0,
+        "available": 72,
+        "quantity": 12,
+        "packing": {
+          "id": 2074,
+          "name": "Embalagem com 12",
+          "quantity": 12
+        }
+      },
+      "matches": true,
+      "name": "Barra de Proteína Bold 21/14g Bombom Crocante",
+      "vmCode": "2012",
+      "planogramLocators": [
+        "2012a"
+      ]
+    }
+  ],
+  "lastReadAt": "2026-10-20T19:57:05.214Z"
+}

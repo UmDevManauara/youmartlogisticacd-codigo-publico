@@ -1,0 +1,78 @@
+begin;
+do $$
+declare f jsonb; s uuid; a uuid; dr uuid; st uuid; rt uuid; op uuid; issue uuid:=gen_random_uuid(); cmd uuid:=gen_random_uuid(); other uuid:=gen_random_uuid(); code1 text; code2 text; data jsonb; result jsonb; target uuid:=gen_random_uuid(); ta uuid:=gen_random_uuid(); td uuid:=gen_random_uuid(); ts uuid:=gen_random_uuid(); baseline bigint; caught boolean; original jsonb;
+ d date:=(now() at time zone 'America/Manaus')::date; t timestamptz:=now();
+begin
+ select count(*) into baseline from cd_operacoes where not teste;
+ f:=cd_motorista_preparar_teste(gen_random_uuid(),encode(sha256(gen_random_bytes(32)),'hex'),'{"id":"c2deb727-6a55-45f5-a295-30099bb82c1a","storeId":"Youmart CD","name":"Youmart CD"}',d);
+ s:=(f->>'sessionId')::uuid;op:=(f->>'operationId')::uuid;a:=(f#>>'{route,driver,userId}')::uuid;dr:=(f#>>'{route,driver,id}')::uuid;st:=(f#>>'{route,stops,0,id}')::uuid;rt:=(f#>>'{route,stops,0,routeId}')::uuid;code1:=f#>>'{codes,0}';code2:=f#>>'{codes,1}';
+ select dados into original from cd_operacoes where id=op;
+ data:='{"product":"Produto de teste","quantity":1,"photo":"data:image/jpeg;base64,YQ=="}';
+ perform cd_ocorrencia_criar(issue,s,op,a,'avaria',code1,'Embalagem amassada no transporte',data);
+ perform cd_ocorrencia_criar(issue,s,op,a,'avaria',code1,'Embalagem amassada no transporte',data);
+ if (select count(*) from cd_ocorrencias where id=issue)<>1 then raise exception 'Duplicate occurrence';end if;
+ caught:=false;begin perform cd_ocorrencia_criar(issue,s,op,a,'avaria',code1,'Outra descrição para o mesmo evento',data);exception when others then caught:=true;end;if not caught then raise exception 'Idempotency conflict accepted';end if;
+ caught:=false;begin perform cd_ocorrencia_criar(other,gen_random_uuid(),op,a,'avaria',code1,'Tentativa de acesso fora da rota',data);exception when others then caught:=true;end;if not caught then raise exception 'Foreign route accepted';end if;
+ perform cd_motorista_registrar(op,gen_random_uuid(),a,dr,st,rt,d,'load',code1,t,'{}');
+ other:=gen_random_uuid();perform cd_ocorrencia_criar(other,s,op,a,'correcao',code1,'Leitura de coleta feita por engano','{"correction":"load"}');
+ perform cd_ocorrencia_decidir(other,cmd,a,'corrigir','Correção antes da saída',null,code1);
+ perform cd_ocorrencia_decidir(other,cmd,a,'corrigir','Correção antes da saída',null,code1);
+ if (select cardinality(coletadas) from cd_motorista_cargas where operacao_id=op)<>0 then raise exception 'Correction failed';end if;
+ perform cd_motorista_registrar(op,gen_random_uuid(),a,dr,st,rt,d,'load',code1,t,'{}');
+ perform cd_motorista_registrar(op,gen_random_uuid(),a,dr,st,rt,d,'load',code2,t,'{}');
+ caught:=false;begin perform cd_motorista_registrar(op,gen_random_uuid(),a,dr,st,rt,d,'depart','',t,'{}');exception when others then caught:=true;end;if not caught then raise exception 'Damage left without approval';end if;
+ perform cd_ocorrencia_decidir(issue,gen_random_uuid(),a,'autorizar-retorno','Devolver a caixa avariada ao CD',null,'');
+ perform cd_motorista_registrar(op,gen_random_uuid(),a,dr,st,rt,d,'depart','',t,'{}');
+ perform cd_motorista_registrar(op,gen_random_uuid(),a,dr,st,rt,d,'arrival','',t,'{}');
+ caught:=false;begin perform cd_motorista_registrar(op,gen_random_uuid(),a,dr,st,rt,d,'unload',code1,t,'{}');exception when others then caught:=true;end;if not caught then raise exception 'Returned box unloaded';end if;
+ perform cd_motorista_registrar(op,gen_random_uuid(),a,dr,st,rt,d,'unload',code2,t,'{}');
+ perform cd_motorista_registrar(op,gen_random_uuid(),a,dr,st,rt,d,'deliver','',t,'{"exception":false,"distance":0}');
+ perform cd_ocorrencia_decidir(issue,gen_random_uuid(),a,'receber-retorno','Recebimento conferido na chegada ao CD',null,code1);
+ if (select dados from cd_operacoes where id=op)<>original then raise exception 'Original contents changed';end if;
+ result:=cd_rota_resumo(s);
+ if (result->>'caixas_pendentes')::int<>0 then raise exception 'Returned box remained pending: %',result;end if;
+ -- Automatic discrepancy uses the same store-check transaction.
+ update cd_operacoes set etapa='conferindo' where id=op;
+ perform cd_avancar_abastecimento(op,gen_random_uuid(),'occurrence-test', (select revisao from cd_operacoes where id=op),a,'concluir-abastecimento',jsonb_set(original,'{storeCheck}','{"entries":{"teste":1},"checkedBy":"Teste"}'));
+ if not exists(select 1 from cd_ocorrencias where operacao_id=op and tipo='divergencia' and jsonb_array_length(dados->'differences')=1) then raise exception 'No automatic discrepancy';end if;
+ result:=cd_rota_encerrar(s,a,'Rota encerrada; divergência será conciliada pela gestão');
+ if result#>>'{encerramento,status}'<>'pendencias' then raise exception 'Pending route marked complete';end if;
+ -- Fresh full load: authorized transfer requires all labels and preserves VM payload.
+ f:=cd_motorista_preparar_teste(gen_random_uuid(),encode(sha256(gen_random_bytes(32)),'hex'),'{"id":"c2deb727-6a55-45f5-a295-30099bb82c1a","storeId":"Youmart CD","name":"Youmart CD"}',d);
+ s:=(f->>'sessionId')::uuid;op:=(f->>'operationId')::uuid;a:=(f#>>'{route,driver,userId}')::uuid;dr:=(f#>>'{route,driver,id}')::uuid;st:=(f#>>'{route,stops,0,id}')::uuid;rt:=(f#>>'{route,stops,0,routeId}')::uuid;code1:=f#>>'{codes,0}';code2:=f#>>'{codes,1}';
+ select dados into original from cd_operacoes where id=op;
+ -- Local real-route marker, while keeping the fixture itself synthetic and transaction-scoped.
+ update cd_motorista_testes set rota=rota||'{"routeOnly":true}' where id=s;
+ update cd_operacoes set rota_local_sessao=s where id=op;
+ insert into cd_motorista_testes(id,token_hash,gestor_id,ator_id,rota) values(target,encode(sha256(gen_random_bytes(32)),'hex'),a,ta,jsonb_build_object('routeOnly',true,'date',d,'title','Destino teste','driver',jsonb_build_object('id',td,'userId',ta),'stops',jsonb_build_array(jsonb_build_object('id',ts,'routeId',target,'vmLocationIds',jsonb_build_array(-1)))));
+ perform cd_motorista_registrar(op,gen_random_uuid(),a,dr,st,rt,d,'load',code1,t,'{}');
+ perform cd_motorista_registrar(op,gen_random_uuid(),a,dr,st,rt,d,'load',code2,t,'{}');
+ perform cd_motorista_registrar(op,gen_random_uuid(),a,dr,st,rt,d,'depart','',t,'{}');
+ issue:=gen_random_uuid();perform cd_ocorrencia_criar(issue,s,op,a,'transferencia','','Caminhão precisa de substituição','{}');
+ perform cd_ocorrencia_decidir(issue,gen_random_uuid(),a,'autorizar-transferencia','Transferência integral para caminhão de apoio',target,'');
+ perform cd_ocorrencia_decidir(issue,gen_random_uuid(),ta,'receber-transferencia','Etiqueta conferida pelo motorista',target,code1);
+ if (select motorista_id from cd_motorista_cargas where operacao_id=op)<>dr then raise exception 'Custody changed too early';end if;
+ caught:=false;begin perform cd_motorista_registrar(op,gen_random_uuid(),a,dr,st,rt,d,'unload',code1,t,'{}');exception when others then caught:=true;end;if not caught then raise exception 'Source unloaded during transfer';end if;
+ perform cd_ocorrencia_decidir(issue,gen_random_uuid(),ta,'receber-transferencia','Etiqueta conferida pelo motorista',target,code2);
+ if (select motorista_id from cd_motorista_cargas where operacao_id=op)<>td or (select rota_local_sessao from cd_operacoes where id=op)<>target then raise exception 'Transfer custody not applied';end if;
+ if (select dados from cd_operacoes where id=op)<>original then raise exception 'Transfer changed VM contents';end if;
+ caught:=false;begin perform cd_motorista_registrar(op,gen_random_uuid(),a,dr,st,rt,d,'arrival','',t,'{}');exception when others then caught:=true;end;if not caught then raise exception 'Source still controls transferred cargo';end if;
+ perform cd_motorista_registrar(op,gen_random_uuid(),ta,td,ts,target,d,'arrival','',t,'{}');
+ result:=cd_rota_encerrar(s,a,'Carga totalmente transferida para o caminhão de apoio');
+ if result#>>'{encerramento,status}'<>'concluida' then raise exception 'Transferred source route remained pending: %',result;end if;
+ perform cd_rota_reabrir(s,a,'Reabertura de teste com histórico preservado');
+ if exists(select 1 from cd_rotas_encerramentos where sessao_id=s) or not exists(select 1 from cd_rotas_encerramentos_eventos where sessao_id=s and acao='reaberta') then raise exception 'Route reopening not audited';end if;
+ foreach code1 in array array[f#>>'{codes,0}',f#>>'{codes,1}'] loop
+  issue:=gen_random_uuid();
+  perform cd_ocorrencia_criar(issue,target,op,ta,'retorno',code1,'Loja fechada; retorno autorizado para o CD','{}');
+  perform cd_ocorrencia_decidir(issue,gen_random_uuid(),a,'autorizar-retorno','Receber no CD após tentativa sem sucesso',null,'');
+  perform cd_ocorrencia_decidir(issue,gen_random_uuid(),a,'receber-retorno','Etiqueta conferida no retorno ao CD',null,code1);
+ end loop;
+ if (select etapa from cd_operacoes where id=op)<>'retornado_cd' then raise exception 'All returned cargo did not reach CD state';end if;
+ result:=cd_rota_encerrar(target,ta,'Todas as caixas devolvidas e recebidas pelo CD');
+ if result#>>'{encerramento,status}'<>'concluida' then raise exception 'Returned cargo remained on truck';end if;
+ if (select count(*) from cd_operacoes where not teste)<>baseline then raise exception 'Real operations changed';end if;
+ if has_table_privilege('authenticated','cd_ocorrencias','SELECT') or has_function_privilege('authenticated','cd_ocorrencia_decidir(uuid,uuid,uuid,text,text,uuid,text)','EXECUTE') then raise exception 'Private controls exposed';end if;
+end $$;
+rollback;
+select 'PASS: idempotent occurrences, scoped routes, correction, partial authorized return, discrepancy, closure, full-load transfer and private grants; no real operations changed' as result;

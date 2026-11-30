@@ -1,0 +1,3800 @@
+{
+  "analysis_date": "2026-10-19",
+  "scope": "Análise estática do APK; campos de manifesto não comprovam uso efetivo de cada permissão.",
+  "snapshot_profile": {
+    "arch": "arm64",
+    "dart_version": "3.12.2",
+    "compressed_pointers": true
+  },
+  "tool": "AOTopsy v1.6.0; o perfil de versão é uma identificação da ferramenta, não garantia do SDK exato.",
+  "artifacts": [
+    {
+      "name": "vmstock-1.3.2.apk",
+      "sha256": "3dfce981619046a1d8d9111e8231fc302a95663d8a88cdf5562083bf0cd60a8d"
+    },
+    {
+      "name": "arm64.apk",
+      "sha256": "cb961989c327557dfeeefd47aa48d2ae65a6db843cfeb0b39498d3ed2860871f"
+    },
+    {
+      "name": "libapp.so",
+      "sha256": "d4fbcb3a794ceb474710aa1cb528a71fea2b28551d47a02078deb402bd0df841"
+    }
+  ],
+  "manifest": [
+    {
+      "tag": "manifest",
+      "attributes": {
+        "versionCode": 33,
+        "versionName": "1.3.2",
+        "compileSdkVersion": 36,
+        "compileSdkVersionCodename": "16",
+        "requiredSplitTypes": "base__abi,base__density",
+        "splitTypes": "",
+        "package": "br.com.vertitecnologia.vmpay.stock",
+        "platformBuildVersionCode": 36,
+        "platformBuildVersionName": 16
+      }
+    },
+    {
+      "tag": "uses-sdk",
+      "attributes": {
+        "minSdkVersion": 27,
+        "targetSdkVersion": 36
+      }
+    },
+    {
+      "tag": "uses-permission",
+      "attributes": {
+        "name": "android.permission.BLUETOOTH",
+        "maxSdkVersion": 30
+      }
+    },
+    {
+      "tag": "uses-permission",
+      "attributes": {
+        "name": "android.permission.BLUETOOTH_ADMIN",
+        "maxSdkVersion": 30
+      }
+    },
+    {
+      "tag": "uses-permission",
+      "attributes": {
+        "name": "android.permission.BLUETOOTH_SCAN"
+      }
+    },
+    {
+      "tag": "uses-permission",
+      "attributes": {
+        "name": "android.permission.BLUETOOTH_CONNECT"
+      }
+    },
+    {
+      "tag": "uses-permission",
+      "attributes": {
+        "name": "android.permission.ACCESS_FINE_LOCATION"
+      }
+    },
+    {
+      "tag": "queries",
+      "attributes": {}
+    },
+    {
+      "tag": "intent",
+      "attributes": {}
+    },
+    {
+      "tag": "action",
+      "attributes": {
+        "name": "android.intent.action.PROCESS_TEXT"
+      }
+    },
+    {
+      "tag": "data",
+      "attributes": {
+        "mimeType": "text/plain"
+      }
+    },
+    {
+      "tag": "uses-permission",
+      "attributes": {
+        "name": "android.permission.ACCESS_NETWORK_STATE"
+      }
+    },
+    {
+      "tag": "uses-permission",
+      "attributes": {
+        "name": "android.permission.WRITE_EXTERNAL_STORAGE"
+      }
+    },
+    {
+      "tag": "uses-permission",
+      "attributes": {
+        "name": "android.permission.READ_EXTERNAL_STORAGE"
+      }
+    },
+    {
+      "tag": "uses-permission",
+      "attributes": {
+        "name": "android.permission.CAMERA"
+      }
+    },
+    {
+      "tag": "uses-feature",
+      "attributes": {
+        "name": "android.hardware.camera",
+        "required": false
+      }
+    },
+    {
+      "tag": "uses-permission",
+      "attributes": {
+        "name": "android.permission.POST_NOTIFICATIONS"
+      }
+    },
+    {
+      "tag": "uses-permission",
+      "attributes": {
+        "name": "android.permission.WAKE_LOCK"
+      }
+    },
+    {
+      "tag": "uses-permission",
+      "attributes": {
+        "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+      }
+    },
+    {
+      "tag": "uses-permission",
+      "attributes": {
+        "name": "android.permission.FOREGROUND_SERVICE"
+      }
+    },
+    {
+      "tag": "permission",
+      "attributes": {
+        "name": "br.com.vertitecnologia.vmpay.stock.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        "protectionLevel": 2
+      }
+    },
+    {
+      "tag": "uses-permission",
+      "attributes": {
+        "name": "br.com.vertitecnologia.vmpay.stock.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+      }
+    },
+    {
+      "tag": "uses-permission",
+      "attributes": {
+        "name": "android.permission.INTERNET"
+      }
+    },
+    {
+      "tag": "application",
+      "attributes": {
+        "label": "VMstock",
+        "icon": "0x7f0c0000",
+        "name": "com.pairip.application.Application",
+        "allowBackup": false,
+        "extractNativeLibs": false,
+        "appComponentFactory": "androidx.core.app.CoreComponentFactory"
+      }
+    },
+    {
+      "tag": "activity",
+      "attributes": {
+        "theme": "0x7f0e00a2",
+        "name": "br.com.vertitecnologia.vmpay.stock.MainActivity",
+        "exported": true,
+        "taskAffinity": "",
+        "launchMode": 1,
+        "configChanges": 1073758132,
+        "windowSoftInputMode": 16,
+        "hardwareAccelerated": true
+      }
+    },
+    {
+      "tag": "meta-data",
+      "attributes": {
+        "name": "io.flutter.embedding.android.NormalTheme",
+        "resource": "0x7f0e00a3"
+      }
+    },
+    {
+      "tag": "intent-filter",
+      "attributes": {}
+    },
+    {
+      "tag": "action",
+      "attributes": {
+        "name": "android.intent.action.MAIN"
+      }
+    },
+    {
+      "tag": "category",
+      "attributes": {
+        "name": "android.intent.category.LAUNCHER"
+      }
+    },
+    {
+      "tag": "meta-data",
+      "attributes": {
+        "name": "flutterEmbedding",
+        "value": 2
+      }
+    },
+    {
+      "tag": "provider",
+      "attributes": {
+        "name": "io.flutter.plugins.imagepicker.ImagePickerFileProvider",
+        "exported": false,
+        "authorities": "br.com.vertitecnologia.vmpay.stock.flutter.image_provider",
+        "grantUriPermissions": true
+      }
+    },
+    {
+      "tag": "meta-data",
+      "attributes": {
+        "name": "android.support.FILE_PROVIDER_PATHS",
+        "resource": "0x7f100001"
+      }
+    },
+    {
+      "tag": "service",
+      "attributes": {
+        "name": "com.google.android.gms.metadata.ModuleDependencies",
+        "enabled": false,
+        "exported": false
+      }
+    },
+    {
+      "tag": "intent-filter",
+      "attributes": {}
+    },
+    {
+      "tag": "action",
+      "attributes": {
+        "name": "com.google.android.gms.metadata.MODULE_DEPENDENCIES"
+      }
+    },
+    {
+      "tag": "meta-data",
+      "attributes": {
+        "name": "photopicker_activity:0:required",
+        "value": ""
+      }
+    },
+    {
+      "tag": "provider",
+      "attributes": {
+        "name": "com.crazecoder.openfile.FileProvider",
+        "exported": false,
+        "authorities": "br.com.vertitecnologia.vmpay.stock.fileProvider.com.crazecoder.openfile",
+        "grantUriPermissions": true,
+        "requestLegacyExternalStorage": true
+      }
+    },
+    {
+      "tag": "meta-data",
+      "attributes": {
+        "name": "android.support.FILE_PROVIDER_PATHS",
+        "resource": "0x7f100000"
+      }
+    },
+    {
+      "tag": "provider",
+      "attributes": {
+        "name": "dev.fluttercommunity.plus.share.ShareFileProvider",
+        "exported": false,
+        "authorities": "br.com.vertitecnologia.vmpay.stock.flutter.share_provider",
+        "grantUriPermissions": true
+      }
+    },
+    {
+      "tag": "meta-data",
+      "attributes": {
+        "name": "android.support.FILE_PROVIDER_PATHS",
+        "resource": "0x7f100002"
+      }
+    },
+    {
+      "tag": "receiver",
+      "attributes": {
+        "name": "dev.fluttercommunity.plus.share.SharePlusPendingIntent",
+        "exported": false
+      }
+    },
+    {
+      "tag": "intent-filter",
+      "attributes": {}
+    },
+    {
+      "tag": "action",
+      "attributes": {
+        "name": "EXTRA_CHOSEN_COMPONENT"
+      }
+    },
+    {
+      "tag": "activity",
+      "attributes": {
+        "theme": "0x1030007",
+        "name": "io.flutter.plugins.urllauncher.WebViewActivity",
+        "exported": false
+      }
+    },
+    {
+      "tag": "service",
+      "attributes": {
+        "name": "androidx.camera.core.impl.MetadataHolderService",
+        "enabled": false,
+        "exported": false
+      }
+    },
+    {
+      "tag": "meta-data",
+      "attributes": {
+        "name": "androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER",
+        "value": "androidx.camera.camera2.Camera2Config$DefaultProvider"
+      }
+    },
+    {
+      "tag": "service",
+      "attributes": {
+        "name": "com.google.mlkit.common.internal.MlKitComponentDiscoveryService",
+        "exported": false,
+        "directBootAware": true
+      }
+    },
+    {
+      "tag": "meta-data",
+      "attributes": {
+        "name": "com.google.firebase.components:com.google.mlkit.vision.barcode.internal.BarcodeRegistrar",
+        "value": "com.google.firebase.components.ComponentRegistrar"
+      }
+    },
+    {
+      "tag": "meta-data",
+      "attributes": {
+        "name": "com.google.firebase.components:com.google.mlkit.vision.common.internal.VisionCommonRegistrar",
+        "value": "com.google.firebase.components.ComponentRegistrar"
+      }
+    },
+    {
+      "tag": "meta-data",
+      "attributes": {
+        "name": "com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar",
+        "value": "com.google.firebase.components.ComponentRegistrar"
+      }
+    },
+    {
+      "tag": "provider",
+      "attributes": {
+        "name": "com.google.mlkit.common.internal.MlKitInitProvider",
+        "exported": false,
+        "authorities": "br.com.vertitecnologia.vmpay.stock.mlkitinitprovider",
+        "initOrder": 99
+      }
+    },
+    {
+      "tag": "activity",
+      "attributes": {
+        "theme": "0x1030010",
+        "name": "com.google.android.gms.common.api.GoogleApiActivity",
+        "exported": false
+      }
+    },
+    {
+      "tag": "meta-data",
+      "attributes": {
+        "name": "com.google.android.gms.version",
+        "value": "0x7f090004"
+      }
+    },
+    {
+      "tag": "provider",
+      "attributes": {
+        "name": "androidx.startup.InitializationProvider",
+        "exported": false,
+        "authorities": "br.com.vertitecnologia.vmpay.stock.androidx-startup"
+      }
+    },
+    {
+      "tag": "meta-data",
+      "attributes": {
+        "name": "androidx.work.WorkManagerInitializer",
+        "value": "androidx.startup"
+      }
+    },
+    {
+      "tag": "meta-data",
+      "attributes": {
+        "name": "androidx.emoji2.text.EmojiCompatInitializer",
+        "value": "androidx.startup"
+      }
+    },
+    {
+      "tag": "meta-data",
+      "attributes": {
+        "name": "androidx.lifecycle.ProcessLifecycleInitializer",
+        "value": "androidx.startup"
+      }
+    },
+    {
+      "tag": "meta-data",
+      "attributes": {
+        "name": "androidx.profileinstaller.ProfileInstallerInitializer",
+        "value": "androidx.startup"
+      }
+    },
+    {
+      "tag": "service",
+      "attributes": {
+        "name": "androidx.work.impl.background.systemalarm.SystemAlarmService",
+        "enabled": "0x7f040003",
+        "exported": false,
+        "directBootAware": false
+      }
+    },
+    {
+      "tag": "service",
+      "attributes": {
+        "name": "androidx.work.impl.background.systemjob.SystemJobService",
+        "permission": "android.permission.BIND_JOB_SERVICE",
+        "enabled": "0x7f040005",
+        "exported": true,
+        "directBootAware": false
+      }
+    },
+    {
+      "tag": "service",
+      "attributes": {
+        "name": "androidx.work.impl.foreground.SystemForegroundService",
+        "enabled": "0x7f040004",
+        "exported": false,
+        "directBootAware": false
+      }
+    },
+    {
+      "tag": "receiver",
+      "attributes": {
+        "name": "androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver",
+        "enabled": true,
+        "exported": false,
+        "directBootAware": false
+      }
+    },
+    {
+      "tag": "receiver",
+      "attributes": {
+        "name": "androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy",
+        "enabled": false,
+        "exported": false,
+        "directBootAware": false
+      }
+    },
+    {
+      "tag": "intent-filter",
+      "attributes": {}
+    },
+    {
+      "tag": "action",
+      "attributes": {
+        "name": "android.intent.action.ACTION_POWER_CONNECTED"
+      }
+    },
+    {
+      "tag": "action",
+      "attributes": {
+        "name": "android.intent.action.ACTION_POWER_DISCONNECTED"
+      }
+    },
+    {
+      "tag": "receiver",
+      "attributes": {
+        "name": "androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy",
+        "enabled": false,
+        "exported": false,
+        "directBootAware": false
+      }
+    },
+    {
+      "tag": "intent-filter",
+      "attributes": {}
+    },
+    {
+      "tag": "action",
+      "attributes": {
+        "name": "android.intent.action.BATTERY_OKAY"
+      }
+    },
+    {
+      "tag": "action",
+      "attributes": {
+        "name": "android.intent.action.BATTERY_LOW"
+      }
+    },
+    {
+      "tag": "receiver",
+      "attributes": {
+        "name": "androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy",
+        "enabled": false,
+        "exported": false,
+        "directBootAware": false
+      }
+    },
+    {
+      "tag": "intent-filter",
+      "attributes": {}
+    },
+    {
+      "tag": "action",
+      "attributes": {
+        "name": "android.intent.action.DEVICE_STORAGE_LOW"
+      }
+    },
+    {
+      "tag": "action",
+      "attributes": {
+        "name": "android.intent.action.DEVICE_STORAGE_OK"
+      }
+    },
+    {
+      "tag": "receiver",
+      "attributes": {
+        "name": "androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy",
+        "enabled": false,
+        "exported": false,
+        "directBootAware": false
+      }
+    },
+    {
+      "tag": "intent-filter",
+      "attributes": {}
+    },
+    {
+      "tag": "action",
+      "attributes": {
+        "name": "android.net.conn.CONNECTIVITY_CHANGE"
+      }
+    },
+    {
+      "tag": "receiver",
+      "attributes": {
+        "name": "androidx.work.impl.background.systemalarm.RescheduleReceiver",
+        "enabled": false,
+        "exported": false,
+        "directBootAware": false
+      }
+    },
+    {
+      "tag": "intent-filter",
+      "attributes": {}
+    },
+    {
+      "tag": "action",
+      "attributes": {
+        "name": "android.intent.action.BOOT_COMPLETED"
+      }
+    },
+    {
+      "tag": "action",
+      "attributes": {
+        "name": "android.intent.action.TIME_SET"
+      }
+    },
+    {
+      "tag": "action",
+      "attributes": {
+        "name": "android.intent.action.TIMEZONE_CHANGED"
+      }
+    },
+    {
+      "tag": "receiver",
+      "attributes": {
+        "name": "androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver",
+        "enabled": "0x7f040003",
+        "exported": false,
+        "directBootAware": false
+      }
+    },
+    {
+      "tag": "intent-filter",
+      "attributes": {}
+    },
+    {
+      "tag": "action",
+      "attributes": {
+        "name": "androidx.work.impl.background.systemalarm.UpdateProxies"
+      }
+    },
+    {
+      "tag": "receiver",
+      "attributes": {
+        "name": "androidx.work.impl.diagnostics.DiagnosticsReceiver",
+        "permission": "android.permission.DUMP",
+        "enabled": true,
+        "exported": true,
+        "directBootAware": false
+      }
+    },
+    {
+      "tag": "intent-filter",
+      "attributes": {}
+    },
+    {
+      "tag": "action",
+      "attributes": {
+        "name": "androidx.work.diagnostics.REQUEST_DIAGNOSTICS"
+      }
+    },
+    {
+      "tag": "uses-library",
+      "attributes": {
+        "name": "androidx.window.extensions",
+        "required": false
+      }
+    },
+    {
+      "tag": "uses-library",
+      "attributes": {
+        "name": "androidx.window.sidecar",
+        "required": false
+      }
+    },
+    {
+      "tag": "service",
+      "attributes": {
+        "name": "androidx.room.MultiInstanceInvalidationService",
+        "exported": false,
+        "directBootAware": true
+      }
+    },
+    {
+      "tag": "receiver",
+      "attributes": {
+        "name": "androidx.profileinstaller.ProfileInstallReceiver",
+        "permission": "android.permission.DUMP",
+        "enabled": true,
+        "exported": true,
+        "directBootAware": false
+      }
+    },
+    {
+      "tag": "intent-filter",
+      "attributes": {}
+    },
+    {
+      "tag": "action",
+      "attributes": {
+        "name": "androidx.profileinstaller.action.INSTALL_PROFILE"
+      }
+    },
+    {
+      "tag": "intent-filter",
+      "attributes": {}
+    },
+    {
+      "tag": "action",
+      "attributes": {
+        "name": "androidx.profileinstaller.action.SKIP_FILE"
+      }
+    },
+    {
+      "tag": "intent-filter",
+      "attributes": {}
+    },
+    {
+      "tag": "action",
+      "attributes": {
+        "name": "androidx.profileinstaller.action.SAVE_PROFILE"
+      }
+    },
+    {
+      "tag": "intent-filter",
+      "attributes": {}
+    },
+    {
+      "tag": "action",
+      "attributes": {
+        "name": "androidx.profileinstaller.action.BENCHMARK_OPERATION"
+      }
+    },
+    {
+      "tag": "service",
+      "attributes": {
+        "name": "com.google.android.datatransport.runtime.backends.TransportBackendDiscovery",
+        "exported": false
+      }
+    },
+    {
+      "tag": "meta-data",
+      "attributes": {
+        "name": "backend:com.google.android.datatransport.cct.CctBackendFactory",
+        "value": "cct"
+      }
+    },
+    {
+      "tag": "service",
+      "attributes": {
+        "name": "com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService",
+        "permission": "android.permission.BIND_JOB_SERVICE",
+        "exported": false
+      }
+    },
+    {
+      "tag": "receiver",
+      "attributes": {
+        "name": "com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver",
+        "exported": false
+      }
+    },
+    {
+      "tag": "activity",
+      "attributes": {
+        "name": "com.pairip.licensecheck.LicenseActivity",
+        "exported": false
+      }
+    },
+    {
+      "tag": "meta-data",
+      "attributes": {
+        "name": "com.android.vending.splits.required",
+        "value": true
+      }
+    },
+    {
+      "tag": "meta-data",
+      "attributes": {
+        "name": "com.android.stamp.source",
+        "value": "https://play.google.com/store"
+      }
+    },
+    {
+      "tag": "meta-data",
+      "attributes": {
+        "name": "com.android.stamp.type",
+        "value": "STAMP_TYPE_DISTRIBUTION_APK"
+      }
+    },
+    {
+      "tag": "meta-data",
+      "attributes": {
+        "name": "com.android.vending.splits",
+        "resource": "0x7f100004"
+      }
+    },
+    {
+      "tag": "meta-data",
+      "attributes": {
+        "name": "com.android.vending.derived.apk.id",
+        "value": 3
+      }
+    },
+    {
+      "tag": "uses-permission",
+      "attributes": {
+        "name": "com.android.vending.CHECK_LICENSE"
+      }
+    }
+  ],
+  "native_libraries": [
+    "lib/arm64-v8a/libapp.so",
+    "lib/arm64-v8a/libbarhopper_v3.so",
+    "lib/arm64-v8a/libdatastore_shared_counter.so",
+    "lib/arm64-v8a/libflutter.so",
+    "lib/arm64-v8a/libimage_processing_util_jni.so",
+    "lib/arm64-v8a/libsurface_util_jni.so"
+  ],
+  "asset_paths": [
+    "assets/flutter_assets/assets/fonts/hurme-geometric-sans-no-three-bold-italic.otf",
+    "assets/flutter_assets/assets/fonts/hurme-geometric-sans-no-three-bold.otf",
+    "assets/flutter_assets/assets/fonts/hurme-geometric-sans-no-three-italic.otf",
+    "assets/flutter_assets/assets/fonts/hurme-geometric-sans-no-three-light-italic.otf",
+    "assets/flutter_assets/assets/fonts/hurme-geometric-sans-no-three-light.otf",
+    "assets/flutter_assets/assets/fonts/hurme-geometric-sans-no-three-semibold-italic.otf",
+    "assets/flutter_assets/assets/fonts/hurme-geometric-sans-no-three-semibold.otf",
+    "assets/flutter_assets/assets/fonts/hurme-geometric-sans-three-regular.otf",
+    "assets/flutter_assets/assets/gifs/help_restock_animation.gif",
+    "assets/flutter_assets/assets/gifs/inst_restock_animation.gif",
+    "assets/flutter_assets/assets/icons/bar_code.svg",
+    "assets/flutter_assets/assets/icons/groceries.svg",
+    "assets/flutter_assets/assets/icons/inSeparation.svg",
+    "assets/flutter_assets/assets/icons/instagram.svg",
+    "assets/flutter_assets/assets/icons/package.svg",
+    "assets/flutter_assets/assets/icons/separation.svg",
+    "assets/flutter_assets/assets/icons/toSeparate.svg",
+    "assets/flutter_assets/assets/icons/vending_machine.svg",
+    "assets/flutter_assets/assets/icons/visit.svg",
+    "assets/flutter_assets/assets/icons/weight.svg",
+    "assets/flutter_assets/assets/icons/whatsapp.svg",
+    "assets/flutter_assets/assets/images/by_nayax_dark.png",
+    "assets/flutter_assets/assets/images/by_nayax_light.png",
+    "assets/flutter_assets/assets/images/primary_logo.png",
+    "assets/flutter_assets/assets/images/restock_incompatible_reader_1.png",
+    "assets/flutter_assets/assets/images/restock_incompatible_reader_2.png"
+  ],
+  "own_library_count": 125,
+  "own_function_name_count": 1641,
+  "own_libraries": [
+    {
+      "url": "package:vmstock/common/app/app.dart",
+      "class_count": 1,
+      "func_count": 2,
+      "functions": [
+        "VMstock.<anonymous closure>",
+        "VMstock.build"
+      ],
+      "classes": [
+        "VMstock"
+      ]
+    },
+    {
+      "url": "package:vmstock/common/app/config.dart",
+      "class_count": 2,
+      "func_count": 2,
+      "functions": [
+        "Profile.fromOrigin",
+        "Profile.init:production"
+      ],
+      "classes": [
+        "Config",
+        "Profile"
+      ]
+    },
+    {
+      "url": "package:vmstock/common/app/foundation.dart",
+      "class_count": 4,
+      "func_count": 4,
+      "functions": [
+        "ErrorType._enumToString@0150898",
+        "Result.get:error",
+        "Result.get:success",
+        "ResultStatus._enumToString@0150898"
+      ],
+      "classes": [
+        "ApiHelper",
+        "ErrorType",
+        "Result",
+        "ResultStatus"
+      ]
+    },
+    {
+      "url": "package:vmstock/common/app/interceptors.dart",
+      "class_count": 1,
+      "func_count": 3,
+      "functions": [
+        "PackageNameInterceptor.get:onRequest",
+        "PackageNameInterceptor.onRequest",
+        "PackageNameInterceptor.onRequest"
+      ],
+      "classes": [
+        "PackageNameInterceptor"
+      ]
+    },
+    {
+      "url": "package:vmstock/common/app/locator.dart",
+      "class_count": 0,
+      "func_count": 29,
+      "functions": [
+        "::.<anonymous closure>",
+        "::.<anonymous closure>",
+        "::.<anonymous closure>",
+        "::.<anonymous closure>",
+        "::.<anonymous closure>",
+        "::.<anonymous closure>",
+        "::.<anonymous closure>",
+        "::.<anonymous closure>",
+        "::.<anonymous closure>",
+        "::.<anonymous closure>",
+        "::.<anonymous closure>",
+        "::.<anonymous closure>",
+        "::.<anonymous closure>",
+        "::.<anonymous closure>",
+        "::.<anonymous closure>",
+        "::.<anonymous closure>",
+        "::.<anonymous closure>",
+        "::.<anonymous closure>",
+        "::.<anonymous closure>",
+        "::.<anonymous closure>",
+        "::.<anonymous closure>",
+        "::.<anonymous closure>",
+        "::.<anonymous closure>",
+        "::.<anonymous closure>",
+        "::.<anonymous closure>",
+        "::.<anonymous closure>",
+        "::.<anonymous closure>",
+        "::.init:locator",
+        "::.setupLocator"
+      ]
+    },
+    {
+      "url": "package:vmstock/common/app/routes/animated_routes.dart",
+      "class_count": 1,
+      "func_count": 3,
+      "functions": [
+        "AnimatedRoute.<anonymous closure>",
+        "AnimatedRoute.<anonymous closure>",
+        "AnimatedRoute.fade"
+      ],
+      "classes": [
+        "AnimatedRoute"
+      ]
+    },
+    {
+      "url": "package:vmstock/common/app/routes/common_routes.dart",
+      "class_count": 1,
+      "func_count": 1,
+      "functions": [
+        "CommonRoutes.onGenerateRoute"
+      ],
+      "classes": [
+        "CommonRoutes"
+      ]
+    },
+    {
+      "url": "package:vmstock/common/app/routes/route_manager.dart",
+      "class_count": 3,
+      "func_count": 9,
+      "functions": [
+        "RouteManager.<anonymous closure>",
+        "RouteManager.onGenerateRoute",
+        "RouteManager.onGenerateRoute",
+        "RouteManager.onUnknownRoute",
+        "RouteManager.onUnknownRoute",
+        "_SchedulesFallback@1503048098.createState",
+        "_SchedulesFallbackState@1503048098.<anonymous closure>",
+        "_SchedulesFallbackState@1503048098.build",
+        "_SchedulesFallbackState@1503048098.initState"
+      ],
+      "classes": [
+        "RouteManager",
+        "_SchedulesFallback@1503048098",
+        "_SchedulesFallbackState@1503048098"
+      ]
+    },
+    {
+      "url": "package:vmstock/common/models/app_mode.dart",
+      "class_count": 3,
+      "func_count": 0,
+      "classes": [
+        "AppMode",
+        "SeparationMode",
+        "VisitorMode"
+      ]
+    },
+    {
+      "url": "package:vmstock/common/repository/common_repository.dart",
+      "class_count": 1,
+      "func_count": 6,
+      "functions": [
+        "CommonRepository.<anonymous closure>",
+        "CommonRepository.CommonRepository.",
+        "CommonRepository.get:config",
+        "CommonRepository.get:webSocketUrl",
+        "CommonRepository.login",
+        "CommonRepository.processSocketChannel"
+      ],
+      "classes": [
+        "CommonRepository"
+      ]
+    },
+    {
+      "url": "package:vmstock/common/screens/bar_code_reader/bar_code_reader_screen.dart",
+      "class_count": 6,
+      "func_count": 32,
+      "functions": [
+        "BarCodeReaderScreen.createState",
+        "BarcodeReaderPath.getClip",
+        "BarcodeReaderPath.shouldReclip",
+        "ScanningLinePainter.paint",
+        "ScanningLinePainter.shouldRepaint",
+        "_BarCodeReaderScreenState@224328632.<anonymous closure>",
+        "_BarCodeReaderScreenState@224328632.<anonymous closure>",
+        "_BarCodeReaderScreenState@224328632.<anonymous closure>",
+        "_BarCodeReaderScreenState@224328632.<anonymous closure>",
+        "_BarCodeReaderScreenState@224328632.<anonymous closure>",
+        "_BarCodeReaderScreenState@224328632.<anonymous closure>",
+        "_BarCodeReaderScreenState@224328632._BarCodeReaderScreenState@224328632.",
+        "_BarCodeReaderScreenState@224328632._onDetect@224328632",
+        "_BarCodeReaderScreenState@224328632._onDetect@224328632",
+        "_BarCodeReaderScreenState@224328632._showManualInputDialog@224328632",
+        "_BarCodeReaderScreenState@224328632.build",
+        "_BarCodeReaderScreenState@224328632.dispose",
+        "_BarCodeReaderScreenState@224328632.initState",
+        "_BarCodeReaderScreenState@224328632.switchCamera",
+        "_BarCodeReaderScreenState@224328632.switchCamera",
+        "_BarCodeReaderScreenState@224328632.toggleFlash",
+        "_BarCodeReaderScreenState@224328632.toggleFlash",
+        "_ManualInputDialog@224328632.createState",
+        "_ManualInputDialogState@224328632.<anonymous closure>",
+        "_ManualInputDialogState@224328632.<anonymous closure>",
+        "_ManualInputDialogState@224328632.<anonymous closure>",
+        "_ManualInputDialogState@224328632._ManualInputDialogState@224328632.",
+        "_ManualInputDialogState@224328632._submit@224328632",
+        "_ManualInputDialogState@224328632._submit@224328632",
+        "_ManualInputDialogState@224328632.build",
+        "_ManualInputDialogState@224328632.dispose",
+        "_ManualInputDialogState@224328632.initState"
+      ],
+      "classes": [
+        "BarCodeReaderScreen",
+        "BarcodeReaderPath",
+        "ScanningLinePainter",
+        "_BarCodeReaderScreenState@224328632",
+        "_ManualInputDialog@224328632",
+        "_ManualInputDialogState@224328632"
+      ]
+    },
+    {
+      "url": "package:vmstock/common/screens/bootstrap/bootstrap.dart",
+      "class_count": 2,
+      "func_count": 5,
+      "functions": [
+        "BootstrapScreen.createState",
+        "_BootstrapScreenState@1539364898.<anonymous closure>",
+        "_BootstrapScreenState@1539364898.<anonymous closure>",
+        "_BootstrapScreenState@1539364898.<anonymous closure>",
+        "_BootstrapScreenState@1539364898.build"
+      ],
+      "classes": [
+        "BootstrapScreen",
+        "_BootstrapScreenState@1539364898"
+      ]
+    },
+    {
+      "url": "package:vmstock/common/screens/bootstrap/bootstrap_viewmodel.dart",
+      "class_count": 1,
+      "func_count": 3,
+      "functions": [
+        "BootstrapViewModel.<anonymous closure>",
+        "BootstrapViewModel.BootstrapViewModel.",
+        "BootstrapViewModel.checkActivation"
+      ],
+      "classes": [
+        "BootstrapViewModel"
+      ]
+    },
+    {
+      "url": "package:vmstock/common/screens/contact/contact_screen.dart",
+      "class_count": 1,
+      "func_count": 8,
+      "functions": [
+        "ContactScreen.<anonymous closure>",
+        "ContactScreen.<anonymous closure>",
+        "ContactScreen.<anonymous closure>",
+        "ContactScreen._buildContactOption@1540420427",
+        "ContactScreen._launchEmail@1540420427",
+        "ContactScreen._launchInstagram@1540420427",
+        "ContactScreen._launchWhatsApp@1540420427",
+        "ContactScreen.build"
+      ],
+      "classes": [
+        "ContactScreen"
+      ]
+    },
+    {
+      "url": "package:vmstock/common/screens/mode_config/mode_config_screen.dart",
+      "class_count": 2,
+      "func_count": 20,
+      "functions": [
+        "ModeConfigScreen.createState",
+        "_ModeConfigScreenState@1541113190.<anonymous closure>",
+        "_ModeConfigScreenState@1541113190.<anonymous closure>",
+        "_ModeConfigScreenState@1541113190.<anonymous closure>",
+        "_ModeConfigScreenState@1541113190.<anonymous closure>",
+        "_ModeConfigScreenState@1541113190.<anonymous closure>",
+        "_ModeConfigScreenState@1541113190.<anonymous closure>",
+        "_ModeConfigScreenState@1541113190.<anonymous closure>",
+        "_ModeConfigScreenState@1541113190.<anonymous closure>",
+        "_ModeConfigScreenState@1541113190.<anonymous closure>",
+        "_ModeConfigScreenState@1541113190._buildInfoContainer@1541113190",
+        "_ModeConfigScreenState@1541113190._buildModeActionButton@1541113190",
+        "_ModeConfigScreenState@1541113190._buildModeCard@1541113190",
+        "_ModeConfigScreenState@1541113190._onModelChanged@1541113190",
+        "_ModeConfigScreenState@1541113190._onModelChanged@1541113190",
+        "_ModeConfigScreenState@1541113190._showDeactivationDialog@1541113190",
+        "_ModeConfigScreenState@1541113190.build",
+        "_ModeConfigScreenState@1541113190.dispose",
+        "_ModeConfigScreenState@1541113190.initState",
+        "_ModeConfigScreenState@1541113190.set:_model@1541113190"
+      ],
+      "classes": [
+        "ModeConfigScreen",
+        "_ModeConfigScreenState@1541113190"
+      ]
+    },
+    {
+      "url": "package:vmstock/common/screens/mode_config/mode_config_viewmodel.dart",
+      "class_count": 1,
+      "func_count": 14,
+      "functions": [
+        "ModeConfigViewModel.<anonymous closure>",
+        "ModeConfigViewModel.ModeConfigViewModel.",
+        "ModeConfigViewModel.changeMode",
+        "ModeConfigViewModel.deactivateMode",
+        "ModeConfigViewModel.get:device",
+        "ModeConfigViewModel.get:isSeparationActive",
+        "ModeConfigViewModel.get:isVisitActive",
+        "ModeConfigViewModel.get:operator",
+        "ModeConfigViewModel.getCurrentModeName",
+        "ModeConfigViewModel.getModeRoute",
+        "ModeConfigViewModel.getModeTextColor",
+        "ModeConfigViewModel.isModeActive",
+        "ModeConfigViewModel.shouldRedirectToActivation",
+        "ModeConfigViewModel.showDropdownMenu"
+      ],
+      "classes": [
+        "ModeConfigViewModel"
+      ]
+    },
+    {
+      "url": "package:vmstock/common/screens/mode_selection_screen/mode_selection_screen.dart",
+      "class_count": 2,
+      "func_count": 5,
+      "functions": [
+        "ModeSelectionScreen.createState",
+        "_ModeSelectionScreenState@1542111291.<anonymous closure>",
+        "_ModeSelectionScreenState@1542111291.<anonymous closure>",
+        "_ModeSelectionScreenState@1542111291.build",
+        "_ModeSelectionScreenState@1542111291.modeSelectionButton"
+      ],
+      "classes": [
+        "ModeSelectionScreen",
+        "_ModeSelectionScreenState@1542111291"
+      ]
+    },
+    {
+      "url": "package:vmstock/common/screens/phone_activation/phone_activation_qrcode_screen.dart",
+      "class_count": 4,
+      "func_count": 8,
+      "functions": [
+        "PhoneActivationQrCodeScreen.createState",
+        "QrCodeHolePath.shouldReclip",
+        "_PhoneActivationQrCodeScreenState@1543397524.<anonymous closure>",
+        "_PhoneActivationQrCodeScreenState@1543397524.<anonymous closure>",
+        "_PhoneActivationQrCodeScreenState@1543397524.<anonymous closure>",
+        "_PhoneActivationQrCodeScreenState@1543397524.<anonymous closure>",
+        "_PhoneActivationQrCodeScreenState@1543397524.<anonymous closure>",
+        "_PhoneActivationQrCodeScreenState@1543397524.build"
+      ],
+      "classes": [
+        "PhoneActivationQrCodeScreen",
+        "QrCodeHolePath",
+        "_PhoneActivationQrCodeScreenState@1543397524",
+        "_QrCodeCornerPainter@1543397524"
+      ]
+    },
+    {
+      "url": "package:vmstock/common/screens/phone_activation/phone_activation_screen.dart",
+      "class_count": 1,
+      "func_count": 3,
+      "functions": [
+        "PhoneActivationScreen.<anonymous closure>",
+        "PhoneActivationScreen.<anonymous closure>",
+        "PhoneActivationScreen.build"
+      ],
+      "classes": [
+        "PhoneActivationScreen"
+      ]
+    },
+    {
+      "url": "package:vmstock/common/screens/phone_activation/phone_activation_viewmodel.dart",
+      "class_count": 1,
+      "func_count": 7,
+      "functions": [
+        "PhoneActivationViewModel.PhoneActivationViewModel.",
+        "PhoneActivationViewModel._handleInvalidQrCode@1512287960",
+        "PhoneActivationViewModel._updateConfigIfNeeded@1512287960",
+        "PhoneActivationViewModel.accessCodeLogin",
+        "PhoneActivationViewModel.getDecodedString",
+        "PhoneActivationViewModel.onQRCodeRead",
+        "PhoneActivationViewModel.showMessage"
+      ],
+      "classes": [
+        "PhoneActivationViewModel"
+      ]
+    },
+    {
+      "url": "package:vmstock/common/screens/phone_activation/widget/code_registration_dialog.dart",
+      "class_count": 1,
+      "func_count": 4,
+      "functions": [
+        "CodeRegistrationDialog.<anonymous closure>",
+        "CodeRegistrationDialog.<anonymous closure>",
+        "CodeRegistrationDialog.CodeRegistrationDialog.",
+        "CodeRegistrationDialog.build"
+      ],
+      "classes": [
+        "CodeRegistrationDialog"
+      ]
+    },
+    {
+      "url": "package:vmstock/common/services/bar_code_service.dart",
+      "class_count": 1,
+      "func_count": 7,
+      "functions": [
+        "BarcodeService.<anonymous closure>",
+        "BarcodeService.<anonymous closure>",
+        "BarcodeService._executeSearch@1513410603",
+        "BarcodeService._executeVisitSearch@1513410603",
+        "BarcodeService._normalize@1513410603",
+        "BarcodeService.findItemByBarcode",
+        "BarcodeService.findVisitItemByBarcode"
+      ],
+      "classes": [
+        "BarcodeService"
+      ]
+    },
+    {
+      "url": "package:vmstock/common/services/connectivity_service.dart",
+      "class_count": 1,
+      "func_count": 6,
+      "functions": [
+        "ConnectivityService.<anonymous closure>",
+        "ConnectivityService.ConnectivityService.",
+        "ConnectivityService.dispose",
+        "ConnectivityService.get:isOffline",
+        "ConnectivityService.get:isOnline",
+        "ConnectivityService.initialize"
+      ],
+      "classes": [
+        "ConnectivityService"
+      ]
+    },
+    {
+      "url": "package:vmstock/common/services/option_headers.dart",
+      "class_count": 0,
+      "func_count": 1,
+      "functions": [
+        "::.getOptionsHeaders"
+      ]
+    },
+    {
+      "url": "package:vmstock/common/services/qr_code_service.dart",
+      "class_count": 1,
+      "func_count": 3,
+      "functions": [
+        "QRCodeService.QRCodeService.",
+        "QRCodeService.getDecodedString",
+        "QRCodeService.isValidQrCode"
+      ],
+      "classes": [
+        "QRCodeService"
+      ]
+    },
+    {
+      "url": "package:vmstock/common/states/foundation.dart",
+      "class_count": 2,
+      "func_count": 6,
+      "functions": [
+        "AppViewModel.AppViewModel.",
+        "AppViewModel.set:processing",
+        "BaseViewModel.BaseViewModel.",
+        "BaseViewModel.dispose",
+        "BaseViewModel.notifyListeners",
+        "BaseViewModel.notifyListeners"
+      ],
+      "classes": [
+        "AppViewModel",
+        "BaseViewModel"
+      ]
+    },
+    {
+      "url": "package:vmstock/common/states/session.dart",
+      "class_count": 1,
+      "func_count": 6,
+      "functions": [
+        "Session.clear",
+        "Session.restoreIfNeeded",
+        "Session.set:device",
+        "Session.set:operator",
+        "Session.set:separationAuthToken",
+        "Session.set:visitorAuthToken"
+      ],
+      "classes": [
+        "Session"
+      ]
+    },
+    {
+      "url": "package:vmstock/common/theme/custom_text_theme.dart",
+      "class_count": 1,
+      "func_count": 2,
+      "functions": [
+        "CustomTextTheme.init:_textStyle@1556083691",
+        "CustomTextTheme.init:instance"
+      ],
+      "classes": [
+        "CustomTextTheme"
+      ]
+    },
+    {
+      "url": "package:vmstock/common/theme/text_extension.dart",
+      "class_count": 0,
+      "func_count": 16,
+      "functions": [
+        "::.TextStyleExtension|get#ascent",
+        "::.TextStyleExtension|get#black",
+        "::.TextStyleExtension|get#bold",
+        "::.TextStyleExtension|get#green600",
+        "::.TextStyleExtension|get#grey200",
+        "::.TextStyleExtension|get#grey400",
+        "::.TextStyleExtension|get#grey500",
+        "::.TextStyleExtension|get#grey600",
+        "::.TextStyleExtension|get#grey700",
+        "::.TextStyleExtension|get#grey800",
+        "::.TextStyleExtension|get#grey900",
+        "::.TextStyleExtension|get#primary",
+        "::.TextStyleExtension|get#red",
+        "::.TextStyleExtension|get#red600",
+        "::.TextStyleExtension|get#semiBold",
+        "::.TextStyleExtension|get#white"
+      ]
+    },
+    {
+      "url": "package:vmstock/common/theme/theme.dart",
+      "class_count": 1,
+      "func_count": 10,
+      "functions": [
+        "AppTheme.<anonymous closure>",
+        "AppTheme.<anonymous closure>",
+        "AppTheme.<anonymous closure>",
+        "AppTheme.<anonymous closure>",
+        "AppTheme.<anonymous closure>",
+        "AppTheme.<anonymous closure>",
+        "AppTheme.<anonymous closure>",
+        "AppTheme.<anonymous closure>",
+        "AppTheme.init:radiusDefault",
+        "AppTheme.init:theme"
+      ],
+      "classes": [
+        "AppTheme"
+      ]
+    },
+    {
+      "url": "package:vmstock/common/utils/image_builder.dart",
+      "class_count": 2,
+      "func_count": 5,
+      "functions": [
+        "CustomNetworkImage.createState",
+        "_CustomNetworkImageState@1557516094.<anonymous closure>",
+        "_CustomNetworkImageState@1557516094.<anonymous closure>",
+        "_CustomNetworkImageState@1557516094._buildPlaceholder@1557516094",
+        "_CustomNetworkImageState@1557516094.build"
+      ],
+      "classes": [
+        "CustomNetworkImage",
+        "_CustomNetworkImageState@1557516094"
+      ]
+    },
+    {
+      "url": "package:vmstock/common/utils/sockets.dart",
+      "class_count": 2,
+      "func_count": 16,
+      "functions": [
+        "SocketProcessor.<anonymous closure>",
+        "SocketProcessor.<anonymous closure>",
+        "SocketProcessor.<anonymous closure>",
+        "SocketProcessor.<anonymous closure>",
+        "SocketProcessor.<anonymous closure>",
+        "SocketProcessor.<anonymous closure>",
+        "SocketProcessor.<anonymous closure>",
+        "SocketProcessor.<anonymous closure>",
+        "SocketProcessor.<anonymous closure>",
+        "SocketProcessor.<anonymous closure>",
+        "SocketProcessor._createSocket@1547430811",
+        "SocketProcessor.process",
+        "SocketProcessorCompleter.complete",
+        "SocketProcessorCompleter.completeError",
+        "SocketProcessorCompleter.get:future",
+        "SocketProcessorCompleter.get:isCompleted"
+      ],
+      "classes": [
+        "SocketProcessor",
+        "SocketProcessorCompleter"
+      ]
+    },
+    {
+      "url": "package:vmstock/common/utils/trigger.dart",
+      "class_count": 2,
+      "func_count": 3,
+      "functions": [
+        "Trigger.createState",
+        "_TriggerState@1549174197.<anonymous closure>",
+        "_TriggerState@1549174197.build"
+      ],
+      "classes": [
+        "Trigger",
+        "_TriggerState@1549174197"
+      ]
+    },
+    {
+      "url": "package:vmstock/common/utils/wait.dart",
+      "class_count": 0,
+      "func_count": 2,
+      "functions": [
+        "::.<anonymous closure>",
+        "::.delay"
+      ]
+    },
+    {
+      "url": "package:vmstock/common/widgets/by_nayax_badge.dart",
+      "class_count": 1,
+      "func_count": 1,
+      "functions": [
+        "ByNayaxBadge.build"
+      ],
+      "classes": [
+        "ByNayaxBadge"
+      ]
+    },
+    {
+      "url": "package:vmstock/common/widgets/custom_container.dart",
+      "class_count": 1,
+      "func_count": 1,
+      "functions": [
+        "CardContainer.build"
+      ],
+      "classes": [
+        "CardContainer"
+      ]
+    },
+    {
+      "url": "package:vmstock/common/widgets/demo_watermark.dart",
+      "class_count": 2,
+      "func_count": 8,
+      "functions": [
+        "DemoWatermark.createState",
+        "_DemoWatermarkState@1505233549.<anonymous closure>",
+        "_DemoWatermarkState@1505233549._onSessionChanged@1505233549",
+        "_DemoWatermarkState@1505233549._onSessionChanged@1505233549",
+        "_DemoWatermarkState@1505233549.build",
+        "_DemoWatermarkState@1505233549.dispose",
+        "_DemoWatermarkState@1505233549.initState",
+        "_DemoWatermarkState@1505233549.set:_session@1505233549"
+      ],
+      "classes": [
+        "DemoWatermark",
+        "_DemoWatermarkState@1505233549"
+      ]
+    },
+    {
+      "url": "package:vmstock/common/widgets/empty_list_view.dart",
+      "class_count": 1,
+      "func_count": 1,
+      "functions": [
+        "EmptyListView.build"
+      ],
+      "classes": [
+        "EmptyListView"
+      ]
+    },
+    {
+      "url": "package:vmstock/common/widgets/hardware_barcode_listener.dart",
+      "class_count": 2,
+      "func_count": 9,
+      "functions": [
+        "HardwareBarcodeListener.createState",
+        "_HardwareBarcodeListenerState@1560366266.<anonymous closure>",
+        "_HardwareBarcodeListenerState@1560366266.<anonymous closure>",
+        "_HardwareBarcodeListenerState@1560366266._HardwareBarcodeListenerState@1560366266.",
+        "_HardwareBarcodeListenerState@1560366266._handleKeyEvent@1560366266",
+        "_HardwareBarcodeListenerState@1560366266._handleKeyEvent@1560366266",
+        "_HardwareBarcodeListenerState@1560366266.build",
+        "_HardwareBarcodeListenerState@1560366266.dispose",
+        "_HardwareBarcodeListenerState@1560366266.initState"
+      ],
+      "classes": [
+        "HardwareBarcodeListener",
+        "_HardwareBarcodeListenerState@1560366266"
+      ]
+    },
+    {
+      "url": "package:vmstock/common/widgets/info_card.dart",
+      "class_count": 2,
+      "func_count": 7,
+      "functions": [
+        "InfoCard.createState",
+        "_InfoCardState@1561456826.<anonymous closure>",
+        "_InfoCardState@1561456826.<anonymous closure>",
+        "_InfoCardState@1561456826._buildContent@1561456826",
+        "_InfoCardState@1561456826._buildInfoItem@1561456826",
+        "_InfoCardState@1561456826.build",
+        "_InfoCardState@1561456826.initState"
+      ],
+      "classes": [
+        "InfoCard",
+        "_InfoCardState@1561456826"
+      ]
+    },
+    {
+      "url": "package:vmstock/common/widgets/loading_screen_lock.dart",
+      "class_count": 1,
+      "func_count": 1,
+      "functions": [
+        "LoadingScreenLock.build"
+      ],
+      "classes": [
+        "LoadingScreenLock"
+      ]
+    },
+    {
+      "url": "package:vmstock/common/widgets/logos.dart",
+      "class_count": 1,
+      "func_count": 2,
+      "functions": [
+        "Logos.Logos.primary",
+        "Logos.build"
+      ],
+      "classes": [
+        "Logos"
+      ]
+    },
+    {
+      "url": "package:vmstock/common/widgets/mode_config_button.dart",
+      "class_count": 1,
+      "func_count": 2,
+      "functions": [
+        "ModeConfigButton.<anonymous closure>",
+        "ModeConfigButton.build"
+      ],
+      "classes": [
+        "ModeConfigButton"
+      ]
+    },
+    {
+      "url": "package:vmstock/common/widgets/mode_title/mode_title.dart",
+      "class_count": 1,
+      "func_count": 4,
+      "functions": [
+        "ModeTitle.<anonymous closure>",
+        "ModeTitle.<anonymous closure>",
+        "ModeTitle.<anonymous closure>",
+        "ModeTitle.build"
+      ],
+      "classes": [
+        "ModeTitle"
+      ]
+    },
+    {
+      "url": "package:vmstock/common/widgets/offline_banner.dart",
+      "class_count": 1,
+      "func_count": 2,
+      "functions": [
+        "OfflineBanner.<anonymous closure>",
+        "OfflineBanner.build"
+      ],
+      "classes": [
+        "OfflineBanner"
+      ]
+    },
+    {
+      "url": "package:vmstock/common/widgets/success_screen.dart",
+      "class_count": 3,
+      "func_count": 7,
+      "functions": [
+        "SuccessScreen.createState",
+        "_CheckmarkPainter@278239270.paint",
+        "_SuccessScreenState@278239270.<anonymous closure>",
+        "_SuccessScreenState@278239270.<anonymous closure>",
+        "_SuccessScreenState@278239270.build",
+        "_SuccessScreenState@278239270.dispose",
+        "_SuccessScreenState@278239270.initState"
+      ],
+      "classes": [
+        "SuccessScreen",
+        "_CheckmarkPainter@278239270",
+        "_SuccessScreenState@278239270"
+      ]
+    },
+    {
+      "url": "package:vmstock/main.dart",
+      "class_count": 0,
+      "func_count": 8,
+      "functions": [
+        "::.<anonymous closure>",
+        "::._configFromPrefs@1506328285",
+        "::.callbackDispatcher",
+        "::.callbackDispatcher",
+        "::.init:global",
+        "::.main",
+        "::.main",
+        "::.setupSystem"
+      ]
+    },
+    {
+      "url": "package:vmstock/separation/models/item.dart",
+      "class_count": 1,
+      "func_count": 7,
+      "functions": [
+        "Item.<anonymous closure>",
+        "Item.capitalizeFirst",
+        "Item.copyWith",
+        "Item.dyn:get:id",
+        "Item.dyn:get:name",
+        "Item.fromJson",
+        "Item.get:separatedByDisplay"
+      ],
+      "classes": [
+        "Item"
+      ]
+    },
+    {
+      "url": "package:vmstock/separation/models/picklist.dart",
+      "class_count": 2,
+      "func_count": 6,
+      "functions": [
+        "PickList.<anonymous closure>",
+        "PickList.dyn:get:id",
+        "PickList.extractRouteNames",
+        "PickList.fromJson",
+        "PickList.getStatus",
+        "PickListStatus._enumToString@0150898"
+      ],
+      "classes": [
+        "PickList",
+        "PickListStatus"
+      ]
+    },
+    {
+      "url": "package:vmstock/separation/repository/separation_repository.dart",
+      "class_count": 1,
+      "func_count": 22,
+      "functions": [
+        "SeparationRepository.<anonymous closure>",
+        "SeparationRepository.<anonymous closure>",
+        "SeparationRepository.<anonymous closure>",
+        "SeparationRepository.<anonymous closure>",
+        "SeparationRepository.<anonymous closure>",
+        "SeparationRepository.<anonymous closure>",
+        "SeparationRepository.<anonymous closure>",
+        "SeparationRepository.<anonymous closure>",
+        "SeparationRepository.<anonymous closure>",
+        "SeparationRepository.<anonymous closure>",
+        "SeparationRepository.<anonymous closure>",
+        "SeparationRepository.SeparationRepository.",
+        "SeparationRepository.deleteListSeparatedItems",
+        "SeparationRepository.deleteSeparatedItem",
+        "SeparationRepository.fetchCurrentPickList",
+        "SeparationRepository.fetchPickListItems",
+        "SeparationRepository.fetchPickLists",
+        "SeparationRepository.finishPickListSeparation",
+        "SeparationRepository.get:config",
+        "SeparationRepository.get:stockUrl",
+        "SeparationRepository.separateItem",
+        "SeparationRepository.startPickListSeparation"
+      ],
+      "classes": [
+        "SeparationRepository"
+      ]
+    },
+    {
+      "url": "package:vmstock/separation/screens/picklist_details/picklist_details.dart",
+      "class_count": 2,
+      "func_count": 6,
+      "functions": [
+        "PickListDetails.createState",
+        "_PickListDetailsState@1570215437.<anonymous closure>",
+        "_PickListDetailsState@1570215437.<anonymous closure>",
+        "_PickListDetailsState@1570215437.<anonymous closure>",
+        "_PickListDetailsState@1570215437.<anonymous closure>",
+        "_PickListDetailsState@1570215437.build"
+      ],
+      "classes": [
+        "PickListDetails",
+        "_PickListDetailsState@1570215437"
+      ]
+    },
+    {
+      "url": "package:vmstock/separation/screens/picklist_details/widgets/itens_list_view.dart",
+      "class_count": 2,
+      "func_count": 6,
+      "functions": [
+        "ItemListView.createState",
+        "_ItemListViewState@1571321651.<anonymous closure>",
+        "_ItemListViewState@1571321651.<anonymous closure>",
+        "_ItemListViewState@1571321651._buildItemRow@1571321651",
+        "_ItemListViewState@1571321651._buildTableHeader@1571321651",
+        "_ItemListViewState@1571321651.build"
+      ],
+      "classes": [
+        "ItemListView",
+        "_ItemListViewState@1571321651"
+      ]
+    },
+    {
+      "url": "package:vmstock/separation/screens/picklist_list/picklist_list_screen.dart",
+      "class_count": 2,
+      "func_count": 11,
+      "functions": [
+        "PickListListScreen.createState",
+        "_PickListListScreenState@1572248125.<anonymous closure>",
+        "_PickListListScreenState@1572248125.<anonymous closure>",
+        "_PickListListScreenState@1572248125.<anonymous closure>",
+        "_PickListListScreenState@1572248125.<anonymous closure>",
+        "_PickListListScreenState@1572248125.<anonymous closure>",
+        "_PickListListScreenState@1572248125.<anonymous closure>",
+        "_PickListListScreenState@1572248125.<anonymous closure>",
+        "_PickListListScreenState@1572248125._PickListListScreenState@1572248125.",
+        "_PickListListScreenState@1572248125._buildLoadingIndicator@1572248125",
+        "_PickListListScreenState@1572248125.build"
+      ],
+      "classes": [
+        "PickListListScreen",
+        "_PickListListScreenState@1572248125"
+      ]
+    },
+    {
+      "url": "package:vmstock/separation/screens/picklist_list/picklist_list_viewmodel.dart",
+      "class_count": 1,
+      "func_count": 32,
+      "functions": [
+        "PickListListViewmodel.<anonymous closure>",
+        "PickListListViewmodel.<anonymous closure>",
+        "PickListListViewmodel.<anonymous closure>",
+        "PickListListViewmodel.<anonymous closure>",
+        "PickListListViewmodel.<anonymous closure>",
+        "PickListListViewmodel.<anonymous closure>",
+        "PickListListViewmodel.<anonymous closure>",
+        "PickListListViewmodel.<anonymous closure>",
+        "PickListListViewmodel.<anonymous closure>",
+        "PickListListViewmodel.<anonymous closure>",
+        "PickListListViewmodel.<anonymous closure>",
+        "PickListListViewmodel.<anonymous closure>",
+        "PickListListViewmodel.<anonymous closure>",
+        "PickListListViewmodel.PickListListViewmodel.",
+        "PickListListViewmodel._applyFilters@1518453415",
+        "PickListListViewmodel._compareItemsByLocation@1518453415",
+        "PickListListViewmodel._compareItemsByLocation@1518453415",
+        "PickListListViewmodel._compareNatural@1518453415",
+        "PickListListViewmodel._handleFetchPickListsError@1518453415",
+        "PickListListViewmodel._sortPickLists@1518453415",
+        "PickListListViewmodel._splitStringIntoParts@1518453415",
+        "PickListListViewmodel.clearDateFilter",
+        "PickListListViewmodel.clearDateFilter",
+        "PickListListViewmodel.clearFilters",
+        "PickListListViewmodel.detailFetchPickListItems",
+        "PickListListViewmodel.fetchPickLists",
+        "PickListListViewmodel.getFilterLists",
+        "PickListListViewmodel.onChangedSearch",
+        "PickListListViewmodel.onChangedSearch",
+        "PickListListViewmodel.toggleSortOrder",
+        "PickListListViewmodel.updateDateRange",
+        "PickListListViewmodel.updateFilter"
+      ],
+      "classes": [
+        "PickListListViewmodel"
+      ]
+    },
+    {
+      "url": "package:vmstock/separation/screens/picklist_list/widgets/expired_session_dialog.dart",
+      "class_count": 1,
+      "func_count": 5,
+      "functions": [
+        "ExpiredSessionDialog.<anonymous closure>",
+        "ExpiredSessionDialog.<anonymous closure>",
+        "ExpiredSessionDialog.<anonymous closure>",
+        "ExpiredSessionDialog.build",
+        "ExpiredSessionDialog.show"
+      ],
+      "classes": [
+        "ExpiredSessionDialog"
+      ]
+    },
+    {
+      "url": "package:vmstock/separation/screens/picklist_list/widgets/filter/date_range_selector.dart",
+      "class_count": 2,
+      "func_count": 12,
+      "functions": [
+        "DateRangeSelector.createState",
+        "_DateRangeSelectorState@1576386791.<anonymous closure>",
+        "_DateRangeSelectorState@1576386791.<anonymous closure>",
+        "_DateRangeSelectorState@1576386791.<anonymous closure>",
+        "_DateRangeSelectorState@1576386791.<anonymous closure>",
+        "_DateRangeSelectorState@1576386791._DateRangeSelectorState@1576386791.",
+        "_DateRangeSelectorState@1576386791._formatDate@1576386791",
+        "_DateRangeSelectorState@1576386791._onDateSelectionChanged@1576386791",
+        "_DateRangeSelectorState@1576386791._onDateSelectionChanged@1576386791",
+        "_DateRangeSelectorState@1576386791._selectDateRange@1576386791",
+        "_DateRangeSelectorState@1576386791.build",
+        "_DateRangeSelectorState@1576386791.dispose"
+      ],
+      "classes": [
+        "DateRangeSelector",
+        "_DateRangeSelectorState@1576386791"
+      ]
+    },
+    {
+      "url": "package:vmstock/separation/screens/picklist_list/widgets/filter/filter_dialog.dart",
+      "class_count": 2,
+      "func_count": 7,
+      "functions": [
+        "FilterDialog.createState",
+        "_FilterDialogState@276506828.<anonymous closure>",
+        "_FilterDialogState@276506828.<anonymous closure>",
+        "_FilterDialogState@276506828.<anonymous closure>",
+        "_FilterDialogState@276506828.build",
+        "_FilterDialogState@276506828.dispose",
+        "_FilterDialogState@276506828.initState"
+      ],
+      "classes": [
+        "FilterDialog",
+        "_FilterDialogState@276506828"
+      ]
+    },
+    {
+      "url": "package:vmstock/separation/screens/picklist_list/widgets/filter/filter_tab.dart",
+      "class_count": 1,
+      "func_count": 9,
+      "functions": [
+        "FilterTab.<anonymous closure>",
+        "FilterTab.<anonymous closure>",
+        "FilterTab.<anonymous closure>",
+        "FilterTab.<anonymous closure>",
+        "FilterTab.<anonymous closure>",
+        "FilterTab.<anonymous closure>",
+        "FilterTab.<anonymous closure>",
+        "FilterTab._buildFilterSection@1577128930",
+        "FilterTab.build"
+      ],
+      "classes": [
+        "FilterTab"
+      ]
+    },
+    {
+      "url": "package:vmstock/separation/screens/picklist_list/widgets/picklist_tab.dart",
+      "class_count": 2,
+      "func_count": 17,
+      "functions": [
+        "PickListTabContent.createState",
+        "_PickListTabContentState@1573038354.<anonymous closure>",
+        "_PickListTabContentState@1573038354.<anonymous closure>",
+        "_PickListTabContentState@1573038354.<anonymous closure>",
+        "_PickListTabContentState@1573038354.<anonymous closure>",
+        "_PickListTabContentState@1573038354.<anonymous closure>",
+        "_PickListTabContentState@1573038354.<anonymous closure>",
+        "_PickListTabContentState@1573038354.<anonymous closure>",
+        "_PickListTabContentState@1573038354.<anonymous closure>",
+        "_PickListTabContentState@1573038354.<anonymous closure>",
+        "_PickListTabContentState@1573038354.<anonymous closure>",
+        "_PickListTabContentState@1573038354.<anonymous closure>",
+        "_PickListTabContentState@1573038354.<anonymous closure>",
+        "_PickListTabContentState@1573038354.<anonymous closure>",
+        "_PickListTabContentState@1573038354._PickListTabContentState@1573038354.",
+        "_PickListTabContentState@1573038354.build",
+        "_PickListTabContentState@1573038354.getCategoryLabelColor"
+      ],
+      "classes": [
+        "PickListTabContent",
+        "_PickListTabContentState@1573038354"
+      ]
+    },
+    {
+      "url": "package:vmstock/separation/screens/separation_report/separation_report.dart",
+      "class_count": 2,
+      "func_count": 11,
+      "functions": [
+        "SeparationReportScreen.createState",
+        "_SeparationReportScreenState@252489560.<anonymous closure>",
+        "_SeparationReportScreenState@252489560.<anonymous closure>",
+        "_SeparationReportScreenState@252489560.<anonymous closure>",
+        "_SeparationReportScreenState@252489560.<anonymous closure>",
+        "_SeparationReportScreenState@252489560.<anonymous closure>",
+        "_SeparationReportScreenState@252489560.<anonymous closure>",
+        "_SeparationReportScreenState@252489560.<anonymous closure>",
+        "_SeparationReportScreenState@252489560._buildItemList@252489560",
+        "_SeparationReportScreenState@252489560._buildLoadingIndicator@252489560",
+        "_SeparationReportScreenState@252489560.build"
+      ],
+      "classes": [
+        "SeparationReportScreen",
+        "_SeparationReportScreenState@252489560"
+      ]
+    },
+    {
+      "url": "package:vmstock/separation/screens/separation_report/widget/separated_items_card.dart",
+      "class_count": 1,
+      "func_count": 3,
+      "functions": [
+        "SeparatedItemsCard.<anonymous closure>",
+        "SeparatedItemsCard.build",
+        "SeparatedItemsCard.getFormattedQuantity"
+      ],
+      "classes": [
+        "SeparatedItemsCard"
+      ]
+    },
+    {
+      "url": "package:vmstock/separation/screens/separation_screen/separation_screen.dart",
+      "class_count": 2,
+      "func_count": 21,
+      "functions": [
+        "SeparationScreen.createState",
+        "_SeparationScreenState@1580099032.<anonymous closure>",
+        "_SeparationScreenState@1580099032.<anonymous closure>",
+        "_SeparationScreenState@1580099032.<anonymous closure>",
+        "_SeparationScreenState@1580099032.<anonymous closure>",
+        "_SeparationScreenState@1580099032.<anonymous closure>",
+        "_SeparationScreenState@1580099032.<anonymous closure>",
+        "_SeparationScreenState@1580099032.<anonymous closure>",
+        "_SeparationScreenState@1580099032.<anonymous closure>",
+        "_SeparationScreenState@1580099032.<anonymous closure>",
+        "_SeparationScreenState@1580099032.<anonymous closure>",
+        "_SeparationScreenState@1580099032.<anonymous closure>",
+        "_SeparationScreenState@1580099032.<anonymous closure>",
+        "_SeparationScreenState@1580099032.<anonymous closure>",
+        "_SeparationScreenState@1580099032._buildAppBar@1580099032",
+        "_SeparationScreenState@1580099032._buildContent@1580099032",
+        "_SeparationScreenState@1580099032._buildFloatingButton@1580099032",
+        "_SeparationScreenState@1580099032._buildLoadingIndicator@1580099032",
+        "_SeparationScreenState@1580099032._buildSocketBanner@1580099032",
+        "_SeparationScreenState@1580099032._handleBackNavigation@1580099032",
+        "_SeparationScreenState@1580099032.build"
+      ],
+      "classes": [
+        "SeparationScreen",
+        "_SeparationScreenState@1580099032"
+      ]
+    },
+    {
+      "url": "package:vmstock/separation/screens/separation_screen/separation_viewmodel.dart",
+      "class_count": 1,
+      "func_count": 79,
+      "functions": [
+        "SeparationViewModel.<anonymous closure>",
+        "SeparationViewModel.<anonymous closure>",
+        "SeparationViewModel.<anonymous closure>",
+        "SeparationViewModel.<anonymous closure>",
+        "SeparationViewModel.<anonymous closure>",
+        "SeparationViewModel.<anonymous closure>",
+        "SeparationViewModel.<anonymous closure>",
+        "SeparationViewModel.<anonymous closure>",
+        "SeparationViewModel.<anonymous closure>",
+        "SeparationViewModel.<anonymous closure>",
+        "SeparationViewModel.<anonymous closure>",
+        "SeparationViewModel.<anonymous closure>",
+        "SeparationViewModel.<anonymous closure>",
+        "SeparationViewModel.<anonymous closure>",
+        "SeparationViewModel.<anonymous closure>",
+        "SeparationViewModel.<anonymous closure>",
+        "SeparationViewModel.<anonymous closure>",
+        "SeparationViewModel.<anonymous closure>",
+        "SeparationViewModel.<anonymous closure>",
+        "SeparationViewModel.<anonymous closure>",
+        "SeparationViewModel.<anonymous closure>",
+        "SeparationViewModel.<anonymous closure>",
+        "SeparationViewModel.<anonymous closure>",
+        "SeparationViewModel.<anonymous closure>",
+        "SeparationViewModel.<anonymous closure>",
+        "SeparationViewModel.<anonymous closure>",
+        "SeparationViewModel.<anonymous closure>",
+        "SeparationViewModel.<anonymous closure>",
+        "SeparationViewModel.<anonymous closure>",
+        "SeparationViewModel.SeparationViewModel.",
+        "SeparationViewModel._compareLocatorsSimilarity@1519283398",
+        "SeparationViewModel._handleItemModeScan@1519283398",
+        "SeparationViewModel._handleListModeScan@1519283398",
+        "SeparationViewModel._handleSocketItemEvent@1519283398",
+        "SeparationViewModel._handleSocketPickListEvent@1519283398",
+        "SeparationViewModel._setupSocketListeners@1519283398",
+        "SeparationViewModel._showInsufficientStockDialog@1519283398",
+        "SeparationViewModel._showScaffoldMessenger@1519283398",
+        "SeparationViewModel._showSnack@1519283398",
+        "SeparationViewModel._showSocketUpdateFeedback@1519283398",
+        "SeparationViewModel._startConnectivityMonitor@1519283398",
+        "SeparationViewModel._updateCounterController@1519283398",
+        "SeparationViewModel._updateLocalItemState@1519283398",
+        "SeparationViewModel.applyCategoryFilter",
+        "SeparationViewModel.applyFilters",
+        "SeparationViewModel.applySorting",
+        "SeparationViewModel.cancelListExceedSeparation",
+        "SeparationViewModel.cancelListSeparation",
+        "SeparationViewModel.cancelSeparation",
+        "SeparationViewModel.checkCompletionState",
+        "SeparationViewModel.clearFilters",
+        "SeparationViewModel.compareNatural",
+        "SeparationViewModel.convertAmount",
+        "SeparationViewModel.didChangeAppLifecycleState",
+        "SeparationViewModel.dispose",
+        "SeparationViewModel.fetchItemsByPickListId",
+        "SeparationViewModel.finishSeparation",
+        "SeparationViewModel.formatQuantityLabel",
+        "SeparationViewModel.get:canFinishSeparation",
+        "SeparationViewModel.get:hasUnsavedChanges",
+        "SeparationViewModel.getDisplayUnit",
+        "SeparationViewModel.getExpectedWeightLabel",
+        "SeparationViewModel.incrementDialogCounter",
+        "SeparationViewModel.init",
+        "SeparationViewModel.initState",
+        "SeparationViewModel.initializeSeparation",
+        "SeparationViewModel.isItemUnlocked",
+        "SeparationViewModel.onBarcodeScanned",
+        "SeparationViewModel.onCameraCapture",
+        "SeparationViewModel.onSearchTextChanged",
+        "SeparationViewModel.onSearchTextChanged",
+        "SeparationViewModel.processRawBarcode",
+        "SeparationViewModel.separateItem",
+        "SeparationViewModel.separateListItem",
+        "SeparationViewModel.set:processingItems",
+        "SeparationViewModel.setCurrentPage",
+        "SeparationViewModel.showItemDetailsDialog",
+        "SeparationViewModel.toggleSeparationMode",
+        "SeparationViewModel.updateSeparatedQuantity"
+      ],
+      "classes": [
+        "SeparationViewModel"
+      ]
+    },
+    {
+      "url": "package:vmstock/separation/screens/separation_screen/widgets/add_items_dialog.dart",
+      "class_count": 2,
+      "func_count": 13,
+      "functions": [
+        "AddItemsDialog.createState",
+        "_AddItemsDialogState@1584471850.<anonymous closure>",
+        "_AddItemsDialogState@1584471850.<anonymous closure>",
+        "_AddItemsDialogState@1584471850.<anonymous closure>",
+        "_AddItemsDialogState@1584471850.<anonymous closure>",
+        "_AddItemsDialogState@1584471850.<anonymous closure>",
+        "_AddItemsDialogState@1584471850.<anonymous closure>",
+        "_AddItemsDialogState@1584471850._buildMiniInfoCol@1584471850",
+        "_AddItemsDialogState@1584471850._buildPackQuantityInfo@1584471850",
+        "_AddItemsDialogState@1584471850._buildUnitQuantityInfo@1584471850",
+        "_AddItemsDialogState@1584471850.build",
+        "_AddItemsDialogState@1584471850.getDisplayUnit",
+        "_AddItemsDialogState@1584471850.getQuantityForBackend"
+      ],
+      "classes": [
+        "AddItemsDialog",
+        "_AddItemsDialogState@1584471850"
+      ]
+    },
+    {
+      "url": "package:vmstock/separation/screens/separation_screen/widgets/change_separation_type_button.dart",
+      "class_count": 1,
+      "func_count": 2,
+      "functions": [
+        "ChangeSeparationTypeButton.<anonymous closure>",
+        "ChangeSeparationTypeButton.build"
+      ],
+      "classes": [
+        "ChangeSeparationTypeButton"
+      ]
+    },
+    {
+      "url": "package:vmstock/separation/screens/separation_screen/widgets/end_separation_dialog.dart",
+      "class_count": 1,
+      "func_count": 3,
+      "functions": [
+        "EndSeparationDialog.<anonymous closure>",
+        "EndSeparationDialog.<anonymous closure>",
+        "EndSeparationDialog.build"
+      ],
+      "classes": [
+        "EndSeparationDialog"
+      ]
+    },
+    {
+      "url": "package:vmstock/separation/screens/separation_screen/widgets/insufficient_stock_dialog.dart",
+      "class_count": 1,
+      "func_count": 5,
+      "functions": [
+        "InsufficientStockDialog.<anonymous closure>",
+        "InsufficientStockDialog.<anonymous closure>",
+        "InsufficientStockDialog.<anonymous closure>",
+        "InsufficientStockDialog.<anonymous closure>",
+        "InsufficientStockDialog.build"
+      ],
+      "classes": [
+        "InsufficientStockDialog"
+      ]
+    },
+    {
+      "url": "package:vmstock/separation/screens/separation_screen/widgets/item_card.dart",
+      "class_count": 1,
+      "func_count": 17,
+      "functions": [
+        "ItemCard.<anonymous closure>",
+        "ItemCard.<anonymous closure>",
+        "ItemCard.<anonymous closure>",
+        "ItemCard.<anonymous closure>",
+        "ItemCard.<anonymous closure>",
+        "ItemCard.<anonymous closure>",
+        "ItemCard._buildBarcodeFooter@1588225637",
+        "ItemCard._buildCounterOrStatus@1588225637",
+        "ItemCard._buildHeader@1588225637",
+        "ItemCard._buildImageSection@1588225637",
+        "ItemCard._buildInfoSection@1588225637",
+        "ItemCard._buildPackQuantityInfo@1588225637",
+        "ItemCard._buildPackingChip@1588225637",
+        "ItemCard._buildUnitQuantityInfo@1588225637",
+        "ItemCard._formatSeparatedString@1588225637",
+        "ItemCard._showCountZeroDialog@1588225637",
+        "ItemCard.build"
+      ],
+      "classes": [
+        "ItemCard"
+      ]
+    },
+    {
+      "url": "package:vmstock/separation/screens/separation_screen/widgets/item_counter.dart",
+      "class_count": 2,
+      "func_count": 10,
+      "functions": [
+        "ItemCounter.createState",
+        "_ItemCounterState@1587116682.<anonymous closure>",
+        "_ItemCounterState@1587116682.<anonymous closure>",
+        "_ItemCounterState@1587116682.<anonymous closure>",
+        "_ItemCounterState@1587116682.<anonymous closure>",
+        "_ItemCounterState@1587116682._updateValue@1587116682",
+        "_ItemCounterState@1587116682.build",
+        "_ItemCounterState@1587116682.didUpdateWidget",
+        "_ItemCounterState@1587116682.dispose",
+        "_ItemCounterState@1587116682.initState"
+      ],
+      "classes": [
+        "ItemCounter",
+        "_ItemCounterState@1587116682"
+      ]
+    },
+    {
+      "url": "package:vmstock/separation/screens/separation_screen/widgets/item_separation.dart",
+      "class_count": 2,
+      "func_count": 15,
+      "functions": [
+        "ItemSeparation.createState",
+        "_ItemSeparationState@1583473759.<anonymous closure>",
+        "_ItemSeparationState@1583473759.<anonymous closure>",
+        "_ItemSeparationState@1583473759.<anonymous closure>",
+        "_ItemSeparationState@1583473759.<anonymous closure>",
+        "_ItemSeparationState@1583473759.<anonymous closure>",
+        "_ItemSeparationState@1583473759.<anonymous closure>",
+        "_ItemSeparationState@1583473759.<anonymous closure>",
+        "_ItemSeparationState@1583473759.<anonymous closure>",
+        "_ItemSeparationState@1583473759.<anonymous closure>",
+        "_ItemSeparationState@1583473759._buildActionButtons@1583473759",
+        "_ItemSeparationState@1583473759._buildLoadingSkeleton@1583473759",
+        "_ItemSeparationState@1583473759._onSeparateButtonPressed@1583473759",
+        "_ItemSeparationState@1583473759.build",
+        "_ItemSeparationState@1583473759.initState"
+      ],
+      "classes": [
+        "ItemSeparation",
+        "_ItemSeparationState@1583473759"
+      ]
+    },
+    {
+      "url": "package:vmstock/separation/screens/separation_screen/widgets/list_separation.dart",
+      "class_count": 2,
+      "func_count": 26,
+      "functions": [
+        "ListSeparation.createState",
+        "_ListSeparationState@277330768.<anonymous closure>",
+        "_ListSeparationState@277330768.<anonymous closure>",
+        "_ListSeparationState@277330768.<anonymous closure>",
+        "_ListSeparationState@277330768.<anonymous closure>",
+        "_ListSeparationState@277330768.<anonymous closure>",
+        "_ListSeparationState@277330768.<anonymous closure>",
+        "_ListSeparationState@277330768.<anonymous closure>",
+        "_ListSeparationState@277330768.<anonymous closure>",
+        "_ListSeparationState@277330768.<anonymous closure>",
+        "_ListSeparationState@277330768.<anonymous closure>",
+        "_ListSeparationState@277330768.<anonymous closure>",
+        "_ListSeparationState@277330768.<anonymous closure>",
+        "_ListSeparationState@277330768.<anonymous closure>",
+        "_ListSeparationState@277330768.<anonymous closure>",
+        "_ListSeparationState@277330768.<anonymous closure>",
+        "_ListSeparationState@277330768._buildEmptyState@277330768",
+        "_ListSeparationState@277330768._buildItemList@277330768",
+        "_ListSeparationState@277330768._buildLoadingList@277330768",
+        "_ListSeparationState@277330768._buildSeparatedTab@277330768",
+        "_ListSeparationState@277330768._buildTab@277330768",
+        "_ListSeparationState@277330768._showFilterBottomSheet@277330768",
+        "_ListSeparationState@277330768._syncSearchController@277330768",
+        "_ListSeparationState@277330768.build",
+        "_ListSeparationState@277330768.dispose",
+        "_ListSeparationState@277330768.initState"
+      ],
+      "classes": [
+        "ListSeparation",
+        "_ListSeparationState@277330768"
+      ]
+    },
+    {
+      "url": "package:vmstock/separation/screens/separation_screen/widgets/list_separation_card.dart",
+      "class_count": 2,
+      "func_count": 8,
+      "functions": [
+        "ListSeparationCard.createState",
+        "_ListSeparationCardState@1589139469.<anonymous closure>",
+        "_ListSeparationCardState@1589139469.<anonymous closure>",
+        "_ListSeparationCardState@1589139469._buildItemCategory@1589139469",
+        "_ListSeparationCardState@1589139469._buildPesoEsperado@1589139469",
+        "_ListSeparationCardState@1589139469._showRemoveDialog@1589139469",
+        "_ListSeparationCardState@1589139469._showRemoveDialog@1589139469",
+        "_ListSeparationCardState@1589139469.build"
+      ],
+      "classes": [
+        "ListSeparationCard",
+        "_ListSeparationCardState@1589139469"
+      ]
+    },
+    {
+      "url": "package:vmstock/separation/screens/separation_screen/widgets/list_separation_filter.dart",
+      "class_count": 1,
+      "func_count": 6,
+      "functions": [
+        "ListSeparationFilter.<anonymous closure>",
+        "ListSeparationFilter.<anonymous closure>",
+        "ListSeparationFilter.<anonymous closure>",
+        "ListSeparationFilter.<anonymous closure>",
+        "ListSeparationFilter.<anonymous closure>",
+        "ListSeparationFilter.build"
+      ],
+      "classes": [
+        "ListSeparationFilter"
+      ]
+    },
+    {
+      "url": "package:vmstock/separation/screens/separation_screen/widgets/remove_item_dialog.dart",
+      "class_count": 1,
+      "func_count": 2,
+      "functions": [
+        "RemoveItemDialog.<anonymous closure>",
+        "RemoveItemDialog.build"
+      ],
+      "classes": [
+        "RemoveItemDialog"
+      ]
+    },
+    {
+      "url": "package:vmstock/separation/separation_routes.dart",
+      "class_count": 1,
+      "func_count": 2,
+      "functions": [
+        "SeparationRoutes.<anonymous closure>",
+        "SeparationRoutes.onGenerateRoute"
+      ],
+      "classes": [
+        "SeparationRoutes"
+      ]
+    },
+    {
+      "url": "package:vmstock/separation/services/barcode_input_service.dart",
+      "class_count": 1,
+      "func_count": 5,
+      "functions": [
+        "BarcodeInputService.BarcodeInputService.",
+        "BarcodeInputService._isDebounced@1520208591",
+        "BarcodeInputService.get:onCodeScanned",
+        "BarcodeInputService.processCameraCapture",
+        "BarcodeInputService.processCode"
+      ],
+      "classes": [
+        "BarcodeInputService"
+      ]
+    },
+    {
+      "url": "package:vmstock/separation/services/separation_error_messages.dart",
+      "class_count": 1,
+      "func_count": 5,
+      "functions": [
+        "SeparationErrorMessages.cancellationFailed",
+        "SeparationErrorMessages.finishFailed",
+        "SeparationErrorMessages.finishFailedWithCode",
+        "SeparationErrorMessages.itemAlreadySeparated",
+        "SeparationErrorMessages.separationFailed"
+      ],
+      "classes": [
+        "SeparationErrorMessages"
+      ]
+    },
+    {
+      "url": "package:vmstock/separation/services/separation_socket_service.dart",
+      "class_count": 2,
+      "func_count": 7,
+      "functions": [
+        "SeparationSocketService.<anonymous closure>",
+        "SeparationSocketService.<anonymous closure>",
+        "SeparationSocketService.SeparationSocketService.",
+        "SeparationSocketService._connect@1521269281",
+        "SeparationSocketService.startListening",
+        "SeparationSocketService.stopListening",
+        "SocketConnectionState._enumToString@0150898"
+      ],
+      "classes": [
+        "SeparationSocketService",
+        "SocketConnectionState"
+      ]
+    },
+    {
+      "url": "package:vmstock/separation/widgets/picklist_card.dart",
+      "class_count": 1,
+      "func_count": 3,
+      "functions": [
+        "::.getButtonIcon",
+        "::.picklistCardInformation",
+        "PickListCard.build"
+      ],
+      "classes": [
+        "PickListCard"
+      ]
+    },
+    {
+      "url": "package:vmstock/separation/widgets/search_filter_row.dart",
+      "class_count": 1,
+      "func_count": 4,
+      "functions": [
+        "SearchFilterRow.<anonymous closure>",
+        "SearchFilterRow.<anonymous closure>",
+        "SearchFilterRow.<anonymous closure>",
+        "SearchFilterRow.build"
+      ],
+      "classes": [
+        "SearchFilterRow"
+      ]
+    },
+    {
+      "url": "package:vmstock/visitor/models/schedules.dart",
+      "class_count": 1,
+      "func_count": 7,
+      "functions": [
+        "Schedule.copyWith",
+        "Schedule.dyn:get:id",
+        "Schedule.dyn:toJson",
+        "Schedule.fromJson",
+        "Schedule.get:dateTime",
+        "Schedule.get:formattedDate",
+        "Schedule.toJson"
+      ],
+      "classes": [
+        "Schedule"
+      ]
+    },
+    {
+      "url": "package:vmstock/visitor/models/visit.dart",
+      "class_count": 11,
+      "func_count": 63,
+      "functions": [
+        "::._dt@1522080651",
+        "CustomValue.CustomValue.fromJson",
+        "CustomValue.copyWith",
+        "CustomValue.dyn:get:name",
+        "CustomValue.dyn:toJson",
+        "CustomValue.toJson",
+        "Installation.<anonymous closure>",
+        "Installation.<anonymous closure>",
+        "Installation.Installation.fromJson",
+        "Installation.dyn:get:id",
+        "Installation.dyn:toJson",
+        "Installation.toJson",
+        "Inventory.Inventory.fromJson",
+        "Inventory.dyn:get:id",
+        "Inventory.dyn:toJson",
+        "Inventory.toJson",
+        "Location.Location.fromJson",
+        "Location.dyn:get:name",
+        "Location.dyn:toJson",
+        "Location.toJson",
+        "Machine.Machine.fromJson",
+        "Machine.dyn:toJson",
+        "Machine.toJson",
+        "PhotoTarget.PhotoTarget.fromJson",
+        "PhotoTarget.copyWith",
+        "PhotoTarget.dyn:get:id",
+        "PhotoTarget.dyn:toJson",
+        "PhotoTarget.toJson",
+        "PickListInfo.PickListInfo.fromJson",
+        "PickListInfo.dyn:toJson",
+        "PickListInfo.toJson",
+        "SupplyCategory.SupplyCategory.fromJson",
+        "SupplyCategory.dyn:get:id",
+        "SupplyCategory.dyn:get:name",
+        "SupplyCategory.dyn:toJson",
+        "SupplyCategory.toJson",
+        "Visit.<anonymous closure>",
+        "Visit.<anonymous closure>",
+        "Visit.<anonymous closure>",
+        "Visit.<anonymous closure>",
+        "Visit.Visit.fromJson",
+        "Visit.copyWith",
+        "Visit.dyn:get:id",
+        "Visit.dyn:toJson",
+        "Visit.get:isRestockApplied",
+        "Visit.get:isRestockCancelled",
+        "Visit.get:isRestockDraft",
+        "Visit.get:isRestockInWarningState",
+        "Visit.get:isRestockWaitingCancellation",
+        "Visit.get:isRestockWaitingConfirmation",
+        "Visit.toJson",
+        "VisitItem.<anonymous closure>",
+        "VisitItem.<anonymous closure>",
+        "VisitItem.<anonymous closure>",
+        "VisitItem.VisitItem.fromJson",
+        "VisitItem._categoryName@1522080651",
+        "VisitItem._toDouble@1522080651",
+        "VisitItem._toInt@1522080651",
+        "VisitItem.copyWith",
+        "VisitItem.dyn:get:id",
+        "VisitItem.dyn:toJson",
+        "VisitItem.toJson",
+        "VisitTasks._enumToString@0150898"
+      ],
+      "classes": [
+        "CustomValue",
+        "Installation",
+        "Inventory",
+        "Location",
+        "Machine",
+        "PhotoTarget",
+        "PickListInfo",
+        "SupplyCategory",
+        "Visit",
+        "VisitItem",
+        "VisitTasks"
+      ]
+    },
+    {
+      "url": "package:vmstock/visitor/repository/visitor_repository.dart",
+      "class_count": 1,
+      "func_count": 16,
+      "functions": [
+        "::.init:_log@1523101906",
+        "VisitorRepository.<anonymous closure>",
+        "VisitorRepository.<anonymous closure>",
+        "VisitorRepository.<anonymous closure>",
+        "VisitorRepository.<anonymous closure>",
+        "VisitorRepository.<anonymous closure>",
+        "VisitorRepository.<anonymous closure>",
+        "VisitorRepository.<anonymous closure>",
+        "VisitorRepository.<anonymous closure>",
+        "VisitorRepository.fetchVisits",
+        "VisitorRepository.get:config",
+        "VisitorRepository.get:visitorUrl",
+        "VisitorRepository.getScheduledVisits",
+        "VisitorRepository.patchVisit",
+        "VisitorRepository.postRestock",
+        "VisitorRepository.postVisitPhoto"
+      ],
+      "classes": [
+        "VisitorRepository"
+      ]
+    },
+    {
+      "url": "package:vmstock/visitor/screens/qr_code_validation/qr_code_validation_screen.dart",
+      "class_count": 4,
+      "func_count": 4,
+      "functions": [
+        "QrCodeHolePath.shouldReclip",
+        "QrCodeValidationScreen.createState",
+        "_QrCodeValidationScreenState@1593372632.<anonymous closure>",
+        "_QrCodeValidationScreenState@1593372632.build"
+      ],
+      "classes": [
+        "QrCodeHolePath",
+        "QrCodeValidationScreen",
+        "_QrCodeCornerPainter@1593372632",
+        "_QrCodeValidationScreenState@1593372632"
+      ]
+    },
+    {
+      "url": "package:vmstock/visitor/screens/schedule_list/schedules_list_screen.dart",
+      "class_count": 2,
+      "func_count": 22,
+      "functions": [
+        "ScheduleListScreen.createState",
+        "_ScheduleListScreenState@225013987.<anonymous closure>",
+        "_ScheduleListScreenState@225013987.<anonymous closure>",
+        "_ScheduleListScreenState@225013987.<anonymous closure>",
+        "_ScheduleListScreenState@225013987.<anonymous closure>",
+        "_ScheduleListScreenState@225013987.<anonymous closure>",
+        "_ScheduleListScreenState@225013987.<anonymous closure>",
+        "_ScheduleListScreenState@225013987.<anonymous closure>",
+        "_ScheduleListScreenState@225013987.<anonymous closure>",
+        "_ScheduleListScreenState@225013987.<anonymous closure>",
+        "_ScheduleListScreenState@225013987.<anonymous closure>",
+        "_ScheduleListScreenState@225013987.<anonymous closure>",
+        "_ScheduleListScreenState@225013987._ScheduleListScreenState@225013987.",
+        "_ScheduleListScreenState@225013987._onDateSelectionChanged@225013987",
+        "_ScheduleListScreenState@225013987._onDateSelectionChanged@225013987",
+        "_ScheduleListScreenState@225013987._showDateRangePickerModal@225013987",
+        "_ScheduleListScreenState@225013987.build",
+        "_ScheduleListScreenState@225013987.buildLoadingIndicator",
+        "_ScheduleListScreenState@225013987.didChangeDependencies",
+        "_ScheduleListScreenState@225013987.didPopNext",
+        "_ScheduleListScreenState@225013987.dispose",
+        "_ScheduleListScreenState@225013987.getDateRangeText"
+      ],
+      "classes": [
+        "ScheduleListScreen",
+        "_ScheduleListScreenState@225013987"
+      ]
+    },
+    {
+      "url": "package:vmstock/visitor/screens/schedule_list/schedules_list_viewmodel.dart",
+      "class_count": 1,
+      "func_count": 21,
+      "functions": [
+        "::.init:_log@1524399919",
+        "SchedulesListViewModel.<anonymous closure>",
+        "SchedulesListViewModel.<anonymous closure>",
+        "SchedulesListViewModel.<anonymous closure>",
+        "SchedulesListViewModel.<anonymous closure>",
+        "SchedulesListViewModel.<anonymous closure>",
+        "SchedulesListViewModel.<anonymous closure>",
+        "SchedulesListViewModel.<anonymous closure>",
+        "SchedulesListViewModel.<anonymous closure>",
+        "SchedulesListViewModel.<anonymous closure>",
+        "SchedulesListViewModel.SchedulesListViewModel.",
+        "SchedulesListViewModel._isCacheForRange@1524399919",
+        "SchedulesListViewModel._isSameDay@1524399919",
+        "SchedulesListViewModel._loadCachedSchedules@1524399919",
+        "SchedulesListViewModel._mergeFinishedCountsFromVisitCache@1524399919",
+        "SchedulesListViewModel._redirectToPicklistIfNeeded@1524399919",
+        "SchedulesListViewModel._saveCachedSchedules@1524399919",
+        "SchedulesListViewModel.dispose",
+        "SchedulesListViewModel.fetchSchedulesForDateRange",
+        "SchedulesListViewModel.filterSchedules",
+        "SchedulesListViewModel.updateSelectedDateRange"
+      ],
+      "classes": [
+        "SchedulesListViewModel"
+      ]
+    },
+    {
+      "url": "package:vmstock/visitor/screens/schedule_list/widgets/schedule_card.dart",
+      "class_count": 1,
+      "func_count": 3,
+      "functions": [
+        "ScheduleCard.<anonymous closure>",
+        "ScheduleCard.<anonymous closure>",
+        "ScheduleCard.build"
+      ],
+      "classes": [
+        "ScheduleCard"
+      ]
+    },
+    {
+      "url": "package:vmstock/visitor/screens/schedule_list/widgets/schedules_list_view.dart",
+      "class_count": 1,
+      "func_count": 6,
+      "functions": [
+        "SchedulesListView.<anonymous closure>",
+        "SchedulesListView.<anonymous closure>",
+        "SchedulesListView.<anonymous closure>",
+        "SchedulesListView.<anonymous closure>",
+        "SchedulesListView.<anonymous closure>",
+        "SchedulesListView.build"
+      ],
+      "classes": [
+        "SchedulesListView"
+      ]
+    },
+    {
+      "url": "package:vmstock/visitor/screens/schedule_list/widgets/search_pick_date.dart",
+      "class_count": 1,
+      "func_count": 4,
+      "functions": [
+        "SearchPickDate.<anonymous closure>",
+        "SearchPickDate.<anonymous closure>",
+        "SearchPickDate.<anonymous closure>",
+        "SearchPickDate.build"
+      ],
+      "classes": [
+        "SearchPickDate"
+      ]
+    },
+    {
+      "url": "package:vmstock/visitor/screens/visit_list/visit_list_screen.dart",
+      "class_count": 2,
+      "func_count": 16,
+      "functions": [
+        "VisitListScreen.createState",
+        "_VisitListScreenState@253180435.<anonymous closure>",
+        "_VisitListScreenState@253180435.<anonymous closure>",
+        "_VisitListScreenState@253180435.<anonymous closure>",
+        "_VisitListScreenState@253180435.<anonymous closure>",
+        "_VisitListScreenState@253180435.<anonymous closure>",
+        "_VisitListScreenState@253180435.<anonymous closure>",
+        "_VisitListScreenState@253180435.<anonymous closure>",
+        "_VisitListScreenState@253180435.<anonymous closure>",
+        "_VisitListScreenState@253180435.<anonymous closure>",
+        "_VisitListScreenState@253180435.build",
+        "_VisitListScreenState@253180435.buildLoadingIndicator",
+        "_VisitListScreenState@253180435.didChangeDependencies",
+        "_VisitListScreenState@253180435.didPopNext",
+        "_VisitListScreenState@253180435.dispose",
+        "_VisitListScreenState@253180435.showFilterModal"
+      ],
+      "classes": [
+        "VisitListScreen",
+        "_VisitListScreenState@253180435"
+      ]
+    },
+    {
+      "url": "package:vmstock/visitor/screens/visit_list/visit_list_viewmodel.dart",
+      "class_count": 1,
+      "func_count": 30,
+      "functions": [
+        "VisitListViewModel.<anonymous closure>",
+        "VisitListViewModel.<anonymous closure>",
+        "VisitListViewModel.<anonymous closure>",
+        "VisitListViewModel.<anonymous closure>",
+        "VisitListViewModel.<anonymous closure>",
+        "VisitListViewModel.<anonymous closure>",
+        "VisitListViewModel.<anonymous closure>",
+        "VisitListViewModel.<anonymous closure>",
+        "VisitListViewModel.<anonymous closure>",
+        "VisitListViewModel.<anonymous closure>",
+        "VisitListViewModel.<anonymous closure>",
+        "VisitListViewModel.VisitListViewModel.",
+        "VisitListViewModel._cacheKey@1525367140",
+        "VisitListViewModel._loadCachedVisits@1525367140",
+        "VisitListViewModel._mergeItems@1525367140",
+        "VisitListViewModel._mergeWithIndividualCaches@1525367140",
+        "VisitListViewModel._onPatchServiceChange@1525367140",
+        "VisitListViewModel._onPatchServiceChange@1525367140",
+        "VisitListViewModel._saveCachedVisits@1525367140",
+        "VisitListViewModel._updateScheduleFinishedCount@1525367140",
+        "VisitListViewModel.applyFilters",
+        "VisitListViewModel.dispose",
+        "VisitListViewModel.extractCategoriesFromVisits",
+        "VisitListViewModel.fetchVisits",
+        "VisitListViewModel.filterVisits",
+        "VisitListViewModel.get:availableStatus",
+        "VisitListViewModel.get:availableTasks",
+        "VisitListViewModel.handleError",
+        "VisitListViewModel.set:scheduleId",
+        "VisitListViewModel.startListeningToPatchService"
+      ],
+      "classes": [
+        "VisitListViewModel"
+      ]
+    },
+    {
+      "url": "package:vmstock/visitor/screens/visit_list/widgets/visit_card/visit_card.dart",
+      "class_count": 8,
+      "func_count": 15,
+      "functions": [
+        "VisitCard.createState",
+        "_TaskChip@1599431972.build",
+        "_VisitCardContent@1599431972.<anonymous closure>",
+        "_VisitCardContent@1599431972.<anonymous closure>",
+        "_VisitCardContent@1599431972.<anonymous closure>",
+        "_VisitCardContent@1599431972.build",
+        "_VisitCardState@1599431972.<anonymous closure>",
+        "_VisitCardState@1599431972.build",
+        "_VisitCardState@1599431972.didUpdateWidget",
+        "_VisitCardState@1599431972.initState",
+        "_VisitDetails@1599431972.build",
+        "_VisitRequirementIcon@1599431972.build",
+        "_VisitStatus@1599431972.build",
+        "_VisitTasks@1599431972.<anonymous closure>",
+        "_VisitTasks@1599431972.build"
+      ],
+      "classes": [
+        "VisitCard",
+        "_TaskChip@1599431972",
+        "_VisitCardContent@1599431972",
+        "_VisitCardState@1599431972",
+        "_VisitDetails@1599431972",
+        "_VisitRequirementIcon@1599431972",
+        "_VisitStatus@1599431972",
+        "_VisitTasks@1599431972"
+      ]
+    },
+    {
+      "url": "package:vmstock/visitor/screens/visit_list/widgets/visit_card/visit_card_viewmodel.dart",
+      "class_count": 2,
+      "func_count": 11,
+      "functions": [
+        "VisitCardViewModel.<anonymous closure>",
+        "VisitCardViewModel.VisitCardViewModel.",
+        "VisitCardViewModel.get:checkListFinished",
+        "VisitCardViewModel.get:countingFinished",
+        "VisitCardViewModel.get:pickListScheduledAt",
+        "VisitCardViewModel.get:restockAppliedAt",
+        "VisitCardViewModel.get:shouldRenderCounting",
+        "VisitCardViewModel.getFormattedLastRestock",
+        "VisitCardViewModel.getTasks",
+        "VisitCardViewModel.prepareAndNavigate",
+        "VisitCardViewModel.updateVisit"
+      ],
+      "classes": [
+        "TaskItem",
+        "VisitCardViewModel"
+      ]
+    },
+    {
+      "url": "package:vmstock/visitor/screens/visit_list/widgets/visit_filter.dart",
+      "class_count": 2,
+      "func_count": 22,
+      "functions": [
+        "VisitFilterModal.createState",
+        "_VisitFilterModalState@1597093687.<anonymous closure>",
+        "_VisitFilterModalState@1597093687.<anonymous closure>",
+        "_VisitFilterModalState@1597093687.<anonymous closure>",
+        "_VisitFilterModalState@1597093687.<anonymous closure>",
+        "_VisitFilterModalState@1597093687.<anonymous closure>",
+        "_VisitFilterModalState@1597093687.<anonymous closure>",
+        "_VisitFilterModalState@1597093687.<anonymous closure>",
+        "_VisitFilterModalState@1597093687._applyFilters@1597093687",
+        "_VisitFilterModalState@1597093687._applyFilters@1597093687",
+        "_VisitFilterModalState@1597093687._buildFilterSection@1597093687",
+        "_VisitFilterModalState@1597093687._clearAllTempFilters@1597093687",
+        "_VisitFilterModalState@1597093687._clearAllTempFilters@1597093687",
+        "_VisitFilterModalState@1597093687._toggleTempCategoryFilter@1597093687",
+        "_VisitFilterModalState@1597093687._toggleTempCategoryFilter@1597093687",
+        "_VisitFilterModalState@1597093687._toggleTempStatusFilter@1597093687",
+        "_VisitFilterModalState@1597093687._toggleTempStatusFilter@1597093687",
+        "_VisitFilterModalState@1597093687._toggleTempTaskFilter@1597093687",
+        "_VisitFilterModalState@1597093687._toggleTempTaskFilter@1597093687",
+        "_VisitFilterModalState@1597093687.build",
+        "_VisitFilterModalState@1597093687.get:_hasTempActiveFilters@1597093687",
+        "_VisitFilterModalState@1597093687.initState"
+      ],
+      "classes": [
+        "VisitFilterModal",
+        "_VisitFilterModalState@1597093687"
+      ]
+    },
+    {
+      "url": "package:vmstock/visitor/screens/visit_list/widgets/visit_list_view.dart",
+      "class_count": 1,
+      "func_count": 6,
+      "functions": [
+        "VisitListView.<anonymous closure>",
+        "VisitListView.<anonymous closure>",
+        "VisitListView.<anonymous closure>",
+        "VisitListView.<anonymous closure>",
+        "VisitListView.<anonymous closure>",
+        "VisitListView.build"
+      ],
+      "classes": [
+        "VisitListView"
+      ]
+    },
+    {
+      "url": "package:vmstock/visitor/screens/visit_report/visit_report_screen.dart",
+      "class_count": 2,
+      "func_count": 21,
+      "functions": [
+        "VisitReportScreen.createState",
+        "_VisitReportScreenState@1600012654.<anonymous closure>",
+        "_VisitReportScreenState@1600012654.<anonymous closure>",
+        "_VisitReportScreenState@1600012654.<anonymous closure>",
+        "_VisitReportScreenState@1600012654.<anonymous closure>",
+        "_VisitReportScreenState@1600012654.<anonymous closure>",
+        "_VisitReportScreenState@1600012654.<anonymous closure>",
+        "_VisitReportScreenState@1600012654.<anonymous closure>",
+        "_VisitReportScreenState@1600012654._VisitReportScreenState@1600012654.",
+        "_VisitReportScreenState@1600012654._buildChecklistContent@1600012654",
+        "_VisitReportScreenState@1600012654._buildDetailRow@1600012654",
+        "_VisitReportScreenState@1600012654._buildItemsSectionContent@1600012654",
+        "_VisitReportScreenState@1600012654._buildPdfContent@1600012654",
+        "_VisitReportScreenState@1600012654._buildPdfHeader@1600012654",
+        "_VisitReportScreenState@1600012654._buildPdfLayout@1600012654",
+        "_VisitReportScreenState@1600012654._buildPdfSection@1600012654",
+        "_VisitReportScreenState@1600012654._buildPhotosContent@1600012654",
+        "_VisitReportScreenState@1600012654._buildScreenContent@1600012654",
+        "_VisitReportScreenState@1600012654._buildSectionCard@1600012654",
+        "_VisitReportScreenState@1600012654._buildVisitDetailsContent@1600012654",
+        "_VisitReportScreenState@1600012654.build"
+      ],
+      "classes": [
+        "VisitReportScreen",
+        "_VisitReportScreenState@1600012654"
+      ]
+    },
+    {
+      "url": "package:vmstock/visitor/screens/visit_report/visit_report_viewmodel.dart",
+      "class_count": 1,
+      "func_count": 9,
+      "functions": [
+        "VisitReportViewModel._captureScreenshot@1527244078",
+        "VisitReportViewModel._showErrorSnackbar@1527244078",
+        "VisitReportViewModel.formatDate",
+        "VisitReportViewModel.get:showChecklistSection",
+        "VisitReportViewModel.get:showItemsSection",
+        "VisitReportViewModel.get:showItemsWithoutRestock",
+        "VisitReportViewModel.get:showPhotosSection",
+        "VisitReportViewModel.get:visit",
+        "VisitReportViewModel.shareReportAsPdf"
+      ],
+      "classes": [
+        "VisitReportViewModel"
+      ]
+    },
+    {
+      "url": "package:vmstock/visitor/screens/visit_tasks/views/count_items/visit_count_items_view.dart",
+      "class_count": 2,
+      "func_count": 37,
+      "functions": [
+        "VisitItemsView.createState",
+        "_VisitItemsViewState@254158067.<anonymous closure>",
+        "_VisitItemsViewState@254158067.<anonymous closure>",
+        "_VisitItemsViewState@254158067.<anonymous closure>",
+        "_VisitItemsViewState@254158067.<anonymous closure>",
+        "_VisitItemsViewState@254158067.<anonymous closure>",
+        "_VisitItemsViewState@254158067.<anonymous closure>",
+        "_VisitItemsViewState@254158067.<anonymous closure>",
+        "_VisitItemsViewState@254158067.<anonymous closure>",
+        "_VisitItemsViewState@254158067.<anonymous closure>",
+        "_VisitItemsViewState@254158067.<anonymous closure>",
+        "_VisitItemsViewState@254158067.<anonymous closure>",
+        "_VisitItemsViewState@254158067.<anonymous closure>",
+        "_VisitItemsViewState@254158067.<anonymous closure>",
+        "_VisitItemsViewState@254158067.<anonymous closure>",
+        "_VisitItemsViewState@254158067.<anonymous closure>",
+        "_VisitItemsViewState@254158067.<anonymous closure>",
+        "_VisitItemsViewState@254158067.<anonymous closure>",
+        "_VisitItemsViewState@254158067.<anonymous closure>",
+        "_VisitItemsViewState@254158067.<anonymous closure>",
+        "_VisitItemsViewState@254158067.<anonymous closure>",
+        "_VisitItemsViewState@254158067.<anonymous closure>",
+        "_VisitItemsViewState@254158067.<anonymous closure>",
+        "_VisitItemsViewState@254158067.<anonymous closure>",
+        "_VisitItemsViewState@254158067.<anonymous closure>",
+        "_VisitItemsViewState@254158067.<anonymous closure>",
+        "_VisitItemsViewState@254158067.<anonymous closure>",
+        "_VisitItemsViewState@254158067.<anonymous closure>",
+        "_VisitItemsViewState@254158067._buildItemsList@254158067",
+        "_VisitItemsViewState@254158067._openCameraAndProcess@254158067",
+        "_VisitItemsViewState@254158067._openQuantityDialog@254158067",
+        "_VisitItemsViewState@254158067._showFiltersBottomSheet@254158067",
+        "_VisitItemsViewState@254158067._showUndoZeroOutDialog@254158067",
+        "_VisitItemsViewState@254158067.build",
+        "_VisitItemsViewState@254158067.dispose",
+        "_VisitItemsViewState@254158067.initState",
+        "_VisitItemsViewState@254158067.openNextItem"
+      ],
+      "classes": [
+        "VisitItemsView",
+        "_VisitItemsViewState@254158067"
+      ]
+    },
+    {
+      "url": "package:vmstock/visitor/screens/visit_tasks/views/count_items/visit_count_items_viewmodel.dart",
+      "class_count": 1,
+      "func_count": 60,
+      "functions": [
+        "::.init:_log@1528038947",
+        "VisitCountItemsViewModel.<anonymous closure>",
+        "VisitCountItemsViewModel.<anonymous closure>",
+        "VisitCountItemsViewModel.<anonymous closure>",
+        "VisitCountItemsViewModel.<anonymous closure>",
+        "VisitCountItemsViewModel.<anonymous closure>",
+        "VisitCountItemsViewModel.<anonymous closure>",
+        "VisitCountItemsViewModel.<anonymous closure>",
+        "VisitCountItemsViewModel.<anonymous closure>",
+        "VisitCountItemsViewModel.<anonymous closure>",
+        "VisitCountItemsViewModel.<anonymous closure>",
+        "VisitCountItemsViewModel.<anonymous closure>",
+        "VisitCountItemsViewModel.<anonymous closure>",
+        "VisitCountItemsViewModel.<anonymous closure>",
+        "VisitCountItemsViewModel.<anonymous closure>",
+        "VisitCountItemsViewModel.<anonymous closure>",
+        "VisitCountItemsViewModel.<anonymous closure>",
+        "VisitCountItemsViewModel.VisitCountItemsViewModel.",
+        "VisitCountItemsViewModel._initializeData@1528038947",
+        "VisitCountItemsViewModel._onWorkingVisitUpdated@1528038947",
+        "VisitCountItemsViewModel._onWorkingVisitUpdated@1528038947",
+        "VisitCountItemsViewModel.applyExpirationDateFilter",
+        "VisitCountItemsViewModel.clearFilters",
+        "VisitCountItemsViewModel.clearFilters",
+        "VisitCountItemsViewModel.dispose",
+        "VisitCountItemsViewModel.enterZeroSelectionMode",
+        "VisitCountItemsViewModel.exitZeroSelectionMode",
+        "VisitCountItemsViewModel.findItemByBarcode",
+        "VisitCountItemsViewModel.get:selectedForZeroCount",
+        "VisitCountItemsViewModel.get:visit",
+        "VisitCountItemsViewModel.getAndClearScannedItem",
+        "VisitCountItemsViewModel.getAvailableProductCategories",
+        "VisitCountItemsViewModel.getAvailableSupplyCategories",
+        "VisitCountItemsViewModel.getFilteredItems",
+        "VisitCountItemsViewModel.getReturnsMap",
+        "VisitCountItemsViewModel.hasReturns",
+        "VisitCountItemsViewModel.initState",
+        "VisitCountItemsViewModel.isItemCounted",
+        "VisitCountItemsViewModel.isSelectedForZero",
+        "VisitCountItemsViewModel.isZeroedOut",
+        "VisitCountItemsViewModel.onBarcodeScanned",
+        "VisitCountItemsViewModel.onCameraCapture",
+        "VisitCountItemsViewModel.processRawBarcode",
+        "VisitCountItemsViewModel.resolveQuantity",
+        "VisitCountItemsViewModel.searchItems",
+        "VisitCountItemsViewModel.set:isDialogOpen",
+        "VisitCountItemsViewModel.setProductCategory",
+        "VisitCountItemsViewModel.setProductCategory",
+        "VisitCountItemsViewModel.setSort",
+        "VisitCountItemsViewModel.setSort",
+        "VisitCountItemsViewModel.setSupplyCategory",
+        "VisitCountItemsViewModel.setSupplyCategory",
+        "VisitCountItemsViewModel.toggleExpirationDateFilter",
+        "VisitCountItemsViewModel.toggleExpirationDateFilter",
+        "VisitCountItemsViewModel.toggleItemForZero",
+        "VisitCountItemsViewModel.togglePickListFilter",
+        "VisitCountItemsViewModel.togglePickListFilter",
+        "VisitCountItemsViewModel.undoZeroOut",
+        "VisitCountItemsViewModel.updateItemQuantity",
+        "VisitCountItemsViewModel.zeroOutSelectedItems"
+      ],
+      "classes": [
+        "VisitCountItemsViewModel"
+      ]
+    },
+    {
+      "url": "package:vmstock/visitor/screens/visit_tasks/views/count_items/widgets/count_item_card.dart",
+      "class_count": 1,
+      "func_count": 11,
+      "functions": [
+        "CountItemCard.<anonymous closure>",
+        "CountItemCard.<anonymous closure>",
+        "CountItemCard.<anonymous closure>",
+        "CountItemCard.<anonymous closure>",
+        "CountItemCard._buildActionButton@1601059798",
+        "CountItemCard._buildBarcodeContainer@1601059798",
+        "CountItemCard._buildExpandedReturnsSection@1601059798",
+        "CountItemCard._buildItemDetails@1601059798",
+        "CountItemCard._buildTypeBadge@1601059798",
+        "CountItemCard._calculateTotalReturns@1601059798",
+        "CountItemCard.build"
+      ],
+      "classes": [
+        "CountItemCard"
+      ]
+    },
+    {
+      "url": "package:vmstock/visitor/screens/visit_tasks/views/count_items/widgets/quantity_dialog.dart",
+      "class_count": 2,
+      "func_count": 37,
+      "functions": [
+        "QuantityDialog.createState",
+        "_QuantityDialogState@1602351352.<anonymous closure>",
+        "_QuantityDialogState@1602351352.<anonymous closure>",
+        "_QuantityDialogState@1602351352.<anonymous closure>",
+        "_QuantityDialogState@1602351352.<anonymous closure>",
+        "_QuantityDialogState@1602351352.<anonymous closure>",
+        "_QuantityDialogState@1602351352.<anonymous closure>",
+        "_QuantityDialogState@1602351352.<anonymous closure>",
+        "_QuantityDialogState@1602351352.<anonymous closure>",
+        "_QuantityDialogState@1602351352.<anonymous closure>",
+        "_QuantityDialogState@1602351352.<anonymous closure>",
+        "_QuantityDialogState@1602351352.<anonymous closure>",
+        "_QuantityDialogState@1602351352.<anonymous closure>",
+        "_QuantityDialogState@1602351352.<anonymous closure>",
+        "_QuantityDialogState@1602351352.<anonymous closure>",
+        "_QuantityDialogState@1602351352.<anonymous closure>",
+        "_QuantityDialogState@1602351352.<anonymous closure>",
+        "_QuantityDialogState@1602351352.<anonymous closure>",
+        "_QuantityDialogState@1602351352.<anonymous closure>",
+        "_QuantityDialogState@1602351352.<anonymous closure>",
+        "_QuantityDialogState@1602351352.<anonymous closure>",
+        "_QuantityDialogState@1602351352.<anonymous closure>",
+        "_QuantityDialogState@1602351352.<anonymous closure>",
+        "_QuantityDialogState@1602351352.<anonymous closure>",
+        "_QuantityDialogState@1602351352.<anonymous closure>",
+        "_QuantityDialogState@1602351352._addReturn@1602351352",
+        "_QuantityDialogState@1602351352._addReturn@1602351352",
+        "_QuantityDialogState@1602351352._buildReturnList@1602351352",
+        "_QuantityDialogState@1602351352._checkIfDateIsExpired@1602351352",
+        "_QuantityDialogState@1602351352._clearDate@1602351352",
+        "_QuantityDialogState@1602351352._clearDate@1602351352",
+        "_QuantityDialogState@1602351352._editReturn@1602351352",
+        "_QuantityDialogState@1602351352._removeReturn@1602351352",
+        "_QuantityDialogState@1602351352._selectDate@1602351352",
+        "_QuantityDialogState@1602351352.build",
+        "_QuantityDialogState@1602351352.dispose",
+        "_QuantityDialogState@1602351352.initState"
+      ],
+      "classes": [
+        "QuantityDialog",
+        "_QuantityDialogState@1602351352"
+      ]
+    },
+    {
+      "url": "package:vmstock/visitor/screens/visit_tasks/views/count_items/widgets/visit_count_items_filter.dart",
+      "class_count": 2,
+      "func_count": 30,
+      "functions": [
+        "ItemFilterBottomSheet.createState",
+        "_ItemFilterBottomSheetState@1603191167.<anonymous closure>",
+        "_ItemFilterBottomSheetState@1603191167.<anonymous closure>",
+        "_ItemFilterBottomSheetState@1603191167.<anonymous closure>",
+        "_ItemFilterBottomSheetState@1603191167.<anonymous closure>",
+        "_ItemFilterBottomSheetState@1603191167.<anonymous closure>",
+        "_ItemFilterBottomSheetState@1603191167.<anonymous closure>",
+        "_ItemFilterBottomSheetState@1603191167.<anonymous closure>",
+        "_ItemFilterBottomSheetState@1603191167.<anonymous closure>",
+        "_ItemFilterBottomSheetState@1603191167.<anonymous closure>",
+        "_ItemFilterBottomSheetState@1603191167.<anonymous closure>",
+        "_ItemFilterBottomSheetState@1603191167.<anonymous closure>",
+        "_ItemFilterBottomSheetState@1603191167._buildCategoryDropdown@1603191167",
+        "_ItemFilterBottomSheetState@1603191167._buildSortOptions@1603191167",
+        "_ItemFilterBottomSheetState@1603191167._handleClearFilters@1603191167",
+        "_ItemFilterBottomSheetState@1603191167._handleClearFilters@1603191167",
+        "_ItemFilterBottomSheetState@1603191167._handleProductCategoryChanged@1603191167",
+        "_ItemFilterBottomSheetState@1603191167._handleProductCategoryChanged@1603191167",
+        "_ItemFilterBottomSheetState@1603191167._handleSortChanged@1603191167",
+        "_ItemFilterBottomSheetState@1603191167._handleSupplyCategoryChanged@1603191167",
+        "_ItemFilterBottomSheetState@1603191167._handleSupplyCategoryChanged@1603191167",
+        "_ItemFilterBottomSheetState@1603191167._handleToggleExpirationDate@1603191167",
+        "_ItemFilterBottomSheetState@1603191167._handleToggleExpirationDate@1603191167",
+        "_ItemFilterBottomSheetState@1603191167._handleTogglePickList@1603191167",
+        "_ItemFilterBottomSheetState@1603191167._handleTogglePickList@1603191167",
+        "_ItemFilterBottomSheetState@1603191167.build",
+        "_ItemFilterBottomSheetState@1603191167.get:_hasProductCategories@1603191167",
+        "_ItemFilterBottomSheetState@1603191167.get:_hasSupplyCategories@1603191167",
+        "_ItemFilterBottomSheetState@1603191167.get:_showOtherFilters@1603191167",
+        "_ItemFilterBottomSheetState@1603191167.initState"
+      ],
+      "classes": [
+        "ItemFilterBottomSheet",
+        "_ItemFilterBottomSheetState@1603191167"
+      ]
+    },
+    {
+      "url": "package:vmstock/visitor/screens/visit_tasks/views/photos_task/visit_photos_view.dart",
+      "class_count": 10,
+      "func_count": 25,
+      "functions": [
+        "VisitPhotosView.<anonymous closure>",
+        "VisitPhotosView.build",
+        "_AppBar@1604311299.build",
+        "_AppBar@1604311299.get:preferredSize",
+        "_Body@1604311299.<anonymous closure>",
+        "_Body@1604311299.<anonymous closure>",
+        "_Body@1604311299.<anonymous closure>",
+        "_Body@1604311299.build",
+        "_ImageDialog@1604311299.createState",
+        "_ImageDialogState@1604311299.<anonymous closure>",
+        "_ImageDialogState@1604311299.<anonymous closure>",
+        "_ImageDialogState@1604311299.<anonymous closure>",
+        "_ImageDialogState@1604311299.build",
+        "_ImageDialogState@1604311299.initState",
+        "_MainActionButton@1604311299.<anonymous closure>",
+        "_MainActionButton@1604311299.<anonymous closure>",
+        "_MainActionButton@1604311299.<anonymous closure>",
+        "_MainActionButton@1604311299._showImageDialog@1604311299",
+        "_MainActionButton@1604311299.build",
+        "_PhotoCard@1604311299.build",
+        "_ProgressBar@1604311299.build",
+        "_Thumbnail@1604311299.<anonymous closure>",
+        "_Thumbnail@1604311299.build",
+        "_VisitPhotosViewContent@1604311299.<anonymous closure>",
+        "_VisitPhotosViewContent@1604311299.build"
+      ],
+      "classes": [
+        "VisitPhotosView",
+        "_AppBar@1604311299",
+        "_Body@1604311299",
+        "_ImageDialog@1604311299",
+        "_ImageDialogState@1604311299",
+        "_MainActionButton@1604311299",
+        "_PhotoCard@1604311299",
+        "_ProgressBar@1604311299",
+        "_Thumbnail@1604311299",
+        "_VisitPhotosViewContent@1604311299"
+      ]
+    },
+    {
+      "url": "package:vmstock/visitor/screens/visit_tasks/views/photos_task/visit_photos_viewmodel.dart",
+      "class_count": 2,
+      "func_count": 23,
+      "functions": [
+        "TargetEntry.dyn:get:isBefore",
+        "VisitPhotosViewmodel.<anonymous closure>",
+        "VisitPhotosViewmodel.<anonymous closure>",
+        "VisitPhotosViewmodel.<anonymous closure>",
+        "VisitPhotosViewmodel.<anonymous closure>",
+        "VisitPhotosViewmodel.<anonymous closure>",
+        "VisitPhotosViewmodel.<anonymous closure>",
+        "VisitPhotosViewmodel.<anonymous closure>",
+        "VisitPhotosViewmodel.VisitPhotosViewmodel.",
+        "VisitPhotosViewmodel._compressImage@1529127618",
+        "VisitPhotosViewmodel._loadEntries@1529127618",
+        "VisitPhotosViewmodel._notifyPhotosUpdated@1529127618",
+        "VisitPhotosViewmodel._processPendingUploads@1529127618",
+        "VisitPhotosViewmodel._sendPhoto@1529127618",
+        "VisitPhotosViewmodel.capturePhoto",
+        "VisitPhotosViewmodel.get:allPhotosCompleted",
+        "VisitPhotosViewmodel.get:hasNoPhotoTargets",
+        "VisitPhotosViewmodel.get:mustTakePhotos",
+        "VisitPhotosViewmodel.get:visibleEntries",
+        "VisitPhotosViewmodel.get:visit",
+        "VisitPhotosViewmodel.getImageFile",
+        "VisitPhotosViewmodel.getPhotoProgress",
+        "VisitPhotosViewmodel.initialize"
+      ],
+      "classes": [
+        "TargetEntry",
+        "VisitPhotosViewmodel"
+      ]
+    },
+    {
+      "url": "package:vmstock/visitor/screens/visit_tasks/views/restock/apply_pick_screens/apply_pick_viewmodel.dart",
+      "class_count": 4,
+      "func_count": 27,
+      "functions": [
+        "ApplyPickViewModel.ApplyPickViewModel.",
+        "ApplyPickViewModel.dispose",
+        "ApplyPickViewModel.finishRestock",
+        "ApplyPickViewModel.get:totalSteps",
+        "ApplyPickViewModel.get:visit",
+        "ApplyPickViewModel.set:compatibleFlow",
+        "ApplyPickViewModel.set:incompatibleFlow",
+        "ApplyPickViewModel.set:qrCodeHandler",
+        "CompatibleFlowHandler.dispose",
+        "CompatibleFlowHandler.get:step",
+        "CompatibleFlowHandler.nextStep",
+        "CompatibleFlowHandler.reset",
+        "IncompatibleFlowHandler.dispose",
+        "IncompatibleFlowHandler.get:confirmationCode",
+        "IncompatibleFlowHandler.get:incompatibleImageAsset",
+        "IncompatibleFlowHandler.get:incompatibleInstructionText",
+        "IncompatibleFlowHandler.get:isMultiPick",
+        "IncompatibleFlowHandler.get:pickListCode",
+        "IncompatibleFlowHandler.get:step",
+        "IncompatibleFlowHandler.getMultiPickCodes",
+        "IncompatibleFlowHandler.nextStep",
+        "IncompatibleFlowHandler.reset",
+        "QrCodeHandler.dispose",
+        "QrCodeHandler.get:expectedBarcode",
+        "QrCodeHandler.handleScan",
+        "QrCodeHandler.isValidQr",
+        "QrCodeHandler.resetMessage"
+      ],
+      "classes": [
+        "ApplyPickViewModel",
+        "CompatibleFlowHandler",
+        "IncompatibleFlowHandler",
+        "QrCodeHandler"
+      ]
+    },
+    {
+      "url": "package:vmstock/visitor/screens/visit_tasks/views/restock/apply_pick_screens/qr_code_restock_display_screen.dart",
+      "class_count": 1,
+      "func_count": 2,
+      "functions": [
+        "QrCodeRestockDisplayScreen.<anonymous closure>",
+        "QrCodeRestockDisplayScreen.build"
+      ],
+      "classes": [
+        "QrCodeRestockDisplayScreen"
+      ]
+    },
+    {
+      "url": "package:vmstock/visitor/screens/visit_tasks/views/restock/apply_pick_screens/restock_compatible_reader.dart",
+      "class_count": 2,
+      "func_count": 4,
+      "functions": [
+        "VisitRestockCompatibleReaderView.createState",
+        "_VisitRestockCompatibleReaderViewState@1607303045.<anonymous closure>",
+        "_VisitRestockCompatibleReaderViewState@1607303045.<anonymous closure>",
+        "_VisitRestockCompatibleReaderViewState@1607303045.build"
+      ],
+      "classes": [
+        "VisitRestockCompatibleReaderView",
+        "_VisitRestockCompatibleReaderViewState@1607303045"
+      ]
+    },
+    {
+      "url": "package:vmstock/visitor/screens/visit_tasks/views/restock/apply_pick_screens/restock_incompatible_reader.dart",
+      "class_count": 2,
+      "func_count": 7,
+      "functions": [
+        "VisitRestockIncompatibleReaderView.createState",
+        "_VisitRestockIncompatibleReaderViewState@1608130933.<anonymous closure>",
+        "_VisitRestockIncompatibleReaderViewState@1608130933.<anonymous closure>",
+        "_VisitRestockIncompatibleReaderViewState@1608130933.<anonymous closure>",
+        "_VisitRestockIncompatibleReaderViewState@1608130933._buildCodeDisplay@1608130933",
+        "_VisitRestockIncompatibleReaderViewState@1608130933._buildMultiPickCodes@1608130933",
+        "_VisitRestockIncompatibleReaderViewState@1608130933.build"
+      ],
+      "classes": [
+        "VisitRestockIncompatibleReaderView",
+        "_VisitRestockIncompatibleReaderViewState@1608130933"
+      ]
+    },
+    {
+      "url": "package:vmstock/visitor/screens/visit_tasks/views/restock/apply_pick_screens/restock_qrcode.dart",
+      "class_count": 4,
+      "func_count": 7,
+      "functions": [
+        "QrCodeHolePath.getClip",
+        "QrCodeHolePath.shouldReclip",
+        "VisitRestockQRCode.createState",
+        "_QrCodeCornerPainter@1609109661.paint",
+        "_VisitRestockQRCodeState@1609109661.<anonymous closure>",
+        "_VisitRestockQRCodeState@1609109661.<anonymous closure>",
+        "_VisitRestockQRCodeState@1609109661.build"
+      ],
+      "classes": [
+        "QrCodeHolePath",
+        "VisitRestockQRCode",
+        "_QrCodeCornerPainter@1609109661",
+        "_VisitRestockQRCodeState@1609109661"
+      ]
+    },
+    {
+      "url": "package:vmstock/visitor/screens/visit_tasks/views/restock/apply_pick_screens/visit_ble_tasks_view.dart",
+      "class_count": 2,
+      "func_count": 36,
+      "functions": [
+        "VisitBleTasksView.createState",
+        "_VisitBleTasksViewState@1610090981.<anonymous closure>",
+        "_VisitBleTasksViewState@1610090981.<anonymous closure>",
+        "_VisitBleTasksViewState@1610090981.<anonymous closure>",
+        "_VisitBleTasksViewState@1610090981.<anonymous closure>",
+        "_VisitBleTasksViewState@1610090981.<anonymous closure>",
+        "_VisitBleTasksViewState@1610090981.<anonymous closure>",
+        "_VisitBleTasksViewState@1610090981.<anonymous closure>",
+        "_VisitBleTasksViewState@1610090981.<anonymous closure>",
+        "_VisitBleTasksViewState@1610090981._buildBody@1610090981",
+        "_VisitBleTasksViewState@1610090981._buildButtonContent@1610090981",
+        "_VisitBleTasksViewState@1610090981._buildConnectionStatusCard@1610090981",
+        "_VisitBleTasksViewState@1610090981._buildEmptyTasks@1610090981",
+        "_VisitBleTasksViewState@1610090981._buildFloatingActionButton@1610090981",
+        "_VisitBleTasksViewState@1610090981._buildInfoRow@1610090981",
+        "_VisitBleTasksViewState@1610090981._buildProgressHeader@1610090981",
+        "_VisitBleTasksViewState@1610090981._buildTaskCard@1610090981",
+        "_VisitBleTasksViewState@1610090981._buildTasksList@1610090981",
+        "_VisitBleTasksViewState@1610090981._connectAndStartTasks@1610090981",
+        "_VisitBleTasksViewState@1610090981._connectAndStartTasks@1610090981",
+        "_VisitBleTasksViewState@1610090981._formatTime@1610090981",
+        "_VisitBleTasksViewState@1610090981._getConnectionStatusColor@1610090981",
+        "_VisitBleTasksViewState@1610090981._getConnectionStatusIcon@1610090981",
+        "_VisitBleTasksViewState@1610090981._getConnectionStatusText@1610090981",
+        "_VisitBleTasksViewState@1610090981._getPermissionStatusColor@1610090981",
+        "_VisitBleTasksViewState@1610090981._getPermissionStatusText@1610090981",
+        "_VisitBleTasksViewState@1610090981._onViewModelUpdate@1610090981",
+        "_VisitBleTasksViewState@1610090981._onViewModelUpdate@1610090981",
+        "_VisitBleTasksViewState@1610090981._showErrorSnackbar@1610090981",
+        "_VisitBleTasksViewState@1610090981.build",
+        "_VisitBleTasksViewState@1610090981.dispose",
+        "_VisitBleTasksViewState@1610090981.get:_hasError@1610090981",
+        "_VisitBleTasksViewState@1610090981.get:_hasTasksInProgress@1610090981",
+        "_VisitBleTasksViewState@1610090981.get:_isConnected@1610090981",
+        "_VisitBleTasksViewState@1610090981.get:_isConnecting@1610090981",
+        "_VisitBleTasksViewState@1610090981.initState"
+      ],
+      "classes": [
+        "VisitBleTasksView",
+        "_VisitBleTasksViewState@1610090981"
+      ]
+    },
+    {
+      "url": "package:vmstock/visitor/screens/visit_tasks/views/restock/visit_restock_view.dart",
+      "class_count": 8,
+      "func_count": 28,
+      "functions": [
+        "VisitRestockView.createState",
+        "_CollectSlideBody@255407623.build",
+        "_DirectCollectBody@255407623.build",
+        "_ShakingWarningBanner@255407623.createState",
+        "_ShakingWarningBannerState@255407623.<anonymous closure>",
+        "_ShakingWarningBannerState@255407623.build",
+        "_ShakingWarningBannerState@255407623.dispose",
+        "_ShakingWarningBannerState@255407623.initState",
+        "_ShakingWarningBannerState@255407623.set:_controller@255407623",
+        "_ShakingWarningBannerState@255407623.set:_shake@255407623",
+        "_SlideToConfirm@255407623.createState",
+        "_SlideToConfirmState@255407623.<anonymous closure>",
+        "_SlideToConfirmState@255407623.<anonymous closure>",
+        "_SlideToConfirmState@255407623.<anonymous closure>",
+        "_SlideToConfirmState@255407623.<anonymous closure>",
+        "_SlideToConfirmState@255407623.<anonymous closure>",
+        "_SlideToConfirmState@255407623.build",
+        "_VisitRestockViewState@255407623.<anonymous closure>",
+        "_VisitRestockViewState@255407623.<anonymous closure>",
+        "_VisitRestockViewState@255407623.<anonymous closure>",
+        "_VisitRestockViewState@255407623.<anonymous closure>",
+        "_VisitRestockViewState@255407623.<anonymous closure>",
+        "_VisitRestockViewState@255407623.<anonymous closure>",
+        "_VisitRestockViewState@255407623.<anonymous closure>",
+        "_VisitRestockViewState@255407623.<anonymous closure>",
+        "_VisitRestockViewState@255407623.<anonymous closure>",
+        "_VisitRestockViewState@255407623._buildFloatingActionButton@255407623",
+        "_VisitRestockViewState@255407623.build"
+      ],
+      "classes": [
+        "VisitRestockView",
+        "_CollectSlideBody@255407623",
+        "_DirectCollectBody@255407623",
+        "_ShakingWarningBanner@255407623",
+        "_ShakingWarningBannerState@255407623",
+        "_SlideToConfirm@255407623",
+        "_SlideToConfirmState@255407623",
+        "_VisitRestockViewState@255407623"
+      ]
+    },
+    {
+      "url": "package:vmstock/visitor/screens/visit_tasks/views/restock/visit_restock_viewmodel.dart",
+      "class_count": 1,
+      "func_count": 12,
+      "functions": [
+        "VisitRestockViewModel.VisitRestockViewModel.",
+        "VisitRestockViewModel.finishRestocking",
+        "VisitRestockViewModel.get:_isTaskDone@1531168447",
+        "VisitRestockViewModel.get:isDirectCollect",
+        "VisitRestockViewModel.get:isPickListSchedulePast",
+        "VisitRestockViewModel.get:isRestockInWarningState",
+        "VisitRestockViewModel.get:isTaskDone",
+        "VisitRestockViewModel.get:pickListScheduledAt",
+        "VisitRestockViewModel.get:requiresCollect",
+        "VisitRestockViewModel.get:restockWarningMessage",
+        "VisitRestockViewModel.init:_confirmedCollect@1531168447",
+        "VisitRestockViewModel.set:confirmedCollect"
+      ],
+      "classes": [
+        "VisitRestockViewModel"
+      ]
+    },
+    {
+      "url": "package:vmstock/visitor/screens/visit_tasks/views/stocking/visit_stocking_view.dart",
+      "class_count": 2,
+      "func_count": 13,
+      "functions": [
+        "VisitStockingView.createState",
+        "_VisitStockingViewState@1612012598.<anonymous closure>",
+        "_VisitStockingViewState@1612012598.<anonymous closure>",
+        "_VisitStockingViewState@1612012598.<anonymous closure>",
+        "_VisitStockingViewState@1612012598.<anonymous closure>",
+        "_VisitStockingViewState@1612012598.<anonymous closure>",
+        "_VisitStockingViewState@1612012598.<anonymous closure>",
+        "_VisitStockingViewState@1612012598.<anonymous closure>",
+        "_VisitStockingViewState@1612012598.<anonymous closure>",
+        "_VisitStockingViewState@1612012598.<anonymous closure>",
+        "_VisitStockingViewState@1612012598.<anonymous closure>",
+        "_VisitStockingViewState@1612012598._showFilterBottomSheet@1612012598",
+        "_VisitStockingViewState@1612012598.build"
+      ],
+      "classes": [
+        "VisitStockingView",
+        "_VisitStockingViewState@1612012598"
+      ]
+    },
+    {
+      "url": "package:vmstock/visitor/screens/visit_tasks/views/stocking/visit_stocking_viewmodel.dart",
+      "class_count": 1,
+      "func_count": 19,
+      "functions": [
+        "::.init:_log@1613061154",
+        "VisitStockingViewModel.<anonymous closure>",
+        "VisitStockingViewModel.<anonymous closure>",
+        "VisitStockingViewModel.<anonymous closure>",
+        "VisitStockingViewModel.VisitStockingViewModel.",
+        "VisitStockingViewModel.clearFilters",
+        "VisitStockingViewModel.clearFilters",
+        "VisitStockingViewModel.confirm",
+        "VisitStockingViewModel.dispose",
+        "VisitStockingViewModel.get:allItems",
+        "VisitStockingViewModel.get:availableProductCategories",
+        "VisitStockingViewModel.get:filteredItems",
+        "VisitStockingViewModel.get:hasActiveFilters",
+        "VisitStockingViewModel.get:isAlreadyCompleted",
+        "VisitStockingViewModel.get:visit",
+        "VisitStockingViewModel.initState",
+        "VisitStockingViewModel.set:currentSort",
+        "VisitStockingViewModel.setProductCategory",
+        "VisitStockingViewModel.setProductCategory"
+      ],
+      "classes": [
+        "VisitStockingViewModel"
+      ]
+    },
+    {
+      "url": "package:vmstock/visitor/screens/visit_tasks/views/visit_checklist_view.dart",
+      "class_count": 2,
+      "func_count": 34,
+      "functions": [
+        "VisitChecklistView.createState",
+        "_VisitChecklistViewState@1614504873.<anonymous closure>",
+        "_VisitChecklistViewState@1614504873.<anonymous closure>",
+        "_VisitChecklistViewState@1614504873.<anonymous closure>",
+        "_VisitChecklistViewState@1614504873.<anonymous closure>",
+        "_VisitChecklistViewState@1614504873.<anonymous closure>",
+        "_VisitChecklistViewState@1614504873.<anonymous closure>",
+        "_VisitChecklistViewState@1614504873.<anonymous closure>",
+        "_VisitChecklistViewState@1614504873.<anonymous closure>",
+        "_VisitChecklistViewState@1614504873.<anonymous closure>",
+        "_VisitChecklistViewState@1614504873.<anonymous closure>",
+        "_VisitChecklistViewState@1614504873.<anonymous closure>",
+        "_VisitChecklistViewState@1614504873.<anonymous closure>",
+        "_VisitChecklistViewState@1614504873.<anonymous closure>",
+        "_VisitChecklistViewState@1614504873.<anonymous closure>",
+        "_VisitChecklistViewState@1614504873.<anonymous closure>",
+        "_VisitChecklistViewState@1614504873.<anonymous closure>",
+        "_VisitChecklistViewState@1614504873._VisitChecklistViewState@1614504873.",
+        "_VisitChecklistViewState@1614504873._buildFieldHeader@1614504873",
+        "_VisitChecklistViewState@1614504873._buildForm@1614504873",
+        "_VisitChecklistViewState@1614504873._editorFor@1614504873",
+        "_VisitChecklistViewState@1614504873._flushPendingTextEdits@1614504873",
+        "_VisitChecklistViewState@1614504873._getControllerForField@1614504873",
+        "_VisitChecklistViewState@1614504873._isChecklistValid@1614504873",
+        "_VisitChecklistViewState@1614504873._isRequiredSatisfied@1614504873",
+        "_VisitChecklistViewState@1614504873._isRequiredSatisfied@1614504873",
+        "_VisitChecklistViewState@1614504873._onChange@1614504873",
+        "_VisitChecklistViewState@1614504873._onConfirmChecklist@1614504873",
+        "_VisitChecklistViewState@1614504873._onConfirmChecklist@1614504873",
+        "_VisitChecklistViewState@1614504873._onDebouncedChange@1614504873",
+        "_VisitChecklistViewState@1614504873.build",
+        "_VisitChecklistViewState@1614504873.dispose",
+        "_VisitChecklistViewState@1614504873.initState",
+        "_VisitChecklistViewState@1614504873.set:_workingVisit@1614504873"
+      ],
+      "classes": [
+        "VisitChecklistView",
+        "_VisitChecklistViewState@1614504873"
+      ]
+    },
+    {
+      "url": "package:vmstock/visitor/screens/visit_tasks/visit_tasks_screen.dart",
+      "class_count": 2,
+      "func_count": 22,
+      "functions": [
+        "VisitTasksScreen.createState",
+        "_VisitTasksScreenState@1615361457.<anonymous closure>",
+        "_VisitTasksScreenState@1615361457.<anonymous closure>",
+        "_VisitTasksScreenState@1615361457.<anonymous closure>",
+        "_VisitTasksScreenState@1615361457.<anonymous closure>",
+        "_VisitTasksScreenState@1615361457.<anonymous closure>",
+        "_VisitTasksScreenState@1615361457.<anonymous closure>",
+        "_VisitTasksScreenState@1615361457.<anonymous closure>",
+        "_VisitTasksScreenState@1615361457.<anonymous closure>",
+        "_VisitTasksScreenState@1615361457.<anonymous closure>",
+        "_VisitTasksScreenState@1615361457.<anonymous closure>",
+        "_VisitTasksScreenState@1615361457.<anonymous closure>",
+        "_VisitTasksScreenState@1615361457.<anonymous closure>",
+        "_VisitTasksScreenState@1615361457.<anonymous closure>",
+        "_VisitTasksScreenState@1615361457.<anonymous closure>",
+        "_VisitTasksScreenState@1615361457.<anonymous closure>",
+        "_VisitTasksScreenState@1615361457.<anonymous closure>",
+        "_VisitTasksScreenState@1615361457.<anonymous closure>",
+        "_VisitTasksScreenState@1615361457.<anonymous closure>",
+        "_VisitTasksScreenState@1615361457.<anonymous closure>",
+        "_VisitTasksScreenState@1615361457.<anonymous closure>",
+        "_VisitTasksScreenState@1615361457.build"
+      ],
+      "classes": [
+        "VisitTasksScreen",
+        "_VisitTasksScreenState@1615361457"
+      ]
+    },
+    {
+      "url": "package:vmstock/visitor/screens/visit_tasks/visit_tasks_viewmodel.dart",
+      "class_count": 1,
+      "func_count": 54,
+      "functions": [
+        "VisitTasksViewModel.<anonymous closure>",
+        "VisitTasksViewModel.<anonymous closure>",
+        "VisitTasksViewModel.<anonymous closure>",
+        "VisitTasksViewModel.<anonymous closure>",
+        "VisitTasksViewModel.<anonymous closure>",
+        "VisitTasksViewModel.<anonymous closure>",
+        "VisitTasksViewModel.<anonymous closure>",
+        "VisitTasksViewModel.<anonymous closure>",
+        "VisitTasksViewModel.<anonymous closure>",
+        "VisitTasksViewModel.<anonymous closure>",
+        "VisitTasksViewModel.VisitTasksViewModel.",
+        "VisitTasksViewModel._areFinalPhotosCompleted@1532245274",
+        "VisitTasksViewModel._areInitialPhotosCompleted@1532245274",
+        "VisitTasksViewModel._initializeAsync@1532245274",
+        "VisitTasksViewModel._initializeStateFromVisit@1532245274",
+        "VisitTasksViewModel._isCountingCompleted@1532245274",
+        "VisitTasksViewModel._isRequiredForFinish@1532245274",
+        "VisitTasksViewModel._onBleServiceUpdate@1532245274",
+        "VisitTasksViewModel._onBleServiceUpdate@1532245274",
+        "VisitTasksViewModel._onConnectivityChange@1532245274",
+        "VisitTasksViewModel._onConnectivityChange@1532245274",
+        "VisitTasksViewModel._onPatchServiceChange@1532245274",
+        "VisitTasksViewModel._onPatchServiceChange@1532245274",
+        "VisitTasksViewModel._onVisitChange@1532245274",
+        "VisitTasksViewModel._onVisitChange@1532245274",
+        "VisitTasksViewModel._shouldShowTaskCard@1532245274",
+        "VisitTasksViewModel._updateTaskDependencies@1532245274",
+        "VisitTasksViewModel.bleConnectAndStartTasks",
+        "VisitTasksViewModel.canShowChecklist",
+        "VisitTasksViewModel.consumeSyncMessage",
+        "VisitTasksViewModel.dispose",
+        "VisitTasksViewModel.finishVisit",
+        "VisitTasksViewModel.get:_isPickListScheduledPending@1532245274",
+        "VisitTasksViewModel.get:bleCurrentAttempt",
+        "VisitTasksViewModel.get:bleError",
+        "VisitTasksViewModel.get:bleState",
+        "VisitTasksViewModel.get:bleTasks",
+        "VisitTasksViewModel.get:isBleConnecting",
+        "VisitTasksViewModel.get:isBleDisable",
+        "VisitTasksViewModel.get:pendingCount",
+        "VisitTasksViewModel.get:pickListScheduledAt",
+        "VisitTasksViewModel.get:restockAppliedAt",
+        "VisitTasksViewModel.get:restockWarningMessage",
+        "VisitTasksViewModel.get:scheduleId",
+        "VisitTasksViewModel.get:visit",
+        "VisitTasksViewModel.getRestockButtonText",
+        "VisitTasksViewModel.getRestockTaskTitle",
+        "VisitTasksViewModel.initState",
+        "VisitTasksViewModel.isTaskCompleted",
+        "VisitTasksViewModel.isTaskEnabled",
+        "VisitTasksViewModel.isTaskOptional",
+        "VisitTasksViewModel.isTaskVisible",
+        "VisitTasksViewModel.refreshLatest",
+        "VisitTasksViewModel.resolveQuantity"
+      ],
+      "classes": [
+        "VisitTasksViewModel"
+      ]
+    },
+    {
+      "url": "package:vmstock/visitor/screens/visit_tasks/widgets/task_card.dart",
+      "class_count": 3,
+      "func_count": 3,
+      "functions": [
+        "Requirement._enumToString@0150898",
+        "TaskCard.build",
+        "_RequirementBadge@1616099862.build"
+      ],
+      "classes": [
+        "Requirement",
+        "TaskCard",
+        "_RequirementBadge@1616099862"
+      ]
+    },
+    {
+      "url": "package:vmstock/visitor/services/bar_code_generator.dart",
+      "class_count": 1,
+      "func_count": 7,
+      "functions": [
+        "BarcodeGenerator.<anonymous closure>",
+        "BarcodeGenerator.<anonymous closure>",
+        "BarcodeGenerator.<anonymous closure>",
+        "BarcodeGenerator._findCheckDigit@1605306920",
+        "BarcodeGenerator._generatePaddedBarcode@1605306920",
+        "BarcodeGenerator._getBytesFromMac@1605306920",
+        "BarcodeGenerator.generate"
+      ],
+      "classes": [
+        "BarcodeGenerator"
+      ]
+    },
+    {
+      "url": "package:vmstock/visitor/services/patch_service.dart",
+      "class_count": 1,
+      "func_count": 49,
+      "functions": [
+        "PatchService.<anonymous closure>",
+        "PatchService.<anonymous closure>",
+        "PatchService.<anonymous closure>",
+        "PatchService.<anonymous closure>",
+        "PatchService.<anonymous closure>",
+        "PatchService.<anonymous closure>",
+        "PatchService.<anonymous closure>",
+        "PatchService.<anonymous closure>",
+        "PatchService.<anonymous closure>",
+        "PatchService.<anonymous closure>",
+        "PatchService.<anonymous closure>",
+        "PatchService.<anonymous closure>",
+        "PatchService.<anonymous closure>",
+        "PatchService.<anonymous closure>",
+        "PatchService.<anonymous closure>",
+        "PatchService.<anonymous closure>",
+        "PatchService.<anonymous closure>",
+        "PatchService.<anonymous closure>",
+        "PatchService.<anonymous closure>",
+        "PatchService.<anonymous closure>",
+        "PatchService.PatchService.",
+        "PatchService._clearPendingSyncFlag@1533401880",
+        "PatchService._drainRestocks@1533401880",
+        "PatchService._isoNoMillisWithOffset@1533401880",
+        "PatchService._loadJobs@1533401880",
+        "PatchService._loadRestocks@1533401880",
+        "PatchService._onConnectivityChange@1533401880",
+        "PatchService._onConnectivityChange@1533401880",
+        "PatchService._saveJobs@1533401880",
+        "PatchService._saveRestocks@1533401880",
+        "PatchService._scheduleBackgroundSync@1533401880",
+        "PatchService._tryUpload@1533401880",
+        "PatchService._updateLastRestockInCache@1533401880",
+        "PatchService.acknowledgeDiscardError",
+        "PatchService.buildVisitPatch",
+        "PatchService.consumeSyncMessage",
+        "PatchService.drainAll",
+        "PatchService.drainOnce",
+        "PatchService.enqueue",
+        "PatchService.ensureLoaded",
+        "PatchService.get:discardErrors",
+        "PatchService.get:pendingVisitIds",
+        "PatchService.hasQueuedJobs",
+        "PatchService.patch",
+        "PatchService.pendingCountForSchedule",
+        "PatchService.queueRestock",
+        "PatchService.start",
+        "PatchService.stop",
+        "PatchService.two"
+      ],
+      "classes": [
+        "PatchService"
+      ]
+    },
+    {
+      "url": "package:vmstock/visitor/services/visit_ble_service.dart",
+      "class_count": 1,
+      "func_count": 16,
+      "functions": [
+        "VisitBleService.<anonymous closure>",
+        "VisitBleService._configureBleQueue@1534111514",
+        "VisitBleService._onConnectionTimeout@1534111514",
+        "VisitBleService._onConnectionTimeout@1534111514",
+        "VisitBleService._onControllerUpdate@1534111514",
+        "VisitBleService._onControllerUpdate@1534111514",
+        "VisitBleService._resetController@1534111514",
+        "VisitBleService._startConnectionTimeout@1534111514",
+        "VisitBleService._stopConnectionProcess@1534111514",
+        "VisitBleService.connectAndRunTasks",
+        "VisitBleService.dispose",
+        "VisitBleService.get:areAllTasksCompleted",
+        "VisitBleService.get:currentAttempt",
+        "VisitBleService.get:state",
+        "VisitBleService.get:tasks",
+        "VisitBleService.initializeForVisit"
+      ],
+      "classes": [
+        "VisitBleService"
+      ]
+    },
+    {
+      "url": "package:vmstock/visitor/services/visit_photo_service.dart",
+      "class_count": 1,
+      "func_count": 16,
+      "functions": [
+        "VisitPhotoService.<anonymous closure>",
+        "VisitPhotoService.<anonymous closure>",
+        "VisitPhotoService.<anonymous closure>",
+        "VisitPhotoService.<anonymous closure>",
+        "VisitPhotoService.VisitPhotoService.",
+        "VisitPhotoService._loadJobs@1535355373",
+        "VisitPhotoService._onConnectivityChange@1535355373",
+        "VisitPhotoService._onConnectivityChange@1535355373",
+        "VisitPhotoService._saveJobs@1535355373",
+        "VisitPhotoService._tryUpload@1535355373",
+        "VisitPhotoService._writeB64ToFile@1535355373",
+        "VisitPhotoService.deleteVisitPhotos",
+        "VisitPhotoService.drainOnce",
+        "VisitPhotoService.postOrQueue",
+        "VisitPhotoService.start",
+        "VisitPhotoService.stop"
+      ],
+      "classes": [
+        "VisitPhotoService"
+      ]
+    },
+    {
+      "url": "package:vmstock/visitor/services/vmbox_ble_controller.dart",
+      "class_count": 5,
+      "func_count": 50,
+      "functions": [
+        "AuditCode._enumToString@0150898",
+        "AuditCode.get:hex",
+        "VmBoxBleController.<anonymous closure>",
+        "VmBoxBleController.<anonymous closure>",
+        "VmBoxBleController.<anonymous closure>",
+        "VmBoxBleController.<anonymous closure>",
+        "VmBoxBleController.<anonymous closure>",
+        "VmBoxBleController.<anonymous closure>",
+        "VmBoxBleController.<anonymous closure>",
+        "VmBoxBleController.<anonymous closure>",
+        "VmBoxBleController.<anonymous closure>",
+        "VmBoxBleController.VmBoxBleController.",
+        "VmBoxBleController._awaitCompletion@1611353277",
+        "VmBoxBleController._checkPermissions@1611353277",
+        "VmBoxBleController._cleanupListener@1611353277",
+        "VmBoxBleController._connectWithTimeout@1611353277",
+        "VmBoxBleController._discoverServices@1611353277",
+        "VmBoxBleController._ensureMtu@1611353277",
+        "VmBoxBleController._findRxChar@1611353277",
+        "VmBoxBleController._onRx@1611353277",
+        "VmBoxBleController._onRx@1611353277",
+        "VmBoxBleController._pickRx@1611353277",
+        "VmBoxBleController._pickService@1611353277",
+        "VmBoxBleController._pickTx@1611353277",
+        "VmBoxBleController._resetIdleTimer@1611353277",
+        "VmBoxBleController._runTask@1611353277",
+        "VmBoxBleController._scanForDeviceAndroid@1611353277",
+        "VmBoxBleController._set@1611353277",
+        "VmBoxBleController._setupListener@1611353277",
+        "VmBoxBleController._writeFrame@1611353277",
+        "VmBoxBleController.clearQueue",
+        "VmBoxBleController.connect",
+        "VmBoxBleController.crc16Ibm",
+        "VmBoxBleController.disconnect",
+        "VmBoxBleController.disposeAll",
+        "VmBoxBleController.enqueueFront",
+        "VmBoxBleController.get:tasks",
+        "VmBoxBleController.hexBE",
+        "VmBoxBleController.hexLE",
+        "VmBoxBleController.init",
+        "VmBoxBleController.packRequest",
+        "VmBoxBleController.payloadFor",
+        "VmBoxBleController.performAudit",
+        "VmBoxBleController.startTasksProcess",
+        "VmBoxBleController.tryHandleLine",
+        "VmBoxBleController.unpackResponse",
+        "VmConnectionState._enumToString@0150898",
+        "VmTask.VmTask.",
+        "VmTask.dyn:get:id",
+        "VmTaskState._enumToString@0150898"
+      ],
+      "classes": [
+        "AuditCode",
+        "VmBoxBleController",
+        "VmConnectionState",
+        "VmTask",
+        "VmTaskState"
+      ]
+    },
+    {
+      "url": "package:vmstock/visitor/states/working_visit.dart",
+      "class_count": 1,
+      "func_count": 44,
+      "functions": [
+        "WorkingVisit.<anonymous closure>",
+        "WorkingVisit.<anonymous closure>",
+        "WorkingVisit.<anonymous closure>",
+        "WorkingVisit.<anonymous closure>",
+        "WorkingVisit.<anonymous closure>",
+        "WorkingVisit.<anonymous closure>",
+        "WorkingVisit.<anonymous closure>",
+        "WorkingVisit.<anonymous closure>",
+        "WorkingVisit.<anonymous closure>",
+        "WorkingVisit.<anonymous closure>",
+        "WorkingVisit.<anonymous closure>",
+        "WorkingVisit.<anonymous closure>",
+        "WorkingVisit.<anonymous closure>",
+        "WorkingVisit.WorkingVisit.",
+        "WorkingVisit._incrementScheduleFinishedCount@1536031463",
+        "WorkingVisit._mergeItems@1536031463",
+        "WorkingVisit._persistLocally@1536031463",
+        "WorkingVisit._persistLocally@1536031463",
+        "WorkingVisit._schedulePersist@1536031463",
+        "WorkingVisit.addZeroedItem",
+        "WorkingVisit.clearCache",
+        "WorkingVisit.clearPendingSync",
+        "WorkingVisit.clearTaskPendingSync",
+        "WorkingVisit.completeRestock",
+        "WorkingVisit.finishVisit",
+        "WorkingVisit.get:I",
+        "WorkingVisit.get:hasRequiredChecklistFields",
+        "WorkingVisit.isChecklistCompleted",
+        "WorkingVisit.isItemZeroed",
+        "WorkingVisit.isTaskCompleted",
+        "WorkingVisit.isTaskPendingSync",
+        "WorkingVisit.loadFromCache",
+        "WorkingVisit.loadTaskStatusOnly",
+        "WorkingVisit.notifyAndSync",
+        "WorkingVisit.notifyLocal",
+        "WorkingVisit.removeZeroedItem",
+        "WorkingVisit.requiredOk",
+        "WorkingVisit.set:visit",
+        "WorkingVisit.setTaskCompletionStatus",
+        "WorkingVisit.toggleCounting",
+        "WorkingVisit.updateChecklist",
+        "WorkingVisit.updateLastRestock",
+        "WorkingVisit.updatePhotos",
+        "WorkingVisit.updateVisitItem"
+      ],
+      "classes": [
+        "WorkingVisit"
+      ]
+    },
+    {
+      "url": "package:vmstock/visitor/visitor_routes.dart",
+      "class_count": 1,
+      "func_count": 1,
+      "functions": [
+        "VisitorRoutes.onGenerateRoute"
+      ],
+      "classes": [
+        "VisitorRoutes"
+      ]
+    }
+  ]
+}

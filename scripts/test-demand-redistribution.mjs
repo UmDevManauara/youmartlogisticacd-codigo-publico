@@ -1,0 +1,35 @@
+import {createServer} from 'node:http';
+import {readFile,readdir,mkdir} from 'node:fs/promises';
+import {resolve} from 'node:path';
+import {createRequire} from 'node:module';
+import assert from 'node:assert/strict';
+import {chromium} from '../pwa-repositor/node_modules/playwright/index.mjs';
+const require=createRequire(resolve('pwa-repositor/package.json')),{build}=require('esbuild');
+const bundle=await build({stdin:{contents:"import React,{useState,useEffect} from 'react';import{createRoot}from'react-dom/client';import Composer from './src/features/picklist-cd/vm-demand-composer';function App(){const[d,set]=useState(window.__fixtures);useEffect(()=>{window.__drafts=d},[d]);return <Composer options={undefined} optionsLoading={false} drafts={d} onDrafts={set} onCheckpoint={()=>{}} onBusy={()=>{}} onCreated={()=>{}} onReload={()=>{}}/>;}createRoot(document.getElementById('root')).render(<App/>);",resolveDir:process.cwd(),loader:'tsx'},bundle:true,write:false,format:'esm',platform:'browser',jsx:'automatic',alias:{'@':resolve('src')},loader:{'.css':'empty'},plugins:[{name:'fixtures',setup(b){b.onLoad({filter:/cd-api\.ts$/},()=>({contents:"export const cdCall=()=>{throw Error('No API mutation allowed in redistribution test')};",loader:'js'}));b.onLoad({filter:/\.functions\.ts$/},async a=>({contents:[...(await readFile(a.path,'utf8')).matchAll(/export\s+(?:async\s+)?(?:const|function)\s+(\w+)/g)].map(m=>`export const ${m[1]}=()=>Promise.resolve([]);`).join('\n'),loader:'js'}));}}]});
+const css=(await Promise.all((await readdir('.output/public/assets')).filter(f=>f.endsWith('.css')).map(f=>readFile('.output/public/assets/'+f,'utf8')))).join('\n');
+const server=createServer((req,res)=>{res.setHeader('Content-Type',req.url==='/app.js'?'text/javascript':req.url==='/app.css'?'text/css':'text/html');res.end(req.url==='/app.js'?bundle.outputFiles[0].text:req.url==='/app.css'?css:'<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/app.css"><body class="theme-light"><div id="root"></div><script type="module" src="/app.js"></script>');});
+await new Promise(r=>server.listen(0,'127.0.0.1',r));const browser=await chromium.launch();
+try{
+ const page=await browser.newPage({viewport:{width:1280,height:900}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.addInitScript(()=>{window.__fixtures=[['A',3,6],['B',0,0],['C',0,0]].map(([key,balance,quantity])=>({key,requestId:'00000000-0000-4000-8000-000000000001',locationId:key.charCodeAt(0),locationName:`Loja ${key}`,categoryName:'Mercearia',categoryId:3,state:quantity?'ready':'empty',quantities:{41:quantity},preview:{machineId:30,installationId:20,categoryId:3,planogramId:9,fingerprint:'a'.repeat(64),excluded:[],lines:[{id:41,productId:501,distributionCenterId:1,name:'Arroz fixture',balance,par:10,quantity:6,available:6}]}}));});
+ await page.goto(`http://127.0.0.1:${server.address().port}`);
+ const auto=page.getByRole('button',{name:'Redistribuir produtos com baixo estoque',exact:true}),manual=page.getByRole('button',{name:'Redistribuir um produto',exact:true});
+ assert.match(await auto.getAttribute('title'),/saldo zero/);assert.match(await manual.getAttribute('title'),/sem ultrapassar/);
+ const open=async()=>{await manual.click();await page.getByRole('dialog').getByRole('group',{name:'Selecionar produto para redistribuir'}).getByRole('button').filter({hasText:'Arroz fixture'}).click();};
+ const plus=store=>page.getByRole('button',{name:new RegExp(`^Adicionar para Loja ${store}`)}),minus=store=>page.getByRole('button',{name:new RegExp(`^Retirar de Loja ${store}`)});
+ await open();assert.equal(await plus('B').isDisabled(),true);
+ await minus('A').click();await plus('B').click();assert.equal(await plus('C').isDisabled(),true);
+ assert.deepEqual(await page.evaluate(()=>window.__drafts.map(d=>d.quantities[41])),[6,0,0]);
+ await page.getByRole('button',{name:'Cancelar',exact:true}).click();
+ await auto.click();await page.waitForFunction(()=>window.__drafts[1].quantities[41]===3);
+ assert.deepEqual(await page.evaluate(()=>window.__drafts.map(d=>d.quantities[41])),[0,3,3]);
+ await open();await minus('B').click();await plus('A').click();
+ await mkdir('.local',{recursive:true});await page.screenshot({path:'.local/product-redistribution.png',fullPage:true});
+ await page.getByRole('button',{name:'Aplicar distribuição',exact:true}).click();
+ await page.waitForFunction(()=>window.__drafts[0].quantities[41]===1);
+ assert.deepEqual(await page.evaluate(()=>window.__drafts.map(d=>d.quantities[41])),[1,2,3]);
+ await open();await page.setViewportSize({width:412,height:915});
+ const bounds=await page.getByRole('dialog').boundingBox();assert.ok(bounds.x>=0&&bounds.width<=412);
+ await page.keyboard.press('Escape');assert.equal(await page.getByRole('dialog').count(),0);
+ assert.deepEqual(errors,[]);console.log('PASS: both button hints, zero-stock priority, RPG-style free pool, stock caps, cancel without changes, staged apply and Escape. No API writes.');
+}finally{await browser.close();await new Promise(r=>server.close(r));}

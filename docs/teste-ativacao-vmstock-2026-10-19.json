@@ -1,0 +1,45 @@
+{
+  "date": "2026-10-19",
+  "login": {
+    "method": "POST",
+    "path": "/api/v1/vmstock_app/login",
+    "http": 200,
+    "responseKeys": [
+      "operator"
+    ]
+  },
+  "reads": {
+    "pick_lists": {
+      "http": 200,
+      "count": 75
+    },
+    "pick_lists/6002293": {
+      "http": 200
+    },
+    "pick_lists/6002293/items": {
+      "http": 200
+    }
+  },
+  "testPicklist": {
+    "id": 6002293,
+    "status": "confirmed",
+    "separate_status": "pending",
+    "items_count": 1,
+    "separate_items_count": 0,
+    "location": {
+      "id": 182548,
+      "name": "Youmart CD"
+    }
+  },
+  "items": [
+    {
+      "id": 1085260045,
+      "pick_list_id": 6002293,
+      "quantity": 2,
+      "separated": false,
+      "separated_quantity": null
+    }
+  ],
+  "conclusion": "Activation credential enables native login and reads. No separation or stock writes executed. Write contract still unverified.",
+  "credentials": "Excluded from repository; private temporary analysis files only."
+}

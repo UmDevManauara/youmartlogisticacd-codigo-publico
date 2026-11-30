@@ -1,0 +1,43 @@
+{
+  "date": "2026-10-19",
+  "authorization": "User requested undo stock effects of our tests.",
+  "picklists": {
+    "5990530": {
+      "status": "cancelled",
+      "action": "Already cancelled; no new change"
+    },
+    "6002250": {
+      "status": "cancelled",
+      "action": "Previously cancelled and reverified"
+    },
+    "6002293": {
+      "status": "cancelled",
+      "action": "Cancelled now via documented public DELETE",
+      "requestId": 1517,
+      "http": 204,
+      "verifiedNativeRead": true
+    }
+  },
+  "stock": {
+    "good_id": 1993984,
+    "distribution_center_id": 2313,
+    "before": {
+      "total_quantity": 2804,
+      "committed_quantity": 566
+    },
+    "after": {
+      "total_quantity": 2804,
+      "committed_quantity": 564
+    },
+    "reservationReleased": 2,
+    "availableBefore": 2238,
+    "availableAfter": 2240,
+    "initialPreTest": {
+      "total_quantity": 2804,
+      "committed_quantity": 564
+    }
+  },
+  "manualAdjustmentPerformed": false,
+  "restockPerformed": false,
+  "note": "Historical separation records preserved, demands cancelled. No replacement of whole stock balances or rollback of concurrent operations."
+}

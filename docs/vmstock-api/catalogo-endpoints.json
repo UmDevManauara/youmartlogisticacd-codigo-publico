@@ -1,0 +1,185 @@
+{
+  "analysis_date": "2026-10-19",
+  "host": "https://vmpay.vertitecnologia.com.br",
+  "scope": "Contrato observado, não OpenAPI oficial. null em body significa ausente/não reconstruído; consultar notes.",
+  "credentials": "Nenhum valor real incluído. access_token query nos testes nativos válidos.",
+  "legend": {
+    "T": "Testado ao vivo anteriormente",
+    "A": "Encontrado no APK"
+  },
+  "endpoints": [
+    {
+      "area": "activation",
+      "method": "POST",
+      "path": "/api/v1/vmstock_app/login/",
+      "source_method": "CommonRepository.login",
+      "evidence": "T+A",
+      "body": null,
+      "notes": "access_token e name no mapa da chamada; name encontrado estaticamente, sem teste de identificação preenchida. Header Authorization contém token no código. Query access_token comprovada.",
+      "native": true
+    },
+    {
+      "area": "separation",
+      "method": "GET",
+      "path": "/api/v1/vmstock_app/pick_lists",
+      "source_method": "SeparationRepository.fetchPickLists",
+      "evidence": "T+A",
+      "body": null,
+      "notes": "Cliente solicita per_page=10000; teto/paginação do servidor não comprovados.",
+      "native": true
+    },
+    {
+      "area": "separation",
+      "method": "GET",
+      "path": "/api/v1/vmstock_app/pick_lists/{pickListId}",
+      "source_method": "SeparationRepository.fetchCurrentPickList",
+      "evidence": "T+A",
+      "body": null,
+      "notes": null,
+      "native": true
+    },
+    {
+      "area": "separation",
+      "method": "GET",
+      "path": "/api/v1/vmstock_app/pick_lists/{pickListId}/items",
+      "source_method": "SeparationRepository.fetchPickListItems",
+      "evidence": "T+A",
+      "body": null,
+      "notes": "Cliente solicita per_page=10000.",
+      "native": true
+    },
+    {
+      "area": "separation",
+      "method": "POST",
+      "path": "/api/v1/vmstock_app/pick_lists/{pickListId}/start_separation",
+      "source_method": "SeparationRepository.startPickListSeparation",
+      "evidence": "T+A",
+      "body": null,
+      "notes": "Sem corpo de negócio; teste com {} aceito.",
+      "native": true
+    },
+    {
+      "area": "separation",
+      "method": "POST",
+      "path": "/api/v1/vmstock_app/pick_lists/{pickListId}/items/{itemId}",
+      "source_method": "SeparationRepository.separateItem",
+      "evidence": "T+A",
+      "body": {
+        "pick_list_item": {
+          "quantity_was": 0,
+          "quantity_new": 2
+        }
+      },
+      "notes": "Somente transição 0->2 comprovada; exemplo não é incremento automático.",
+      "native": true
+    },
+    {
+      "area": "separation",
+      "method": "DELETE",
+      "path": "/api/v1/vmstock_app/pick_lists/{pickListId}/items/{itemId}",
+      "source_method": "SeparationRepository.deleteSeparatedItem",
+      "evidence": "A",
+      "body": null,
+      "notes": "Não testado.",
+      "native": true
+    },
+    {
+      "area": "separation",
+      "method": "DELETE",
+      "path": "/api/v1/vmstock_app/pick_lists/{pickListId}/cancel_items",
+      "source_method": "SeparationRepository.deleteListSeparatedItems",
+      "evidence": "A",
+      "body": null,
+      "notes": "Mapa pick_list_items_id localizado; posição query/corpo ainda não confirmada.",
+      "native": true
+    },
+    {
+      "area": "separation",
+      "method": "POST",
+      "path": "/api/v1/vmstock_app/pick_lists/{pickListId}/finish_separation",
+      "source_method": "SeparationRepository.finishPickListSeparation",
+      "evidence": "T+A",
+      "body": null,
+      "notes": "POST sem corpo comprovado. Exige início e todos os itens registrados.",
+      "native": true
+    },
+    {
+      "area": "visits",
+      "method": "POST",
+      "path": "/api/v1/visitor_app/login/",
+      "source_method": "CommonRepository.login",
+      "evidence": "A",
+      "body": null,
+      "notes": "Modo Visitas; credencial própria.",
+      "native": true
+    },
+    {
+      "area": "visits",
+      "method": "GET",
+      "path": "/api/v1/visitor_app/scheduled_visits",
+      "source_method": "VisitorRepository.getScheduledVisits",
+      "evidence": "A",
+      "body": null,
+      "notes": "Query start_date/end_date yyyy-MM-dd.",
+      "native": true
+    },
+    {
+      "area": "visits",
+      "method": "GET",
+      "path": "/api/v1/visitor_app/scheduled_visits/{id}",
+      "source_method": "VisitorRepository.fetchVisits",
+      "evidence": "A",
+      "body": null,
+      "notes": null,
+      "native": true
+    },
+    {
+      "area": "visits",
+      "method": "PATCH",
+      "path": "/api/v1/visitor_app/scheduled_visits/{id}",
+      "source_method": "VisitorRepository.patchVisit",
+      "evidence": "A",
+      "body": null,
+      "notes": "Corpo de PatchService; esquema completo não validado.",
+      "native": true
+    },
+    {
+      "area": "visits",
+      "method": "POST",
+      "path": "/api/v1/visitor_app/restocks",
+      "source_method": "VisitorRepository.postRestock",
+      "evidence": "A",
+      "body": {
+        "checkpoint_id": "<ID>"
+      },
+      "notes": "Pode aplicar abastecimento. Não executado.",
+      "native": true
+    },
+    {
+      "area": "visits",
+      "method": "POST",
+      "path": "/api/v1/visitor_app/visit_photos",
+      "source_method": "VisitorRepository.postVisitPhoto",
+      "evidence": "A",
+      "body": {
+        "visit_photo": {
+          "checkpoint_id": "<ID>",
+          "furniture_type_id": "<ID>",
+          "identification": "<TEXTO>",
+          "moment": "<VALOR_A_VALIDAR>",
+          "image_data": "<IMAGEM>"
+        }
+      },
+      "notes": "Formato, tipos e limites ainda não validados.",
+      "native": true
+    },
+    {
+      "area": "public-api",
+      "method": "DELETE",
+      "path": "/api/v1/machines/{machineId}/installations/{installationId}/pick_lists/{id}",
+      "evidence": "T+documentação fornecida",
+      "native": false,
+      "notes": "Cancela demanda pendente, libera sua reserva e preserva histórico. Credencial pública distinta da nativa."
+    }
+  ]
+}

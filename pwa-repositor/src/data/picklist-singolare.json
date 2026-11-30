@@ -1,0 +1,772 @@
+{
+  "id": "vm-5971902",
+  "vmPicklistId": 5971902,
+  "installationId": 120464,
+  "vmLocationId": 190234,
+  "geralStoreId": "",
+  "storeName": "Singolare",
+  "source": "Cópia histórica de pick_list_shipments sincronizado do VM; sem vínculo Geral confirmado.",
+  "downloadedAt": "2026-10-14",
+  "createdAt": "2026-10-12",
+  "appliedAt": "2026-10-12T11:29:29Z",
+  "products": [
+    {
+      "id": "10688458",
+      "name": "Absorvente Sempre Livre - Adapt Plus Noite e Dia 8un",
+      "quantity": 6,
+      "barcodes": [
+        "7891010035631"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 56423,
+      "categoryName": "Perfumaria/Higiene"
+    },
+    {
+      "id": "1994064",
+      "name": "Amendoim Japones Dori 70g",
+      "quantity": 4,
+      "barcodes": [
+        "7896058500738"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 291027,
+      "categoryName": "Mercearia Salgada"
+    },
+    {
+      "id": "17974005",
+      "name": "Amendoim Sem Pele Elma Chips 100g",
+      "quantity": 1,
+      "barcodes": [
+        "7892840814748"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 291027,
+      "categoryName": "Mercearia Salgada"
+    },
+    {
+      "id": "39838310",
+      "name": "ARROZ BRANCO TIO JOÃO 1KG",
+      "quantity": 1,
+      "barcodes": [
+        "7893500020110"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 292628,
+      "categoryName": "Mercearia Seca"
+    },
+    {
+      "id": "46325140",
+      "name": "Batata Lays Classica 62g",
+      "quantity": 2,
+      "barcodes": [],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 56426,
+      "categoryName": "Snacks"
+    },
+    {
+      "id": "8137927",
+      "name": "Batata Pringles Original 120g",
+      "quantity": 2,
+      "barcodes": [
+        "7896004006482"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 56426,
+      "categoryName": "Snacks"
+    },
+    {
+      "id": "46325171",
+      "name": "Batata Ruffles Cebola e Salsa 115g",
+      "quantity": 2,
+      "barcodes": [],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 56426,
+      "categoryName": "Snacks"
+    },
+    {
+      "id": "8135318",
+      "name": "Batata Ruffles Cebola e Salsa 68g",
+      "quantity": 1,
+      "barcodes": [
+        "7892840823030"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 56426,
+      "categoryName": "Snacks"
+    },
+    {
+      "id": "8135334",
+      "name": "Batata Ruffles Churrasco 115g",
+      "quantity": 1,
+      "barcodes": [
+        "7892840818142"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 56426,
+      "categoryName": "Snacks"
+    },
+    {
+      "id": "8135321",
+      "name": "Batata Ruffles Churrasco 68g",
+      "quantity": 2,
+      "barcodes": [
+        "7892840818210"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 56426,
+      "categoryName": "Snacks"
+    },
+    {
+      "id": "46325148",
+      "name": "Batata Ruffles Original 115G",
+      "quantity": 4,
+      "barcodes": [],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 56426,
+      "categoryName": "Snacks"
+    },
+    {
+      "id": "1994170",
+      "name": "Batata Ruffles Original 68g",
+      "quantity": 2,
+      "barcodes": [
+        "7892840818203"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 56426,
+      "categoryName": "Snacks"
+    },
+    {
+      "id": "1994168",
+      "name": "Batata Ruffles Sabor Original 167g",
+      "quantity": 2,
+      "barcodes": [
+        "7892840253646"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 56426,
+      "categoryName": "Snacks"
+    },
+    {
+      "id": "13708263",
+      "name": "Biscoito Chocobiscuit Ao Leite 80g Bauducco",
+      "quantity": 2,
+      "barcodes": [
+        "7891962056500"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 56425,
+      "categoryName": "Mercearia Doce"
+    },
+    {
+      "id": "10835878",
+      "name": "Biscoito de Polvilho",
+      "quantity": 2,
+      "barcodes": [
+        "609963310302"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 56426,
+      "categoryName": "Snacks"
+    },
+    {
+      "id": "1994157",
+      "name": "Biscoito Nestlé Bono Recheado Chocolate 90g",
+      "quantity": 3,
+      "barcodes": [
+        "7891000305232"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 56425,
+      "categoryName": "Mercearia Doce"
+    },
+    {
+      "id": "10062201",
+      "name": "Biscoito Nestle Recheado Moça 140g",
+      "quantity": 1,
+      "barcodes": [
+        "7891000089255"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 56425,
+      "categoryName": "Mercearia Doce"
+    },
+    {
+      "id": "8227677",
+      "name": "Biscoito Recheado Bono Morango 90g",
+      "quantity": 1,
+      "barcodes": [
+        "7891000376959"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 56425,
+      "categoryName": "Mercearia Doce"
+    },
+    {
+      "id": "4875602",
+      "name": "Biscoito Recheado Oreo Chocolate 90g",
+      "quantity": 1,
+      "barcodes": [
+        "7622300873554"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 56425,
+      "categoryName": "Mercearia Doce"
+    },
+    {
+      "id": "40123450",
+      "name": "Bold Wafer Chocolate 40g",
+      "quantity": 12,
+      "barcodes": [
+        "7898755181432"
+      ],
+      "packSize": 12,
+      "separation": "boxes",
+      "categoryId": 221227,
+      "categoryName": "Saudabilidade"
+    },
+    {
+      "id": "1994142",
+      "name": "Caixa Bombons Garoto 250/220g",
+      "quantity": 3,
+      "barcodes": [
+        "7891008116632"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 56425,
+      "categoryName": "Mercearia Doce"
+    },
+    {
+      "id": "9442187",
+      "name": "Cheetos Bola de Queijo 33g/55g",
+      "quantity": 5,
+      "barcodes": [
+        "7892840822279"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 56426,
+      "categoryName": "Snacks"
+    },
+    {
+      "id": "1994158",
+      "name": "Cheetos Lua Parmesão 143G",
+      "quantity": 4,
+      "barcodes": [
+        "7892840822736"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 56426,
+      "categoryName": "Snacks"
+    },
+    {
+      "id": "1994159",
+      "name": "Cheetos Lua Permesão 35g",
+      "quantity": 4,
+      "barcodes": [
+        "7892840817909"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 56426,
+      "categoryName": "Snacks"
+    },
+    {
+      "id": "9421214",
+      "name": "Cheetos Requeijão 160g",
+      "quantity": 6,
+      "barcodes": [
+        "7892840822323"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 56426,
+      "categoryName": "Snacks"
+    },
+    {
+      "id": "9442193",
+      "name": "Cheetos Requeijão 40g",
+      "quantity": 5,
+      "barcodes": [
+        "7892840816254"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 56426,
+      "categoryName": "Snacks"
+    },
+    {
+      "id": "17527273",
+      "name": "Chocolate em Pó 50% Dois Frades Nestlé 200g",
+      "quantity": 1,
+      "barcodes": [
+        "7891000451304"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 291013,
+      "categoryName": "Matinal"
+    },
+    {
+      "id": "4027572",
+      "name": "Chocolate Garoto Baton Branco 16g",
+      "quantity": 30,
+      "barcodes": [
+        "78912366"
+      ],
+      "packSize": 30,
+      "separation": "boxes",
+      "categoryId": 56425,
+      "categoryName": "Mercearia Doce"
+    },
+    {
+      "id": "36072568",
+      "name": "Chocolate Ovomaltine 20g Hersheys",
+      "quantity": 18,
+      "barcodes": [
+        "7898292888788"
+      ],
+      "packSize": 18,
+      "separation": "boxes",
+      "categoryId": 56425,
+      "categoryName": "Mercearia Doce"
+    },
+    {
+      "id": "1994156",
+      "name": "Chocolate Twix 40g",
+      "quantity": 18,
+      "barcodes": [
+        "7896423470994"
+      ],
+      "packSize": 18,
+      "separation": "boxes",
+      "categoryId": 56425,
+      "categoryName": "Mercearia Doce"
+    },
+    {
+      "id": "4644409",
+      "name": "Club Social Recheado Queijo, Tomate E Manjericão 106g",
+      "quantity": 1,
+      "barcodes": [
+        "7622210661609"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 291027,
+      "categoryName": "Mercearia Salgada"
+    },
+    {
+      "id": "6139949",
+      "name": "Creme de leite Nestlé 300g em Lata",
+      "quantity": 2,
+      "barcodes": [
+        "7891000120101"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 291013,
+      "categoryName": "Matinal"
+    },
+    {
+      "id": "7829489",
+      "name": "Creme de Leite Nestle Cx 200g",
+      "quantity": 2,
+      "barcodes": [
+        "7891000126905"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 291013,
+      "categoryName": "Matinal"
+    },
+    {
+      "id": "7899865",
+      "name": "Cup Noodles Bolonhesa 72g",
+      "quantity": 3,
+      "barcodes": [
+        "7891079013120"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 291029,
+      "categoryName": "Massas"
+    },
+    {
+      "id": "1994082",
+      "name": "Cup Noodles Galinha Caipira 69g",
+      "quantity": 2,
+      "barcodes": [
+        "7891079013038"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 291029,
+      "categoryName": "Massas"
+    },
+    {
+      "id": "7899856",
+      "name": "Cup Noodles Nissin Miojo Carne Defumada 69g",
+      "quantity": 1,
+      "barcodes": [
+        "7891079013052"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 291029,
+      "categoryName": "Massas"
+    },
+    {
+      "id": "1994160",
+      "name": "Doritos Queijo Nacho 120g",
+      "quantity": 7,
+      "barcodes": [
+        "7892840822446"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 56426,
+      "categoryName": "Snacks"
+    },
+    {
+      "id": "1994162",
+      "name": "Doritos Queijo Nacho 75g",
+      "quantity": 5,
+      "barcodes": [
+        "7892840822347"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 56426,
+      "categoryName": "Snacks"
+    },
+    {
+      "id": "1994088",
+      "name": "Fermento Royal 100g",
+      "quantity": 1,
+      "barcodes": [
+        "7891048040003"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 291013,
+      "categoryName": "Matinal"
+    },
+    {
+      "id": "1994090",
+      "name": "Flocão Dona Clara 500g",
+      "quantity": 1,
+      "barcodes": [
+        "7896490288775"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 292628,
+      "categoryName": "Mercearia Seca"
+    },
+    {
+      "id": "23222337",
+      "name": "Garrafa Mentos Fresh Mint Azul 56g",
+      "quantity": 6,
+      "barcodes": [
+        "78922327"
+      ],
+      "packSize": 6,
+      "separation": "boxes",
+      "categoryId": 56425,
+      "categoryName": "Mercearia Doce"
+    },
+    {
+      "id": "1994092",
+      "name": "Ketchup Heinz 260g",
+      "quantity": 3,
+      "barcodes": [
+        "7896102000382"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 292633,
+      "categoryName": "Molhos"
+    },
+    {
+      "id": "46326261",
+      "name": "Kinder Bueno White 39g",
+      "quantity": 30,
+      "barcodes": [],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 56425,
+      "categoryName": "Mercearia Doce"
+    },
+    {
+      "id": "1994099",
+      "name": "Maionese Heinz 215g",
+      "quantity": 1,
+      "barcodes": [
+        "7896102584189"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 292633,
+      "categoryName": "Molhos"
+    },
+    {
+      "id": "46326665",
+      "name": "Maionese Heinz Sache 190g",
+      "quantity": 2,
+      "barcodes": [],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 292633,
+      "categoryName": "Molhos"
+    },
+    {
+      "id": "1994106",
+      "name": "Milho Para Pipoca Dona Clara 400g",
+      "quantity": 2,
+      "barcodes": [
+        "7896045114290"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 291013,
+      "categoryName": "Matinal"
+    },
+    {
+      "id": "10062197",
+      "name": "Moça Flakes 120g",
+      "quantity": 2,
+      "barcodes": [
+        "7891000050927"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 291013,
+      "categoryName": "Matinal"
+    },
+    {
+      "id": "1994043",
+      "name": "Multiuso Veja/Ypê Tradicional 500ml",
+      "quantity": 1,
+      "barcodes": [
+        "7898908483895"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 292629,
+      "categoryName": "Limpeza Geral"
+    },
+    {
+      "id": "23416982",
+      "name": "Nescau Ball Pacote 75g",
+      "quantity": 12,
+      "barcodes": [
+        "7891000338285"
+      ],
+      "packSize": 12,
+      "separation": "boxes",
+      "categoryId": 56425,
+      "categoryName": "Mercearia Doce"
+    },
+    {
+      "id": "1994047",
+      "name": "Papel Toalha Scala",
+      "quantity": 1,
+      "barcodes": [
+        "7896006413851"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 292629,
+      "categoryName": "Limpeza Geral"
+    },
+    {
+      "id": "1994163",
+      "name": "Passatempo Chocolate 130g",
+      "quantity": 4,
+      "barcodes": [
+        "7891000241356"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 56425,
+      "categoryName": "Mercearia Doce"
+    },
+    {
+      "id": "44541478",
+      "name": "Pipoca Mitoka Doce 15G",
+      "quantity": 10,
+      "barcodes": [
+        "7897412400039"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 56426,
+      "categoryName": "Snacks"
+    },
+    {
+      "id": "44541474",
+      "name": "Pipoca Mitoka Salgada 25G",
+      "quantity": 10,
+      "barcodes": [
+        "7897412400121"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 56426,
+      "categoryName": "Snacks"
+    },
+    {
+      "id": "5668305",
+      "name": "Prato Descartáveis C/10un",
+      "quantity": 1,
+      "barcodes": [
+        "7896030800184"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 291022,
+      "categoryName": "Descartavel"
+    },
+    {
+      "id": "16797856",
+      "name": "Ração Adulto Raças Pequena Pedigre 900g",
+      "quantity": 1,
+      "barcodes": [
+        "7896029082447"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 127788,
+      "categoryName": "Pet"
+    },
+    {
+      "id": "17809767",
+      "name": "Sabonete em Barra Protex Fragancias 85g",
+      "quantity": 1,
+      "barcodes": [
+        "7891024035047"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 56423,
+      "categoryName": "Perfumaria/Higiene"
+    },
+    {
+      "id": "17107058",
+      "name": "Saco de Lixo Ecoforte 50Lt - 10 und",
+      "quantity": 1,
+      "barcodes": [
+        "0751320847096"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 291022,
+      "categoryName": "Descartavel"
+    },
+    {
+      "id": "44541445",
+      "name": "Salg Mittos de Queijo 35G",
+      "quantity": 12,
+      "barcodes": [
+        "7897412400152"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 56426,
+      "categoryName": "Snacks"
+    },
+    {
+      "id": "16797962",
+      "name": "Tapete Higienico 80x60 7un",
+      "quantity": 2,
+      "barcodes": [
+        "7899069400066"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 127788,
+      "categoryName": "Pet"
+    },
+    {
+      "id": "28646340",
+      "name": "Vanish Roupas Brancas White Sache 200ml",
+      "quantity": 1,
+      "barcodes": [
+        "7891035001529"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 291021,
+      "categoryName": "Lava Roupa"
+    },
+    {
+      "id": "1994132",
+      "name": "Vinagre de Álcool colorido Maçã Virrosas 500ml",
+      "quantity": 1,
+      "barcodes": [
+        "7897006310133"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 377640,
+      "categoryName": "Temperos e Condimentos"
+    },
+    {
+      "id": "7884633",
+      "name": "Wafer Bono Morango 140g",
+      "quantity": 2,
+      "barcodes": [
+        "7891000285626"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 56425,
+      "categoryName": "Mercearia Doce"
+    },
+    {
+      "id": "7884663",
+      "name": "Wafer Negresco 110g",
+      "quantity": 1,
+      "barcodes": [
+        "7891000077962"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 56425,
+      "categoryName": "Mercearia Doce"
+    },
+    {
+      "id": "7884658",
+      "name": "Wafer Prestigio 110g",
+      "quantity": 4,
+      "barcodes": [
+        "7891000077924"
+      ],
+      "packSize": 1,
+      "separation": "boxes",
+      "categoryId": 56425,
+      "categoryName": "Mercearia Doce"
+    }
+  ]
+}

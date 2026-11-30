@@ -1,0 +1,363 @@
+{
+  "date": "2026-10-19",
+  "reference": {
+    "id": 6002293,
+    "machineId": 51634,
+    "installationId": 147025
+  },
+  "product": {
+    "id": 1993984,
+    "name": "Coca Cola Zero 1,5 lts",
+    "lineId": 1085260045
+  },
+  "attempts": [
+    {
+      "operation": "create",
+      "quantity": 3,
+      "supplyCategoryId": 9865
+    },
+    {
+      "operation": "edit quantity",
+      "transport": "POST with X-HTTP-Method-Override: PATCH",
+      "payload": {
+        "pick_list": {
+          "items_attributes": [
+            {
+              "id": 1085260045,
+              "quantity": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "operation": "try separation status",
+      "transport": "POST with X-HTTP-Method-Override: PATCH",
+      "payload": {
+        "pick_list": {
+          "separate_status": "separated",
+          "items_attributes": [
+            {
+              "id": 1085260045,
+              "quantity": 2
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "conclusion": "Quantidade 3->2 e reserva 567->566 pela edicao publica. Saldo total CD 2804 inalterado; saldo loja 8 inalterado. Campo separate_status no payload nao foi aplicado: resposta200 e consulta posterior mantiveram pending, statusconfirmed e pendingtrue. Nao equivale a finalizacao nativaVMstock. Teste permanece pendente naYoumartCD com 2 unidades reservadas, sem aplicarabastecimento. Nenhuma edicao do teste anterior6002250.",
+  "creation": [
+    {
+      "created": "2026-10-19 13:55:17.580112+00",
+      "id": 1478,
+      "snapshot": {
+        "created_at": "2026-10-19T13:55:29.000Z",
+        "distribution_center_id": 2313,
+        "group_id": 12332892,
+        "id": 6002293,
+        "items": [],
+        "notes": "TESTE CONTROLADO API - YOUMART CD - 19/10/2026 - tentar finalizacao via API - Coca Zero 1,5L - nao abastecer loja",
+        "pending": true,
+        "planogram_id": 1231957,
+        "routes": [
+          {
+            "id": 6547,
+            "name": "Géssica"
+          }
+        ],
+        "separate_status": "pending",
+        "status": "confirmed",
+        "supply_category_id": 9865,
+        "updated_at": "2026-10-19T13:55:29.000Z"
+      },
+      "status_code": 201
+    }
+  ],
+  "before": [
+    {
+      "created": "2026-10-19 13:53:13.453958+00",
+      "id": 1477,
+      "snapshot": {
+        "barcode": "7894900701753",
+        "category_id": 56421,
+        "created_at": "2023-01-03T15:37:46.000Z",
+        "external_id": null,
+        "id": 1993984,
+        "inventories": [
+          {
+            "committed_quantity": 564,
+            "distribution_center_id": 2313,
+            "total_quantity": 2804
+          }
+        ],
+        "manufacturer_id": 290782,
+        "name": "Coca Cola Zero 1,5 lts",
+        "type": "Product",
+        "upc_code": "178130",
+        "updated_at": "2026-06-17T02:38:18.000Z",
+        "url": "https://vmpay.vertitecnologia.com.br/api/v1/storables/1993984"
+      },
+      "status_code": 200
+    },
+    {
+      "created": "2026-10-19 13:55:44.853584+00",
+      "id": 1479,
+      "snapshot": {
+        "created_at": "2026-10-19T13:55:29.000Z",
+        "distribution_center_id": 2313,
+        "group_id": 12332892,
+        "id": 6002293,
+        "items": [
+          {
+            "barcodes": [
+              "7894900701753"
+            ],
+            "good_id": 1993984,
+            "id": 1085260045,
+            "ignore_reason": null,
+            "ignored": false,
+            "planogram_item_id": 213385228,
+            "quantity": 3
+          }
+        ],
+        "notes": "TESTE CONTROLADO API - YOUMART CD - 19/10/2026 - tentar finalizacao via API - Coca Zero 1,5L - nao abastecer loja",
+        "pending": true,
+        "planogram_id": 1231957,
+        "routes": [
+          {
+            "id": 6547,
+            "name": "Géssica"
+          }
+        ],
+        "separate_status": "pending",
+        "status": "confirmed",
+        "supply_category_id": 9865,
+        "updated_at": "2026-10-19T13:55:29.000Z"
+      },
+      "status_code": 200
+    },
+    {
+      "created": "2026-10-19 13:55:44.853584+00",
+      "id": 1480,
+      "snapshot": {
+        "barcode": "7894900701753",
+        "category_id": 56421,
+        "created_at": "2023-01-03T15:37:46.000Z",
+        "external_id": null,
+        "id": 1993984,
+        "inventories": [
+          {
+            "committed_quantity": 567,
+            "distribution_center_id": 2313,
+            "total_quantity": 2804
+          }
+        ],
+        "manufacturer_id": 290782,
+        "name": "Coca Cola Zero 1,5 lts",
+        "type": "Product",
+        "upc_code": "178130",
+        "updated_at": "2026-06-17T02:38:18.000Z",
+        "url": "https://vmpay.vertitecnologia.com.br/api/v1/storables/1993984"
+      },
+      "status_code": 200
+    }
+  ],
+  "quantityResponse": [
+    {
+      "created": "2026-10-19 13:56:06.238808+00",
+      "id": 1481,
+      "snapshot": {
+        "created_at": "2026-10-19T13:55:29.000Z",
+        "distribution_center_id": 2313,
+        "group_id": 12332892,
+        "id": 6002293,
+        "items": [],
+        "notes": "TESTE CONTROLADO API - YOUMART CD - 19/10/2026 - tentar finalizacao via API - Coca Zero 1,5L - nao abastecer loja",
+        "pending": true,
+        "planogram_id": 1231957,
+        "routes": [
+          {
+            "id": 6547,
+            "name": "Géssica"
+          }
+        ],
+        "separate_status": "pending",
+        "status": "confirmed",
+        "supply_category_id": 9865,
+        "updated_at": "2026-10-19T13:56:07.000Z"
+      },
+      "status_code": 200
+    }
+  ],
+  "afterQuantity": [
+    {
+      "created": "2026-10-19 13:56:22.764512+00",
+      "id": 1482,
+      "snapshot": {
+        "created_at": "2026-10-19T13:55:29.000Z",
+        "distribution_center_id": 2313,
+        "group_id": 12332892,
+        "id": 6002293,
+        "items": [
+          {
+            "barcodes": [
+              "7894900701753"
+            ],
+            "good_id": 1993984,
+            "id": 1085260045,
+            "ignore_reason": null,
+            "ignored": false,
+            "planogram_item_id": 213385228,
+            "quantity": 2
+          }
+        ],
+        "notes": "TESTE CONTROLADO API - YOUMART CD - 19/10/2026 - tentar finalizacao via API - Coca Zero 1,5L - nao abastecer loja",
+        "pending": true,
+        "planogram_id": 1231957,
+        "routes": [
+          {
+            "id": 6547,
+            "name": "Géssica"
+          }
+        ],
+        "separate_status": "pending",
+        "status": "confirmed",
+        "supply_category_id": 9865,
+        "updated_at": "2026-10-19T13:56:07.000Z"
+      },
+      "status_code": 200
+    },
+    {
+      "created": "2026-10-19 13:56:22.764512+00",
+      "id": 1483,
+      "snapshot": {
+        "barcode": "7894900701753",
+        "category_id": 56421,
+        "created_at": "2023-01-03T15:37:46.000Z",
+        "external_id": null,
+        "id": 1993984,
+        "inventories": [
+          {
+            "committed_quantity": 566,
+            "distribution_center_id": 2313,
+            "total_quantity": 2804
+          }
+        ],
+        "manufacturer_id": 290782,
+        "name": "Coca Cola Zero 1,5 lts",
+        "type": "Product",
+        "upc_code": "178130",
+        "updated_at": "2026-06-17T02:38:18.000Z",
+        "url": "https://vmpay.vertitecnologia.com.br/api/v1/storables/1993984"
+      },
+      "status_code": 200
+    }
+  ],
+  "statusResponse": [
+    {
+      "created": "2026-10-19 13:56:52.455197+00",
+      "id": 1484,
+      "snapshot": {
+        "created_at": "2026-10-19T13:55:29.000Z",
+        "distribution_center_id": 2313,
+        "group_id": 12332892,
+        "id": 6002293,
+        "items": [],
+        "notes": "TESTE CONTROLADO API - YOUMART CD - 19/10/2026 - tentar finalizacao via API - Coca Zero 1,5L - nao abastecer loja",
+        "pending": true,
+        "planogram_id": 1231957,
+        "routes": [
+          {
+            "id": 6547,
+            "name": "Géssica"
+          }
+        ],
+        "separate_status": "pending",
+        "status": "confirmed",
+        "supply_category_id": 9865,
+        "updated_at": "2026-10-19T13:56:07.000Z"
+      },
+      "status_code": 200
+    }
+  ],
+  "after": [
+    {
+      "created": "2026-10-19 13:57:24.390844+00",
+      "id": 1486,
+      "snapshot": {
+        "created_at": "2026-10-19T13:55:29.000Z",
+        "distribution_center_id": 2313,
+        "group_id": 12332892,
+        "id": 6002293,
+        "items": [
+          {
+            "barcodes": [
+              "7894900701753"
+            ],
+            "good_id": 1993984,
+            "id": 1085260045,
+            "ignore_reason": null,
+            "ignored": false,
+            "planogram_item_id": 213385228,
+            "quantity": 2
+          }
+        ],
+        "notes": "TESTE CONTROLADO API - YOUMART CD - 19/10/2026 - tentar finalizacao via API - Coca Zero 1,5L - nao abastecer loja",
+        "pending": true,
+        "planogram_id": 1231957,
+        "routes": [
+          {
+            "id": 6547,
+            "name": "Géssica"
+          }
+        ],
+        "separate_status": "pending",
+        "status": "confirmed",
+        "supply_category_id": 9865,
+        "updated_at": "2026-10-19T13:56:07.000Z"
+      },
+      "status_code": 200
+    },
+    {
+      "created": "2026-10-19 13:57:24.390844+00",
+      "id": 1487,
+      "snapshot": {
+        "barcode": "7894900701753",
+        "category_id": 56421,
+        "created_at": "2023-01-03T15:37:46.000Z",
+        "external_id": null,
+        "id": 1993984,
+        "inventories": [
+          {
+            "committed_quantity": 566,
+            "distribution_center_id": 2313,
+            "total_quantity": 2804
+          }
+        ],
+        "manufacturer_id": 290782,
+        "name": "Coca Cola Zero 1,5 lts",
+        "type": "Product",
+        "upc_code": "178130",
+        "updated_at": "2026-06-17T02:38:18.000Z",
+        "url": "https://vmpay.vertitecnologia.com.br/api/v1/storables/1993984"
+      },
+      "status_code": 200
+    },
+    {
+      "created": "2026-10-19 13:57:24.390844+00",
+      "id": 1488,
+      "snapshot": {
+        "id": 147025,
+        "location_id": 182548,
+        "product": [
+          {
+            "current_balance": 8,
+            "good_id": 1993984
+          }
+        ]
+      },
+      "status_code": 200
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "name": "emissor-youmart",
+  "version": "1.1.0",
+  "description": "Emissor de etiquetas 100 x 50 mm do Youmart Logística",
+  "main": "src/main.cjs",
+  "author": "Youmart",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "predist": "node ../scripts/build-emissor-label.mjs",
+    "start": "electron .",
+    "dist": "electron-builder --win nsis"
+  },
+  "dependencies": {
+    "qrcode": "1.5.4"
+  },
+  "devDependencies": {
+    "electron": "39.2.6",
+    "electron-builder": "26.0.12"
+  },
+  "build": {
+    "appId": "br.com.youmart.emissor",
+    "productName": "Emissor Youmart",
+    "asar": true,
+    "files": [
+      "src/**/*",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "resources/raw-print.ps1",
+        "to": "raw-print.ps1"
+      },
+      {
+        "from": "resources/icon.png",
+        "to": "icon.png"
+      }
+    ],
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "artifactName": "Emissor-Youmart-Setup-${version}.${ext}",
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Emissor Youmart",
+      "runAfterFinish": true,
+      "deleteAppDataOnUninstall": false
+    }
+  }
+}

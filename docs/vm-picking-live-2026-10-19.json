@@ -1,0 +1,252 @@
+{
+  "checkedAt": "2026-10-19",
+  "mode": "READ_ONLY",
+  "pendingReference": {
+    "id": 6001150,
+    "machineId": 52036,
+    "installationId": 120464
+  },
+  "reads": [
+    {
+      "created": "2026-10-19 13:36:32.9182+00",
+      "id": 1452,
+      "snapshot": {
+        "created_at": "2026-10-15T14:35:04.000Z",
+        "distribution_center_id": 2313,
+        "group_id": 12269788,
+        "id": 5990530,
+        "items": [
+          {
+            "alternative_quantity": null,
+            "barcodes": [
+              "7897412400039"
+            ],
+            "good_id": 44541478,
+            "id": 1082162773,
+            "ignore_reason": null,
+            "ignored": false,
+            "planogram_item_alternative_id": null,
+            "planogram_item_id": 240038517,
+            "quantity": 3
+          },
+          {
+            "alternative_quantity": null,
+            "barcodes": [
+              "7897412400121"
+            ],
+            "good_id": 44541474,
+            "id": 1082162774,
+            "ignore_reason": null,
+            "ignored": false,
+            "planogram_item_alternative_id": null,
+            "planogram_item_id": 240037105,
+            "quantity": 2
+          }
+        ],
+        "notes": "TESTE CONTROLADO YOUMART CD - 15/10/2026 - verificar estoque antes/depois da separacao VMstock - Snacks: 3 doces + 3 salgadas",
+        "pending": false,
+        "planogram_id": 1231957,
+        "routes": [
+          {
+            "id": 6547,
+            "name": "Géssica"
+          }
+        ],
+        "separate_status": "separated",
+        "supply_category_id": 10095,
+        "updated_at": "2026-10-15T15:31:09.000Z"
+      },
+      "status_code": 200
+    },
+    {
+      "created": "2026-10-19 13:36:32.9182+00",
+      "id": 1453,
+      "snapshot": {
+        "barcode": "7897412400039",
+        "category_id": 56426,
+        "created_at": "2026-09-07T13:17:25.000Z",
+        "external_id": null,
+        "id": 44541478,
+        "inventories": [
+          {
+            "committed_quantity": 96,
+            "distribution_center_id": 2313,
+            "total_quantity": 407
+          }
+        ],
+        "manufacturer_id": 290783,
+        "name": "Pipoca Mitoka Doce 15G",
+        "type": "Product",
+        "upc_code": "0039",
+        "updated_at": "2026-09-07T14:29:39.000Z",
+        "url": "https://vmpay.vertitecnologia.com.br/api/v1/storables/44541478"
+      },
+      "status_code": 200
+    },
+    {
+      "created": "2026-10-19 13:36:32.9182+00",
+      "id": 1454,
+      "snapshot": {
+        "barcode": "7897412400121",
+        "category_id": 56426,
+        "created_at": "2026-09-07T13:15:15.000Z",
+        "external_id": null,
+        "id": 44541474,
+        "inventories": [
+          {
+            "committed_quantity": 102,
+            "distribution_center_id": 2313,
+            "total_quantity": 231
+          }
+        ],
+        "manufacturer_id": 290783,
+        "name": "Pipoca Mitoka Salgada 25G",
+        "type": "Product",
+        "upc_code": "0121",
+        "updated_at": "2026-09-07T14:29:39.000Z",
+        "url": "https://vmpay.vertitecnologia.com.br/api/v1/storables/44541474"
+      },
+      "status_code": 200
+    },
+    {
+      "created": "2026-10-19 13:38:27.066742+00",
+      "id": 1456,
+      "snapshot": [
+        {
+          "created_at": "2026-10-19T10:19:12.000Z",
+          "distribution_center_id": 2313,
+          "id": 6001150,
+          "installation_id": 120464,
+          "machine_id": 52036,
+          "routes": [],
+          "separate_status": "pending",
+          "status": "confirmed",
+          "supply_category_id": 10105
+        }
+      ],
+      "status_code": 200
+    },
+    {
+      "created": "2026-10-19 13:39:36.352854+00",
+      "id": 1457,
+      "snapshot": {
+        "created_at": "2026-10-19T10:19:12.000Z",
+        "distribution_center_id": 2313,
+        "group_id": 12329747,
+        "id": 6001150,
+        "items": [
+          {
+            "barcodes": [
+              "2923300007754"
+            ],
+            "good_id": 25676095,
+            "id": 1084975794,
+            "ignore_reason": null,
+            "ignored": false,
+            "planogram_item_id": 194461234,
+            "quantity": 0
+          },
+          {
+            "barcodes": [
+              "2923100007756"
+            ],
+            "good_id": 25676080,
+            "id": 1084975795,
+            "ignore_reason": null,
+            "ignored": false,
+            "planogram_item_id": 194457808,
+            "quantity": 0
+          },
+          {
+            "barcodes": [
+              "7896002360326"
+            ],
+            "good_id": 25489063,
+            "id": 1084975796,
+            "ignore_reason": null,
+            "ignored": false,
+            "planogram_item_id": 193714363,
+            "quantity": 0
+          },
+          {
+            "barcodes": [
+              "7896002311410",
+              "7891962051338"
+            ],
+            "good_id": 18112044,
+            "id": 1084975797,
+            "ignore_reason": null,
+            "ignored": false,
+            "planogram_item_id": 174531901,
+            "quantity": 0
+          },
+          {
+            "barcodes": [
+              "7896289210062"
+            ],
+            "good_id": 5990599,
+            "id": 1084975798,
+            "ignore_reason": null,
+            "ignored": false,
+            "planogram_item_id": 171761713,
+            "quantity": 1
+          },
+          {
+            "barcodes": [
+              "7896289210017",
+              "7896289210031"
+            ],
+            "good_id": 1994114,
+            "id": 1084975799,
+            "ignore_reason": null,
+            "ignored": false,
+            "planogram_item_id": 171761686,
+            "quantity": 2
+          },
+          {
+            "barcodes": [
+              "7896289210130"
+            ],
+            "good_id": 1994115,
+            "id": 1084975800,
+            "ignore_reason": null,
+            "ignored": false,
+            "planogram_item_id": 171761687,
+            "quantity": 0
+          },
+          {
+            "barcodes": [
+              "7896289210352"
+            ],
+            "good_id": 1994116,
+            "id": 1084975801,
+            "ignore_reason": null,
+            "ignored": false,
+            "planogram_item_id": 171761688,
+            "quantity": 2
+          },
+          {
+            "barcodes": [
+              "7896289210086"
+            ],
+            "good_id": 7315832,
+            "id": 1084975802,
+            "ignore_reason": null,
+            "ignored": false,
+            "planogram_item_id": 171761715,
+            "quantity": 4
+          }
+        ],
+        "notes": "",
+        "pending": true,
+        "planogram_id": 943574,
+        "routes": [],
+        "separate_status": "pending",
+        "status": "confirmed",
+        "supply_category_id": 10105,
+        "updated_at": "2026-10-19T10:19:13.000Z"
+      },
+      "status_code": 200
+    }
+  ]
+}

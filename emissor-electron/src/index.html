@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Emissor Youmart</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <img class="brand-logo" src="youmart-logo.png" alt="YouMart" />
+        <div>
+          <small>YOUMART LOGÍSTICA</small>
+          <h1>Emissor de etiquetas</h1>
+        </div>
+      </div>
+      <span id="connection" class="status">Conectando…</span>
+    </header>
+    <main>
+      <section class="setup">
+        <div>
+          <small>CADASTRO DO COMPUTADOR</small>
+          <h2 id="setup-title">Vincule este emissor</h2>
+          <p id="setup-copy">Digite o código abaixo em Gestão → Emissores.</p>
+        </div>
+        <div id="pair-code" class="pair-code">------</div>
+        <button id="new-code" class="secondary">Gerar outro código</button
+        ><label
+          >Impressora deste computador<select id="printer">
+            <option>Carregando impressoras…</option>
+          </select></label
+        >
+        <p class="note">
+          Depois do cadastro, a Gestão pode permanecer fechada. Este aplicativo recebe a fila
+          sozinho e inicia com o Windows.
+        </p>
+      </section>
+      <section class="history">
+        <div class="section-title">
+          <div>
+            <small>REGISTRO LOCAL</small>
+            <h2>Histórico de etiquetas</h2>
+          </div>
+          <span id="count">0 etiquetas</span>
+        </div>
+        <div class="history-layout">
+          <div id="items" class="items"></div>
+          <div id="preview" class="preview empty">
+            <p>Selecione uma etiqueta para visualizar</p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="renderer.js"></script>
+  </body>
+</html>

@@ -1,0 +1,187 @@
+{
+  "appliedAt": "2026-10-13T12:45:42.000Z",
+  "createdAt": "2026-10-12T16:24:44.000Z",
+  "downloadedAt": "2026-10-14T14:13:20.11658+00:00",
+  "geralStoreId": "39ded45e-6642-479a-b656-c35a08e4122e",
+  "id": "vm-5978138",
+  "installationId": 132972,
+  "products": [
+    {
+      "barcodes": [
+        "7896547500126",
+        "7896547500843"
+      ],
+      "id": "18815146",
+      "name": "Skarloff Ice Limão Grf VD 275ML",
+      "packSize": 6,
+      "quantity": 12,
+      "separation": "management",
+      "categoryId": 56420,
+      "categoryName": "Bebidas Álcoolicas"
+    },
+    {
+      "barcodes": [
+        "7896002111508"
+      ],
+      "id": "18815234",
+      "name": "51 Ice Mix Morango Laranja Grf Vd 275ml",
+      "packSize": 6,
+      "quantity": 12,
+      "separation": "management",
+      "categoryId": 56420,
+      "categoryName": "Bebidas Álcoolicas"
+    },
+    {
+      "barcodes": [
+        "7894900701753"
+      ],
+      "id": "1993984",
+      "name": "Coca Cola Zero 1,5 lts",
+      "packSize": 6,
+      "quantity": 12,
+      "separation": "management",
+      "categoryId": 56421,
+      "categoryName": "Bebidas Não Álcoolicas"
+    },
+    {
+      "barcodes": [
+        "7894900027006",
+        "7894900011753"
+      ],
+      "id": "1993985",
+      "name": "Coca Cola 1,5 lts",
+      "packSize": 6,
+      "quantity": 36,
+      "separation": "management",
+      "categoryId": 56421,
+      "categoryName": "Bebidas Não Álcoolicas"
+    },
+    {
+      "barcodes": [
+        "78936683"
+      ],
+      "id": "1993991",
+      "name": "Cerveja Heineken LN 330ml",
+      "packSize": 24,
+      "quantity": 24,
+      "separation": "management",
+      "categoryId": 56420,
+      "categoryName": "Bebidas Álcoolicas"
+    },
+    {
+      "barcodes": [
+        "7894900010015"
+      ],
+      "id": "1994001",
+      "name": "Coca Cola Lata 350ml",
+      "packSize": 12,
+      "quantity": 24,
+      "separation": "management",
+      "categoryId": 56421,
+      "categoryName": "Bebidas Não Álcoolicas"
+    },
+    {
+      "barcodes": [
+        "611269991000",
+        "9002490235192"
+      ],
+      "id": "1994009",
+      "name": "Red Bull 250ml",
+      "packSize": 4,
+      "quantity": 4,
+      "separation": "management",
+      "categoryId": 56421,
+      "categoryName": "Bebidas Não Álcoolicas"
+    },
+    {
+      "barcodes": [
+        "7891991299619",
+        "7891991299610"
+      ],
+      "id": "25159107",
+      "name": "Cerveja Michelob Ultra Long Neck Lager 330ml",
+      "packSize": 24,
+      "quantity": 48,
+      "separation": "management",
+      "categoryId": 56420,
+      "categoryName": "Bebidas Álcoolicas"
+    },
+    {
+      "barcodes": [
+        "7896002110419"
+      ],
+      "id": "28084510",
+      "name": "51 Ice Limão Grf Vd 275ml",
+      "packSize": 6,
+      "quantity": 6,
+      "separation": "management",
+      "categoryId": 56420,
+      "categoryName": "Bebidas Álcoolicas"
+    },
+    {
+      "barcodes": [
+        "7891149200504"
+      ],
+      "id": "31463019",
+      "name": "Cerveja Skol lata 350ml",
+      "packSize": 12,
+      "quantity": 12,
+      "separation": "management",
+      "categoryId": 56420,
+      "categoryName": "Bebidas Álcoolicas"
+    },
+    {
+      "barcodes": [
+        "9002490280901"
+      ],
+      "id": "31671675",
+      "name": "Red Bull Pomelo Sem Açucar 250ml",
+      "packSize": 4,
+      "quantity": 4,
+      "separation": "management",
+      "categoryId": 56421,
+      "categoryName": "Bebidas Não Álcoolicas"
+    },
+    {
+      "barcodes": [
+        "7898971187171"
+      ],
+      "id": "35872199",
+      "name": "Mini Empada de Frango do Ben 380g",
+      "packSize": 1,
+      "quantity": 1,
+      "separation": "boxes",
+      "categoryId": 76925,
+      "categoryName": "Congelados/Frios"
+    },
+    {
+      "barcodes": [
+        "7804320116846"
+      ],
+      "id": "40123166",
+      "name": "Vinho Chileno Tinto Concha y Toro Reservado Cabernet Sauvignon (750ml)",
+      "packSize": 1,
+      "quantity": 1,
+      "separation": "management",
+      "categoryId": 56420,
+      "categoryName": "Bebidas Álcoolicas"
+    },
+    {
+      "barcodes": [
+        "7891000359822",
+        "7891000388853"
+      ],
+      "id": "8797576",
+      "name": "Nescau Prontinho 180ml",
+      "packSize": 1,
+      "quantity": 3,
+      "separation": "management",
+      "categoryId": 56421,
+      "categoryName": "Bebidas Não Álcoolicas"
+    }
+  ],
+  "source": "VMpay API — cópia de teste",
+  "storeName": "Ville Violeta",
+  "vmLocationId": 195657,
+  "vmPicklistId": 5978138
+}

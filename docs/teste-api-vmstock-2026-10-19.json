@@ -1,0 +1,71 @@
+{
+  "date": "2026-10-19",
+  "scope": "Authenticated read-only probes of APK-derived VMstock namespace, using existing public API token kept server-side. No login attempts, native writes or restock.",
+  "requests": [
+    {
+      "id": 1494,
+      "path": "/api/v1/machines/51634/installations/147025/pick_lists/6002293",
+      "auth": "access_token query",
+      "http": 200,
+      "picklist": {
+        "id": 6002293,
+        "pending": true,
+        "separate_status": "pending"
+      }
+    },
+    {
+      "id": 1495,
+      "path": "/api/v1/vmstock_app/pick_lists",
+      "auth": "access_token query",
+      "http": 500,
+      "error": "Internal Server Error"
+    },
+    {
+      "id": 1496,
+      "path": "/api/v1/vmstock_app/pick_lists",
+      "auth": "Authorization Bearer",
+      "http": 401
+    },
+    {
+      "id": 1498,
+      "path": "/api/v1/vmstock_app/pick_lists",
+      "auth": "stock_access_token query",
+      "http": 401
+    },
+    {
+      "id": 1499,
+      "path": "/api/v1/vmstock_app/pick_lists/6002293",
+      "auth": "access_token query",
+      "http": 500,
+      "error": "Internal Server Error"
+    },
+    {
+      "id": 1501,
+      "method": "POST",
+      "path": "/api/v1/vmstock_app/login/",
+      "body": {},
+      "auth": "none",
+      "http": 401,
+      "result": "No JSON validation contract returned; no credentials submitted."
+    }
+  ],
+  "conclusion": "Public token is valid on public API. Native namespace calls did not succeed; 500 does not establish authentication success or endpoint contract. Native finalization not tested because a valid native session and request contract remain unconfirmed.",
+  "web_review": {
+    "official_training": "https://vmtecnologiasupport.zendesk.com/hc/pt-br/articles/40194117565595-Treinamento-VMStock",
+    "public_docs": "https://vmpay-api.readthedocs.io/en/latest/",
+    "public_docs_access": "Browser fetch failed; direct HTTP 403. Linked GitHub repository returned 404. No updated public native endpoint contract located."
+  },
+  "local_simulation": {
+    "command": "node --test scripts/vm-picking.test.ts scripts/vm-picking-captured.test.ts scripts/vm-picking-effect-captured.test.ts",
+    "passed": 10,
+    "scope": "Our adapter and replay of captured public API responses; not VMstock native execution."
+  },
+  "static_activation_evidence": [
+    "accessCodeLogin",
+    "checkActivation",
+    "activation_origin",
+    "stock_access_token",
+    "/api/v1/vmstock_app/login/"
+  ],
+  "analysis_limit": "Copied Flutter AOT binaries contain endpoint strings but not the private installed-app session. Current machine lacks native C++ reverse-analysis toolchain and configured Android emulator. Exact function-level request contract remains unresolved."
+}

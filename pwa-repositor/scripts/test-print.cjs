@@ -1,0 +1,12 @@
+const {chromium}=require('playwright');const assert=require('node:assert/strict');
+(async()=>{const browser=await chromium.launch({channel:'msedge',headless:true});try{
+ const page=await browser.newPage({viewport:{width:412,height:915},isMobile:true,hasTouch:true});
+ await page.addInitScript(()=>{window.print=()=>{window.__printCalls=(window.__printCalls||0)+1;};});
+ await page.goto('http://127.0.0.1:5185/?demo=1');await page.locator('.pick-card').filter({hasText:'Youmart CD'}).getByRole('button',{name:'Separar',exact:true}).click();await page.getByRole('button',{name:'Abrir caixa',exact:true}).click();
+ for(const product of ['Pipoca Mitoka Doce','Pipoca Mitoka Salgada']){await page.locator('.product').filter({hasText:product}).getByRole('button',{name:'Separar',exact:true}).click();await page.getByRole('button',{name:'Salvar na caixa',exact:true}).click();}
+ await page.getByRole('button',{name:'Fechar caixa',exact:true}).click();await page.getByRole('button',{name:'Fechar e gerar etiqueta'}).click();await page.locator('.label-qr').waitFor();const code=await page.locator('.label-code').innerText();
+ await page.getByRole('button',{name:'Imprimir etiqueta'}).click();await page.waitForFunction(()=>window.__printCalls===1);assert.equal(page.context().pages().length,1);await page.getByRole('dialog',{name:'Etiqueta da caixa'}).waitFor();
+ await page.emulateMedia({media:'print'});assert.equal(await page.locator('#root').isVisible(),false);assert.equal(await page.locator('#label-print-root').isVisible(),true);assert.equal(await page.locator('#label-print-root .label-code').innerText(),code);
+ await page.emulateMedia({media:'screen'});await page.getByRole('button',{name:'Concluir separação'}).waitFor();assert.equal(await page.getByRole('button',{name:'Abrir próxima caixa'}).count(),0);
+ await page.getByRole('button',{name:'Fechar',exact:true}).click();await page.getByRole('button',{name:/^Separados/}).click();await page.getByRole('button',{name:'Reimprimir etiqueta '+code,exact:true}).first().click();await page.getByRole('button',{name:'Reimprimir etiqueta',exact:true}).click();await page.waitForFunction(()=>window.__printCalls===2);assert.equal(await page.getByRole('dialog',{name:'Etiqueta da caixa'}).locator('.label-code').innerText(),code);console.log('Impressão na mesma tela, sem popup; etiqueta isolada e PWA preservado: aprovado.');
+}finally{await browser.close();}})().catch(e=>{console.error(e);process.exit(1)});

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#118777" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="icon.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Instalar Youmart Abastecimento</title>
+  </head>
+  <body>
+    <main class="login">
+      <img class="logo" src="youmart-logo.png" alt="Youmart" />
+      <h1>App Abastecimento</h1>
+      <p>Confira as caixas da sua rota e registre o abastecimento da loja.</p>
+      <div class="stack">
+        <button id="install" hidden>Instalar aplicativo</button
+        ><a class="card" style="text-align: center" href="index.html">Abrir aplicativo</a>
+        <p class="muted" id="hint">
+          No Chrome, abra o menu ⋮ e escolha “Instalar aplicativo” ou “Adicionar à tela inicial”. No
+          iPhone, abra no Safari e use Compartilhar → Adicionar à Tela de Início.
+        </p>
+      </div>
+    </main>
+    <script>
+      let prompt;
+      addEventListener("beforeinstallprompt", (e) => {
+        e.preventDefault();
+        prompt = e;
+        document.querySelector("#install").hidden = false;
+      });
+      document.querySelector("#install").onclick = async () => {
+        await prompt.prompt();
+        document.querySelector("#install").hidden = true;
+      };
+      if ("serviceWorker" in navigator)
+        navigator.serviceWorker.register("sw.js", {
+          scope: "/abastecimento/",
+          updateViaCache: "none",
+        });
+    </script>
+  </body>
+</html>

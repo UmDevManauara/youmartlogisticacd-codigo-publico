@@ -1,0 +1,2 @@
+ALTER TABLE public.demandas_contagem DROP CONSTRAINT IF EXISTS demandas_contagem_origem_id_fkey;
+ALTER TABLE public.demandas_contagem ADD CONSTRAINT demandas_contagem_origem_id_fkey FOREIGN KEY (origem_id) REFERENCES public.demandas_contagem(id) ON DELETE CASCADE;

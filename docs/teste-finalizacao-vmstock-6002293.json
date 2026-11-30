@@ -1,0 +1,134 @@
+{
+  "date": "2026-10-19",
+  "cleanup": {
+    "5990530": "Already cancelled before this turn; left unchanged",
+    "6002250": "Public API DELETE returned 204 (request 1507)"
+  },
+  "currentTest": 6002293,
+  "nativeRequests": [
+    {
+      "operation": "finish before start",
+      "http": 422,
+      "error": "Must be in separation"
+    },
+    {
+      "operation": "start",
+      "http": 200
+    },
+    {
+      "operation": "register item",
+      "httpResults": [
+        404,
+        500
+      ],
+      "note": "Exact native item contract unresolved; quantities reread after failures."
+    },
+    {
+      "operation": "finish after start",
+      "http": 422,
+      "error": "All items must be separated before finishing"
+    }
+  ],
+  "finalReads": [
+    {
+      "id": 6002250,
+      "pathSuffix": "",
+      "http": 200,
+      "result": {
+        "id": 6002250,
+        "status": "cancelled",
+        "separate_status": "separated",
+        "separate_items_count": 1
+      }
+    },
+    {
+      "id": 6002293,
+      "pathSuffix": "",
+      "http": 200,
+      "result": {
+        "id": 6002293,
+        "status": "confirmed",
+        "separate_status": "in_separation",
+        "separate_items_count": 0
+      }
+    },
+    {
+      "id": 6002293,
+      "pathSuffix": "/items",
+      "http": 200,
+      "result": [
+        {
+          "id": 1085260045,
+          "quantity": 2,
+          "separated": false,
+          "separated_quantity": null
+        }
+      ]
+    }
+  ],
+  "restockExecuted": false,
+  "credentials": "Excluded",
+  "successful_native_test": {
+    "source": "APK native function SeparationRepository.separateItem at 0x80eefc; finishPickListSeparation at 0x9d5650, recovered with AOTopsy v1.6.0. Decompiled pseudocode checked against live response.",
+    "register_item": {
+      "method": "POST",
+      "path": "/api/v1/vmstock_app/pick_lists/6002293/items/1085260045",
+      "body": {
+        "pick_list_item": {
+          "quantity_was": 0,
+          "quantity_new": 2
+        }
+      },
+      "http": 201,
+      "response": {
+        "id": 21021450,
+        "separate_pick_list_id": 316619,
+        "pick_list_item_id": 1085260045,
+        "quantity_was": 0,
+        "quantity_new": 2,
+        "status": "separated"
+      }
+    },
+    "finish": {
+      "method": "POST",
+      "path": "/api/v1/vmstock_app/pick_lists/6002293/finish_separation",
+      "body": "empty",
+      "http": 200,
+      "response": {
+        "message": "Pick list separada com sucesso"
+      }
+    },
+    "detailAfter": {
+      "id": 6002293,
+      "status": "confirmed",
+      "separate_status": "separated",
+      "separate_items_count": 1
+    },
+    "itemsAfter": [
+      {
+        "id": 1085260045,
+        "quantity": 2,
+        "separated": true,
+        "separated_quantity": 2
+      }
+    ],
+    "stockBeforeFinish": {
+      "distribution_center_id": 2313,
+      "total_quantity": 2804,
+      "committed_quantity": 566
+    },
+    "restockExecuted": false,
+    "stockAfterFinish": {
+      "distribution_center_id": 2313,
+      "total_quantity": 2804,
+      "committed_quantity": 566
+    },
+    "publicAfter": {
+      "id": 6002293,
+      "pending": true,
+      "separate_status": "separated",
+      "status": "confirmed"
+    }
+  },
+  "current_state": "Finalized successfully through VMstock API, verified by both native/public APIs; CD total and reservation unchanged across finalization. Awaiting restock."
+}

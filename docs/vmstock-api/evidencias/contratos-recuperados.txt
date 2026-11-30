@@ -1,0 +1,1363 @@
+EVIDÊNCIA ESTÁTICA - APK VMstock 1.3.2. Pseudocódigo AOTopsy v1.6.0, NÃO código-fonte original.
+Branches e argumentos podem estar incorretos. Não executar como código. Sem credenciais.
+
+
+// Library: package:vmstock/common/repository/common_repository.dart
+
+  dynamic processSocketChannel_316e38() {
+    if (argsDesc.f15 != 0) {
+      block_3:;
+      local_m8 = (SP + (argsDesc.f23 << 2)).f16;
+      block_4:;
+      local_m8 = CommonRepository.get:webSocketUrl(local_40, (SP + (argsDesc.f23 << 2)).f16);
+      final SocketProcessor accumulator = SocketProcessor(local_m8, (SP + (argsDesc.f23 << 2)).f16);
+      accumulator.f11 = local_m8;
+      accumulator.f15 = "pick-list-separation";
+      accumulator.f19 = local_32;
+      accumulator.f23 = unresolved_Instance_6015;
+      return SocketProcessor.process(accumulator, local_24, local_16);
+    } else {
+      goto block_3;
+    }
+    // --- code omitted by the structured walk, shown verbatim ---
+    // orphan block 5 @ 0x78d94c
+    final t4 = StackOverflowStubWithoutFpuRegs();
+    goto block_4;
+  }
+
+
+  dynamic login_389b2c() {
+    // null-safety: nullable variables: t4
+      local_m8 = null;
+      local_m16 = arg0;
+      local_m24 = arg1;
+      local_m32 = arg2;
+      block_1:;
+      final t1 = sub_225d0(arg1, arg0);
+      final t2 = Uri.parse(local_m24, arg0);
+      local_m24 = t2;
+      final t3 = dispatchCall(selector: 2046, [t2, t2]);
+      final t4 = dispatchCall(selector: 1677, [t3, "access_token"]);
+      local_m48 = t4;
+      if (t4 == null) {
+        block_3:;
+        final t5 = new _Future(TypeArgs: unresolved_Result_Map>, t4);
+        local_m40 = t5;
+        t5.webSocketUrl_32bfb4 = 0;
+        if (THR.field_table_values.f1720 != THR.f144) {
+          block_5:;
+          local_m40.f19 = THR.field_table_values.f1720;
+          final t6 = _Future._asyncComplete(local_m40, unresolved_Instance_228);
+          return sub_5e31c(local_m40, unresolved_Instance_228);
+        } else {
+          final t7 = InitLateStaticField(TypeArgs: unresolved_Result_Map>, Zone._current);
+          goto block_5;
+        }
+      } else if (t4.f7 != 0) {
+        // [inlined: _Future._Future.immediate]
+        local_m40 = dispatchCall(selector: 4095, [dispatchCall(selector: 24, [local_m24, t4, local_m24]), "/vmstock_app/", local_m24]);
+        stack_sp = AllocateArray(null, 4, local_m24)..f15 = "Authorization"..f19 = local_m48;
+        stack_p8 = unresolved_TypeArguments;
+        local_m56 = new Map._fromLiteral(local_m48, 4, local_m24);
+        final Options accumulator = Options(local_m48, 4, local_m24);
+        local_m64 = accumulator;
+        accumulator.f11 = local_m56;
+        stack_sp = AllocateArray(null, 8, accumulator)..f15 = "access_token"..f19 = local_m48..f23 = "name"..f27 = local_m32;
+        stack_p8 = unresolved_TypeArguments;
+        final t14 = new Map._fromLiteral(local_m32, 8, accumulator);
+        local_m32 = t14;
+        if ((local_m40 >> 4 & 1) != 0) {
+          local_m24 = dispatchCall(selector: 470, [local_m24, t14, accumulator]);
+          final t16 = AllocateArray(null, 4, accumulator)..f15 = local_m24..f19 = "/api/v1/visitor_app/login/";
+          stack_sp = t16;
+          final t17 = _StringBase._interpolate(t16, 4, accumulator);
+          block_9:;
+          stack_p24 = local_m16.webSocketUrl_32bfb4;
+          stack_p32 = null;
+          stack_p8 = local_m64;
+          stack_p16 = t17;
+          stack_sp = local_m32;
+          local_m24 = _MixinApplication399.post(t17, local_m16.webSocketUrl_32bfb4, accumulator);
+          final t19 = AllocateClosure(CommonRepository.login.unresolved_anonymous_closure, null, accumulator);
+          stack_p16 = local_m16;
+          stack_p24 = TypeArgs: unresolved_Map;
+          stack_sp = t19;
+          stack_p8 = local_m24;
+          final t20 = _MixinApplication132.process(CommonRepository.login.unresolved_anonymous_closure, null, accumulator);
+          return sub_5e31c(CommonRepository.login.unresolved_anonymous_closure, null, accumulator);
+        } else {
+          local_m40 = dispatchCall(selector: 470, [local_m24, t14, accumulator]);
+          final t22 = AllocateArray(null, 4, accumulator)..f15 = local_m40..f19 = "/api/v1/vmstock_app/login/";
+          stack_sp = t22;
+          final t23 = _StringBase._interpolate(t22, 4, accumulator);
+          goto block_9;
+        }
+      } else {
+        goto block_3;
+      }
+      // --- code omitted by the structured walk, shown verbatim ---
+      // orphan block 10 @ 0x800878
+      final t24 = StackOverflowStubWithoutFpuRegs(t3, t4);
+      goto block_1;
+  }
+
+
+
+// Library: package:vmstock/separation/repository/separation_repository.dart
+
+  dynamic fetchPickListItems_30af88() {
+    local_m8 = null;
+    local_m16 = arg0;
+    local_m24 = arg1;
+    block_1:;
+    final t1 = sub_225d0();
+    if (THR.field_table_values.f9592 != THR.f144) {
+      block_3:;
+      stack_sp = THR.field_table_values.f9592;
+      stack_p8 = TypeArgs: unresolved_Config;
+      final t2 = _GetItImplementation.call();
+      stack_sp = AllocateArray(null, 8)..f15 = "access_token"..f19 = local_m16.f11.f47..f23 = "per_page"..f27 = 10000;
+      stack_p8 = unresolved_TypeArguments;
+      final t4 = new Map._fromLiteral(local_m16, local_m16.f11, local_m16.f11.f47);
+      local_m40 = t4;
+      local_m32 = local_m16.f15;
+      local_m48 = SeparationRepository.get:stockUrl(local_m16, t4, local_m16.f15);
+      final accumulator = AllocateArray(null, 8, local_m16.f15)..f15 = local_m48..f19 = "/pick_lists/";
+      if (local_m24 == local_m48 >> 1) {
+        block_5:;
+        accumulator.f23 = local_m48;
+        accumulator.f27 = "/items";
+        stack_sp = accumulator;
+        local_m48 = _StringBase._interpolate(null, accumulator, local_m24);
+        final t8 = getOptionsHeaders(null, accumulator, local_m24);
+        stack_p24 = local_m32;
+        stack_p32 = null;
+        stack_p8 = t8;
+        stack_p16 = local_m48;
+        stack_sp = local_m40;
+        local_m32 = _MixinApplication399.get(null, accumulator, local_m24);
+        final t10 = AllocateClosure(SeparationRepository.fetchPickListItems.unresolved_anonymous_closure, null, local_m24);
+        stack_p16 = local_m16;
+        stack_p24 = TypeArgs: unresolved_List_Item>;
+        stack_sp = t10;
+        stack_p8 = local_m32;
+        final t11 = _MixinApplication132.process(SeparationRepository.fetchPickListItems.unresolved_anonymous_closure, null, local_m24);
+        return sub_5e31c(SeparationRepository.fetchPickListItems.unresolved_anonymous_closure, null, local_m24);
+      } else {
+        AllocateMintWithoutFpuRegs(null, accumulator, local_m24).f7 = local_m24;
+        goto block_5;
+      }
+    } else {
+      final t13 = InitLateFinalStaticField(arg0, locator);
+      goto block_3;
+    }
+    // --- code omitted by the structured walk, shown verbatim ---
+    // orphan block 6 @ 0x781b88
+    final t14 = StackOverflowStubWithoutFpuRegs();
+    goto block_1;
+  }
+
+
+  dynamic get_stockUrl_30b110() {
+    block_1:;
+    if (THR.field_table_values.f9592 != THR.f144) {
+      block_3:;
+      stack_sp = THR.field_table_values.f9592;
+      stack_p8 = TypeArgs: unresolved_Config;
+      final t1 = _GetItImplementation.call();
+      local_m8 = t1.f7;
+      final result = AllocateArray(null, 4, t1.f7)..f15 = local_m8..f19 = "v1/vmstock_app";
+      stack_sp = result;
+      return _StringBase._interpolate(result, 4, t1.f7);
+    } else {
+      final t4 = InitLateFinalStaticField(arg0, locator);
+      goto block_3;
+    }
+    // --- code omitted by the structured walk, shown verbatim ---
+    // orphan block 4 @ 0x781c18
+    final t5 = StackOverflowStubWithoutFpuRegs();
+    goto block_1;
+  }
+
+
+  dynamic fetchPickListItems__anonymous_closure__30b230() {
+    block_1:;
+    local_m8 = local_16.f11;
+    if ((local_16.f11 & 1) == 0) {
+      block_3:;
+      if (-30 <= 2) {
+        block_5:;
+        final t1 = AllocateClosure(SeparationRepository.unresolved_anonymous_closure.unresolved_anonymous_closure, null, local_16.f11);
+        stack_p8 = local_m8;
+        stack_p16 = TypeArgs: unresolved_Item;
+        stack_sp = t1;
+        local_m8 = dispatchCall([dispatchCall([t1, classId(local_m8), local_16.f11]), classId(local_m8), local_16.f11]);
+        final Result accumulator = Result(TypeArgs: unresolved_List_Item>, classId(local_m8), local_16.f11);
+        accumulator.f15 = local_m8;
+        accumulator.f11 = unresolved_Instance_5644;
+        return accumulator;
+      } else {
+        final t5 = TypeTestingStub_List(null, null, null);
+        goto block_5;
+      }
+    } else {
+      goto block_3;
+    }
+    // --- code omitted by the structured walk, shown verbatim ---
+    // orphan block 6 @ 0x781da8
+    final t6 = StackOverflowStubWithoutFpuRegs(null, null, local_16.f11);
+    goto block_1;
+  }
+
+
+  dynamic _anonymous_closure___anonymous_closure__30b330() {
+    block_1:;
+    final t1 = TypeTestingStub_Map(null, null, null);
+    return Item.fromJson(local_16, null, null);
+    // --- code omitted by the structured walk, shown verbatim ---
+    // orphan block 2 @ 0x781df4
+  }
+
+
+  dynamic _3300f0() {
+    local_m8 = arg0;
+    block_1:;
+    if (THR.field_table_values.f9592 != THR.f144) {
+      block_3:;
+      local_m16 = THR.field_table_values.f9592;
+      stack_sp = THR.field_table_values.f9592;
+      stack_p8 = TypeArgs: unresolved_Session;
+      local_m8.f11 = _GetItImplementation.call();
+      block_5:;
+      stack_sp = local_m16;
+      stack_p8 = TypeArgs: unresolved_Dio;
+      local_m8.f15 = _GetItImplementation.call(local_m8);
+      block_7:;
+      local_m8.f7 = getLogger("api_helper", local_m8);
+      block_9:;
+      return null;
+    } else {
+      final t4 = InitLateFinalStaticField(arg0, locator);
+      goto block_3;
+    }
+    // --- code omitted by the structured walk, shown verbatim ---
+    // orphan block 4 @ 0x7a6bd8
+    final t5 = sub_b5731c();
+    goto block_5;
+    // orphan block 6 @ 0x7a6c0c
+    final t6 = sub_b5733c();
+    goto block_7;
+    // orphan block 8 @ 0x7a6c34
+    final t7 = sub_b5731c();
+    goto block_9;
+    // orphan block 10 @ 0x7a6c48
+    final t8 = StackOverflowStubWithoutFpuRegs();
+    goto block_1;
+  }
+
+
+  dynamic deleteSeparatedItem_34cb64() {
+    local_m8 = null;
+    local_m16 = arg0;
+    local_m24 = arg1;
+    local_m32 = arg2;
+    block_1:;
+    final t1 = sub_225d0();
+    if (THR.field_table_values.f9592 != THR.f144) {
+      block_3:;
+      stack_sp = THR.field_table_values.f9592;
+      stack_p8 = TypeArgs: unresolved_Config;
+      final t2 = _GetItImplementation.call();
+      stack_sp = AllocateArray(null, 4)..f15 = "access_token"..f19 = local_m16.f11.f47;
+      stack_p8 = unresolved_TypeArguments;
+      final t4 = new Map._fromLiteral(local_m16, local_m16.f11, local_m16.f11.f47);
+      local_m48 = t4;
+      local_m40 = local_m16.f15;
+      local_m56 = SeparationRepository.get:stockUrl(local_m16, t4, local_m16.f15);
+      final accumulator = AllocateArray(null, 10, local_m16.f15)..f15 = local_m56..f19 = "/pick_lists/";
+      if (local_m24 == local_m56 >> 1) {
+        block_5:;
+        accumulator.f23 = local_m56;
+        accumulator.f27 = "/items/";
+        if (local_m32 == local_m56 >> 1) {
+          block_7:;
+          accumulator.f31 = local_m56;
+          stack_sp = accumulator;
+          local_m56 = _StringBase._interpolate(null, accumulator, local_m32);
+          final t8 = getOptionsHeaders(null, accumulator, local_m32);
+          stack_p24 = local_m40;
+          stack_p32 = null;
+          stack_p8 = t8;
+          stack_p16 = local_m56;
+          stack_sp = local_m48;
+          local_m40 = _MixinApplication399.delete(null, accumulator, local_m32);
+          final t10 = AllocateClosure(SeparationRepository.deleteSeparatedItem.unresolved_anonymous_closure, null, local_m32);
+          stack_p16 = local_m16;
+          stack_p24 = TypeArgs: unresolved_Map;
+          stack_sp = t10;
+          stack_p8 = local_m40;
+          final t11 = _MixinApplication132.process(SeparationRepository.deleteSeparatedItem.unresolved_anonymous_closure, null, local_m32);
+          local_m16 = t11;
+          final t12 = sub_22378(t11, null, local_m32);
+          return sub_5e31c(t11, null, local_m32);
+        } else {
+          AllocateMintWithoutFpuRegs(null, accumulator, local_m32).f7 = local_m32;
+          goto block_7;
+        }
+      } else {
+        AllocateMintWithoutFpuRegs(null, accumulator, local_m24).f7 = local_m24;
+        goto block_5;
+      }
+    } else {
+      final t15 = InitLateFinalStaticField(arg0, locator);
+      goto block_3;
+    }
+    // --- code omitted by the structured walk, shown verbatim ---
+    // orphan block 8 @ 0x7c3774
+    final t16 = StackOverflowStubWithoutFpuRegs();
+    goto block_1;
+  }
+
+
+  dynamic deleteSeparatedItem__anonymous_closure__34cdc4() {
+    local_m8 = local_16.f11;
+    final t1 = TypeTestingStub_Map(null, null, null);
+    return Result(TypeArgs: unresolved_Map, null, null)..f15 = local_m8..f11 = unresolved_Instance_5644;
+  }
+
+
+  dynamic fetchPickLists_38f868() {
+    local_m8 = null;
+    local_m16 = arg0;
+    block_1:;
+    final t1 = sub_225d0();
+    if (THR.field_table_values.f9592 != THR.f144) {
+      block_3:;
+      stack_sp = THR.field_table_values.f9592;
+      stack_p8 = TypeArgs: unresolved_Config;
+      final t2 = _GetItImplementation.call();
+      stack_sp = AllocateArray(null, 8)..f15 = "access_token"..f19 = local_m16.f11.f47..f23 = "per_page"..f27 = 10000;
+      stack_p8 = unresolved_TypeArguments;
+      final t4 = new Map._fromLiteral(local_m16, local_m16.f11, local_m16.f11.f47);
+      local_m32 = t4;
+      local_m24 = local_m16.f15;
+      local_m40 = SeparationRepository.get:stockUrl(local_m16, t4, local_m16.f15);
+      final t6 = AllocateArray(null, 4, local_m16.f15)..f15 = local_m40..f19 = "/pick_lists";
+      stack_sp = t6;
+      local_m40 = _StringBase._interpolate(t6, 4, local_m16.f15);
+      final t8 = getOptionsHeaders(t6, 4, local_m16.f15);
+      stack_p24 = local_m24;
+      stack_p32 = null;
+      stack_p8 = t8;
+      stack_p16 = local_m40;
+      stack_sp = local_m32;
+      local_m24 = _MixinApplication399.get(t6, 4, local_m16.f15);
+      final t10 = AllocateClosure(SeparationRepository.fetchPickLists.unresolved_anonymous_closure, null, local_m16.f15);
+      stack_p16 = local_m16;
+      stack_p24 = TypeArgs: unresolved_List_PickList>;
+      stack_sp = t10;
+      stack_p8 = local_m24;
+      final t11 = _MixinApplication132.process(SeparationRepository.fetchPickLists.unresolved_anonymous_closure, null, local_m16.f15);
+      return sub_5e31c(SeparationRepository.fetchPickLists.unresolved_anonymous_closure, null, local_m16.f15);
+    } else {
+      final t12 = InitLateFinalStaticField(arg0, locator);
+      goto block_3;
+    }
+    // --- code omitted by the structured walk, shown verbatim ---
+    // orphan block 4 @ 0x80643c
+    final t13 = StackOverflowStubWithoutFpuRegs();
+    goto block_1;
+  }
+
+
+  dynamic fetchPickLists__anonymous_closure__38fa54() {
+    block_1:;
+    local_m8 = local_16.f11;
+    if ((local_16.f11 & 1) == 0) {
+      block_3:;
+      if (-30 <= 2) {
+        block_5:;
+        final t1 = AllocateClosure(SeparationRepository.unresolved_anonymous_closure.unresolved_anonymous_closure, null, local_16.f11);
+        stack_p8 = local_m8;
+        stack_p16 = TypeArgs: unresolved_PickList;
+        stack_sp = t1;
+        local_m8 = dispatchCall([dispatchCall([t1, classId(local_m8), local_16.f11]), classId(local_m8), local_16.f11]);
+        final Result accumulator = Result(TypeArgs: unresolved_List_PickList>, classId(local_m8), local_16.f11);
+        accumulator.f15 = local_m8;
+        accumulator.f11 = unresolved_Instance_5644;
+        return accumulator;
+      } else {
+        final t5 = TypeTestingStub_List(null, null, null);
+        goto block_5;
+      }
+    } else {
+      goto block_3;
+    }
+    // --- code omitted by the structured walk, shown verbatim ---
+    // orphan block 6 @ 0x8065d0
+    final t6 = StackOverflowStubWithoutFpuRegs(null, null, local_16.f11);
+    goto block_1;
+  }
+
+
+  dynamic _anonymous_closure___anonymous_closure__38fb58() {
+    block_1:;
+    final t1 = TypeTestingStub_Map(null, null, null);
+    return PickList.fromJson(local_16, null, null);
+    // --- code omitted by the structured walk, shown verbatim ---
+    // orphan block 2 @ 0x80661c
+  }
+
+
+  dynamic startPickListSeparation_393420() {
+    local_m8 = null;
+    local_m16 = arg0;
+    local_m24 = arg1;
+    block_1:;
+    final t1 = sub_225d0();
+    if (THR.field_table_values.f9592 != THR.f144) {
+      block_3:;
+      stack_sp = THR.field_table_values.f9592;
+      stack_p8 = TypeArgs: unresolved_Config;
+      final t2 = _GetItImplementation.call();
+      stack_sp = AllocateArray(null, 4)..f15 = "access_token"..f19 = local_m16.f11.f47;
+      stack_p8 = unresolved_TypeArguments;
+      final t4 = new Map._fromLiteral(local_m16, local_m16.f11, local_m16.f11.f47);
+      local_m40 = t4;
+      local_m32 = local_m16.f15;
+      local_m48 = SeparationRepository.get:stockUrl(local_m16, t4, local_m16.f15);
+      final accumulator = AllocateArray(null, 8, local_m16.f15)..f15 = local_m48..f19 = "/pick_lists/";
+      if (local_m24 == local_m48 >> 1) {
+        block_5:;
+        accumulator.f23 = local_m48;
+        accumulator.f27 = "/start_separation";
+        stack_sp = accumulator;
+        local_m48 = _StringBase._interpolate(null, accumulator, local_m24);
+        final t8 = getOptionsHeaders(null, accumulator, local_m24);
+        stack_p24 = local_m32;
+        stack_p32 = null;
+        stack_p8 = t8;
+        stack_p16 = local_m48;
+        stack_sp = local_m40;
+        local_m32 = _MixinApplication399.post(null, accumulator, local_m24);
+        final t10 = AllocateClosure(SeparationRepository.startPickListSeparation.unresolved_anonymous_closure, null, local_m24);
+        stack_p16 = local_m16;
+        stack_p24 = TypeArgs: unresolved_Map;
+        stack_sp = t10;
+        stack_p8 = local_m32;
+        final t11 = _MixinApplication132.process(SeparationRepository.startPickListSeparation.unresolved_anonymous_closure, null, local_m24);
+        local_m16 = t11;
+        final t12 = sub_22378(t11, null, local_m24);
+        return sub_5e31c(t11, null, local_m24);
+      } else {
+        AllocateMintWithoutFpuRegs(null, accumulator, local_m24).f7 = local_m24;
+        goto block_5;
+      }
+    } else {
+      final t14 = InitLateFinalStaticField(arg0, locator);
+      goto block_3;
+    }
+    // --- code omitted by the structured walk, shown verbatim ---
+    // orphan block 6 @ 0x80a014
+    final t15 = StackOverflowStubWithoutFpuRegs();
+    goto block_1;
+  }
+
+
+  dynamic startPickListSeparation__anonymous_closure__39359c() {
+    local_m8 = local_16.f11;
+    final t1 = TypeTestingStub_Map(null, null, null);
+    return Result(TypeArgs: unresolved_Map, null, null)..f15 = local_m8..f11 = unresolved_Instance_5644;
+  }
+
+
+  dynamic fetchCurrentPickList_3935f8() {
+    local_m8 = null;
+    local_m16 = arg0;
+    local_m24 = arg1;
+    block_1:;
+    final t1 = sub_225d0();
+    if (THR.field_table_values.f9592 != THR.f144) {
+      block_3:;
+      stack_sp = THR.field_table_values.f9592;
+      stack_p8 = TypeArgs: unresolved_Config;
+      final t2 = _GetItImplementation.call();
+      stack_sp = AllocateArray(null, 4)..f15 = "access_token"..f19 = local_m16.f11.f47;
+      stack_p8 = unresolved_TypeArguments;
+      final t4 = new Map._fromLiteral(local_m16, local_m16.f11, local_m16.f11.f47);
+      local_m40 = t4;
+      local_m32 = local_m16.f15;
+      local_m48 = SeparationRepository.get:stockUrl(local_m16, t4, local_m16.f15);
+      final accumulator = AllocateArray(null, 6, local_m16.f15)..f15 = local_m48..f19 = "/pick_lists/";
+      if (local_m24 == local_m48 >> 1) {
+        block_5:;
+        accumulator.f23 = local_m48;
+        stack_sp = accumulator;
+        local_m48 = _StringBase._interpolate(null, accumulator, local_m24);
+        final t8 = getOptionsHeaders(null, accumulator, local_m24);
+        stack_p24 = local_m32;
+        stack_p32 = null;
+        stack_p8 = t8;
+        stack_p16 = local_m48;
+        stack_sp = local_m40;
+        local_m32 = _MixinApplication399.get(null, accumulator, local_m24);
+        final t10 = AllocateClosure(SeparationRepository.fetchCurrentPickList.unresolved_anonymous_closure, null, local_m24);
+        stack_p16 = local_m16;
+        stack_p24 = TypeArgs: unresolved_PickList;
+        stack_sp = t10;
+        stack_p8 = local_m32;
+        final t11 = _MixinApplication132.process(SeparationRepository.fetchCurrentPickList.unresolved_anonymous_closure, null, local_m24);
+        return sub_5e31c(SeparationRepository.fetchCurrentPickList.unresolved_anonymous_closure, null, local_m24);
+      } else {
+        AllocateMintWithoutFpuRegs(null, accumulator, local_m24).f7 = local_m24;
+        goto block_5;
+      }
+    } else {
+      final t13 = InitLateFinalStaticField(arg0, locator);
+      goto block_3;
+    }
+    // --- code omitted by the structured walk, shown verbatim ---
+    // orphan block 6 @ 0x80a1d8
+    final t14 = StackOverflowStubWithoutFpuRegs();
+    goto block_1;
+  }
+
+
+  dynamic fetchCurrentPickList__anonymous_closure__393760() {
+    block_1:;
+    local_m8 = local_16.f11;
+    final t1 = TypeTestingStub_Map(null, null, null);
+    local_m8 = PickList.fromJson(local_m8, null, null);
+    return Result(TypeArgs: unresolved_PickList, null, null)..f15 = local_m8..f11 = unresolved_Instance_5644;
+    // --- code omitted by the structured walk, shown verbatim ---
+    // orphan block 2 @ 0x80a258
+  }
+
+
+  dynamic separateItem_39847c() {
+    local_m8 = null;
+    local_m16 = arg0;
+    local_m24 = arg1;
+    local_m32 = arg2;
+    local_m40 = arg3;
+    local_m48 = arg4;
+    block_1:;
+    final t1 = sub_225d0();
+    final t2 = CommonRepository.get:config(local_m16);
+    final t3 = AllocateArray(null, 4);
+    local_m56 = t3;
+    t3.f15 = "pick_list_item";
+    final counter = AllocateArray(null, 8)..f15 = "quantity_was";
+    if (local_m40 == counter >> 1) {
+      block_3:;
+      counter.f19 = counter;
+      counter.f23 = "quantity_new";
+      if (local_m48 == counter >> 1) {
+        block_5:;
+        counter.f27 = counter;
+        stack_sp = counter;
+        stack_p8 = TypeArgs: unresolved_String__int;
+        *((local_m56 + 19)) = new Map._fromLiteral(null, counter, local_m48);
+        if ((t5 & 1) == 0) {
+          block_8:;
+          stack_sp = local_m56;
+          stack_p8 = unresolved_TypeArguments;
+          local_m56 = new Map._fromLiteral(local_m56, counter, local_m48);
+          stack_sp = AllocateArray(null, 4, local_m48)..f15 = "access_token"..f19 = local_m16.f11.f47;
+          stack_p8 = unresolved_TypeArguments;
+          final t8 = new Map._fromLiteral(local_m16, local_m16.f11, local_m16.f11.f47);
+          local_m72 = t8;
+          local_m64 = local_m16.f15;
+          local_m80 = SeparationRepository.get:stockUrl(local_m16, t8, local_m16.f15);
+          final accumulator = AllocateArray(null, 10, local_m16.f15)..f15 = local_m80..f19 = "/pick_lists/";
+          if (local_m24 == local_m80 >> 1) {
+            block_10:;
+            accumulator.f23 = local_m80;
+            accumulator.f27 = "/items/";
+            if (local_m32 == local_m80 >> 1) {
+              block_12:;
+              accumulator.f31 = local_m80;
+              stack_sp = accumulator;
+              local_m80 = _StringBase._interpolate(null, accumulator, local_m32);
+              final t12 = getOptionsHeaders(null, accumulator, local_m32);
+              stack_p32 = local_m64;
+              stack_p40 = null;
+              stack_p16 = t12;
+              stack_p24 = local_m80;
+              stack_sp = local_m72;
+              stack_p8 = local_m56;
+              local_m56 = _MixinApplication399.post(null, accumulator, local_m32);
+              final t14 = AllocateClosure(SeparationRepository.separateItem.unresolved_anonymous_closure, null, local_m32);
+              stack_p16 = local_m16;
+              stack_p24 = TypeArgs: unresolved_Map;
+              stack_sp = t14;
+              stack_p8 = local_m56;
+              final t15 = _MixinApplication132.process(SeparationRepository.separateItem.unresolved_anonymous_closure, null, local_m32);
+              local_m16 = t15;
+              final t16 = sub_22378(t15, null, local_m32);
+              return sub_5e31c(t15, null, local_m32);
+            } else {
+              AllocateMintWithoutFpuRegs(null, accumulator, local_m32).f7 = local_m32;
+              goto block_12;
+            }
+          } else {
+            AllocateMintWithoutFpuRegs(null, accumulator, local_m24).f7 = local_m24;
+            goto block_10;
+          }
+        } else {
+          goto block_8;
+        }
+      } else {
+        AllocateMintWithoutFpuRegs(null, counter, local_m48).f7 = local_m48;
+        goto block_5;
+      }
+    } else {
+      AllocateMintWithoutFpuRegs(null, counter, local_m40).f7 = local_m40;
+      goto block_3;
+    }
+    // --- code omitted by the structured walk, shown verbatim ---
+    // orphan block 7 @ 0x80efe8
+    final t21 = ArrayWriteBarrier(null, counter, local_m40);
+    goto block_8;
+    // orphan block 13 @ 0x80f138
+    final t22 = StackOverflowStubWithoutFpuRegs(null, counter, local_m40);
+    goto block_1;
+  }
+
+
+  dynamic separateItem__anonymous_closure__3986c0() {
+    local_m8 = local_16.f11;
+    final t1 = TypeTestingStub_Map(null, null, null);
+    return Result(TypeArgs: unresolved_Map, null, null)..f15 = local_m8..f11 = unresolved_Instance_5644;
+  }
+
+
+  dynamic deleteListSeparatedItems_55e8e0() {
+    local_m8 = null;
+    local_m16 = arg0;
+    local_m24 = arg1;
+    local_m32 = arg2;
+    block_1:;
+    final t1 = sub_225d0();
+    if (THR.field_table_values.f9592 != THR.f144) {
+      block_3:;
+      stack_sp = THR.field_table_values.f9592;
+      stack_p8 = TypeArgs: unresolved_Config;
+      final t2 = _GetItImplementation.call();
+      stack_sp = AllocateArray(null, 4)..f15 = "access_token"..f19 = local_m16.f11.f47;
+      stack_p8 = unresolved_TypeArguments;
+      local_m40 = new Map._fromLiteral(local_m16, local_m16.f11, local_m16.f11.f47);
+      stack_sp = AllocateArray(null, 4, local_m16.f11.f47)..f15 = "pick_list_items_id"..f19 = local_m32;
+      stack_p8 = unresolved_TypeArguments;
+      final t6 = new Map._fromLiteral(local_m32, 4, local_m16.f11.f47);
+      local_m48 = t6;
+      local_m32 = local_m16.f15;
+      local_m56 = SeparationRepository.get:stockUrl(local_m16, t6, local_m16.f15);
+      final accumulator = AllocateArray(null, 8, local_m16.f15)..f15 = local_m56..f19 = "/pick_lists/";
+      if (local_m24 == local_m56 >> 1) {
+        block_5:;
+        accumulator.f23 = local_m56;
+        accumulator.f27 = "/cancel_items";
+        stack_sp = accumulator;
+        local_m56 = _StringBase._interpolate(null, accumulator, local_m24);
+        final t10 = getOptionsHeaders(null, accumulator, local_m24);
+        stack_p32 = local_m32;
+        stack_p40 = null;
+        stack_p16 = t10;
+        stack_p24 = local_m56;
+        stack_sp = local_m48;
+        stack_p8 = local_m40;
+        local_m32 = _MixinApplication399.delete(null, accumulator, local_m24);
+        final t12 = AllocateClosure(SeparationRepository.deleteListSeparatedItems.unresolved_anonymous_closure, null, local_m24);
+        stack_p16 = local_m16;
+        stack_p24 = TypeArgs: unresolved_Map;
+        stack_sp = t12;
+        stack_p8 = local_m32;
+        final t13 = _MixinApplication132.process(SeparationRepository.deleteListSeparatedItems.unresolved_anonymous_closure, null, local_m24);
+        local_m16 = t13;
+        final t14 = sub_22378(t13, null, local_m24);
+        return sub_5e31c(t13, null, local_m24);
+      } else {
+        AllocateMintWithoutFpuRegs(null, accumulator, local_m24).f7 = local_m24;
+        goto block_5;
+      }
+    } else {
+      final t16 = InitLateFinalStaticField(arg0, locator);
+      goto block_3;
+    }
+    // --- code omitted by the structured walk, shown verbatim ---
+    // orphan block 6 @ 0x9d550c
+    final t17 = StackOverflowStubWithoutFpuRegs();
+    goto block_1;
+  }
+
+
+  dynamic deleteListSeparatedItems__anonymous_closure__55ea94() {
+    local_m8 = local_16.f11;
+    final t1 = TypeTestingStub_Map(null, null, null);
+    return Result(TypeArgs: unresolved_Map, null, null)..f15 = local_m8..f11 = unresolved_Instance_5644;
+  }
+
+
+  dynamic finishPickListSeparation_55ebd0() {
+    local_m8 = null;
+    local_m16 = arg0;
+    local_m24 = arg1;
+    block_1:;
+    final t1 = sub_225d0();
+    if (THR.field_table_values.f9592 != THR.f144) {
+      block_3:;
+      stack_sp = THR.field_table_values.f9592;
+      stack_p8 = TypeArgs: unresolved_Config;
+      final t2 = _GetItImplementation.call();
+      stack_sp = AllocateArray(null, 4)..f15 = "access_token"..f19 = local_m16.f11.f47;
+      stack_p8 = unresolved_TypeArguments;
+      final t4 = new Map._fromLiteral(local_m16, local_m16.f11, local_m16.f11.f47);
+      local_m40 = t4;
+      local_m32 = local_m16.f15;
+      local_m48 = SeparationRepository.get:stockUrl(local_m16, t4, local_m16.f15);
+      final accumulator = AllocateArray(null, 8, local_m16.f15)..f15 = local_m48..f19 = "/pick_lists/";
+      if (local_m24 == local_m48 >> 1) {
+        block_5:;
+        accumulator.f23 = local_m48;
+        accumulator.f27 = "/finish_separation";
+        stack_sp = accumulator;
+        local_m48 = _StringBase._interpolate(null, accumulator, local_m24);
+        final t8 = getOptionsHeaders(null, accumulator, local_m24);
+        stack_p24 = local_m32;
+        stack_p32 = null;
+        stack_p8 = t8;
+        stack_p16 = local_m48;
+        stack_sp = local_m40;
+        local_m32 = _MixinApplication399.post(null, accumulator, local_m24);
+        local_m40 = AllocateClosure(SeparationRepository.finishPickListSeparation.unresolved_anonymous_closure, null, local_m24);
+        final t11 = AllocateClosure(SeparationRepository.finishPickListSeparation.unresolved_anonymous_closure, null, local_m24);
+        stack_p24 = local_m16;
+        stack_p32 = TypeArgs: unresolved_Map;
+        stack_p8 = local_m40;
+        stack_p16 = local_m32;
+        stack_sp = t11;
+        final t12 = _MixinApplication132.process(SeparationRepository.finishPickListSeparation.unresolved_anonymous_closure, null, local_m24);
+        local_m16 = t12;
+        final t13 = sub_22378(t12, null, local_m24);
+        return sub_5e31c(t12, null, local_m24);
+      } else {
+        AllocateMintWithoutFpuRegs(null, accumulator, local_m24).f7 = local_m24;
+        goto block_5;
+      }
+    } else {
+      final t15 = InitLateFinalStaticField(arg0, locator);
+      goto block_3;
+    }
+    // --- code omitted by the structured walk, shown verbatim ---
+    // orphan block 6 @ 0x9d57e4
+    final t16 = StackOverflowStubWithoutFpuRegs();
+    goto block_1;
+  }
+
+
+  dynamic finishPickListSeparation__anonymous_closure__55ed6c() {
+    block_1:;
+    if ((local_16 & 1) == 0) {
+      block_3:;
+      if (60 != 2178) {
+        if ((local_16 & 1) == 0) {
+          block_36:;
+          stack_sp = local_16;
+          local_m8 = dispatchCall([60, unresolved_Instance_5644, unresolved_Instance_5643]);
+          return Result(TypeArgs: unresolved_Map, unresolved_Instance_5644, unresolved_Instance_5643)..f23 = local_m8..f11 = unresolved_Instance_5644..f19 = unresolved_Instance_5643;
+        } else {
+          goto block_36;
+        }
+      } else if (local_16.f11 != null) {
+        block_7:;
+        local_m16 = local_16.f11.f11;
+        if (local_16.f11 != null) {
+          block_10:;
+          local_m8 = local_16.f11.f19;
+          if (local_16.f11.f11 == null) {
+            block_16:;
+            block_18:;
+            if ((false >> 4 & 1) != 0) {
+              block_33:;
+              stack_sp = AllocateArray(null, 4, unresolved_Instance_5643)..f15 = "statusCode"..f19 = local_m8;
+              stack_p8 = TypeArgs: unresolved_String__int;
+              local_m8 = jsonEncode(new Map._fromLiteral(local_m8, 4, unresolved_Instance_5643), 4, unresolved_Instance_5643);
+              final Result t6 = Result(TypeArgs: unresolved_Map, 4, unresolved_Instance_5643);
+              t6.f23 = local_m8;
+              t6.f11 = unresolved_Instance_5644;
+              t6.f19 = unresolved_Instance_5643;
+              return t6;
+            } else {
+              local_m16 = dispatchCall(selector: 1677, [local_m16, "error", local_16.f11.f11]);
+              if (t7 == null) {
+                block_25:;
+                block_27:;
+                if ((false >> 4 & 1) != 0) {
+                  goto block_33;
+                } else {
+                  final t8 = dispatchCall(selector: 1677, [local_m16, "ids", local_m16]);
+                  if (t8 == null) {
+                    goto block_33;
+                  } else {
+                    local_m16 = dispatchCall(selector: 1677, [local_m16, "ids", local_m16]);
+                    final t10 = TypeTestingStub_Iterable(null, null, null);
+                    local_m16 = new List.from(TypeArgs: unresolved_int, local_m16, null);
+                    stack_sp = AllocateArray(null, 4, null)..f15 = "ids"..f19 = local_m16;
+                    stack_p8 = TypeArgs: unresolved_String__List_int>;
+                    local_m16 = jsonEncode(new Map._fromLiteral(local_m16, 4, null), 4, null);
+                    final Result accumulator = Result(TypeArgs: unresolved_Map, 4, null);
+                    accumulator.f23 = local_m16;
+                    accumulator.f11 = unresolved_Instance_5644;
+                    accumulator.f19 = unresolved_Instance_5643;
+                    return accumulator;
+                  }
+                }
+              } else if ((t7 & 1) == 0) {
+                goto block_25;
+              } else {
+                final t16 = dynamicCall(dispatchTarget, [null, null, unresolved_SubtypeTestCache]);
+                if (arg5 == null) {
+                  final t17 = dynamicCall(dispatchTarget, [null, null, unresolved_SubtypeTestCache]);
+                  goto block_27;
+                } else if ((arg5 >> 4 & 1) != 0) {
+                  goto block_25;
+                } else {
+                  goto block_27;
+                }
+              }
+            }
+          } else if ((local_16.f11.f11 & 1) == 0) {
+            goto block_16;
+          } else {
+            final t18 = dynamicCall(dispatchTarget, [null, null, unresolved_SubtypeTestCache]);
+            if (arg5 == null) {
+              final t19 = dynamicCall(dispatchTarget, [null, null, unresolved_SubtypeTestCache]);
+              goto block_18;
+            } else if ((arg5 >> 4 & 1) != 0) {
+              goto block_16;
+            } else {
+              goto block_18;
+            }
+          }
+        } else {
+          goto block_10;
+        }
+      } else {
+        goto block_7;
+      }
+    } else {
+      goto block_3;
+    }
+    // --- code omitted by the structured walk, shown verbatim ---
+    // orphan block 37 @ 0x9d5b4c
+    final t20 = StackOverflowStubWithoutFpuRegs(60);
+    goto block_1;
+  }
+
+
+  dynamic finishPickListSeparation__anonymous_closure__55f0d4() {
+    local_m8 = local_16.f11;
+    final t1 = TypeTestingStub_Map(null, null, null);
+    return Result(TypeArgs: unresolved_Map, null, null)..f15 = local_m8..f11 = unresolved_Instance_5644;
+  }
+}
+
+
+// Library: package:vmstock/visitor/repository/visitor_repository.dart
+
+  dynamic getScheduledVisits_2cbe5c() {
+    local_m8 = null;
+    local_m16 = arg0;
+    local_m24 = arg1;
+    local_m32 = arg2;
+    block_1:;
+    final t1 = sub_225d0(arg1, arg2, arg0);
+    if (THR.field_table_values.f9592 != THR.f144) {
+      block_3:;
+      stack_sp = THR.field_table_values.f9592;
+      stack_p8 = TypeArgs: unresolved_Config;
+      final t2 = _GetItImplementation.call(arg1, arg2, arg0);
+      final DateFormat t3 = DateFormat(arg1, arg2, arg0);
+      local_m40 = t3;
+      final t4 = new DateFormat(t3, "yyyy-MM-dd", arg0);
+      local_m24 = DateFormat.format(local_m40, local_m24, arg0);
+      final DateFormat t6 = DateFormat(local_m40, local_m24, arg0);
+      local_m40 = t6;
+      final t7 = new DateFormat(t6, "yyyy-MM-dd", arg0);
+      local_m32 = DateFormat.format(local_m40, local_m32, arg0);
+      stack_sp = AllocateArray(null, 12, arg0)..f15 = "access_token"..f19 = local_m16.f11.f51..f23 = "start_date"..f27 = local_m24..f31 = "end_date"..f35 = local_m32;
+      stack_p8 = unresolved_TypeArguments;
+      local_m40 = new Map._fromLiteral(local_m16, local_m24, local_m32);
+      if (THR.field_table_values.f9648 != THR.f144) {
+        block_5:;
+        local_m48 = THR.field_table_values.f9648;
+        stack_sp = AllocateArray(null, 8, local_m32)..f15 = "[getScheduledVisits] requesting start_date="..f19 = local_m24..f23 = " end_date="..f27 = local_m32;
+        final t12 = _StringBase._interpolate(local_m32, 8, local_m32);
+        stack_sp = t12;
+        stack_p8 = local_m48.f11;
+        final t13 = dynamicCall(indirectTarget_x2, [t12, local_m48.f11.f31, local_m32]);
+        local_m24 = local_m16.f15;
+        local_m32 = VisitorRepository.get:visitorUrl(local_m16, local_m16.f15, local_m32);
+        final t15 = AllocateArray(null, 4, local_m32)..f15 = local_m32..f19 = "/scheduled_visits";
+        stack_sp = t15;
+        local_m32 = _StringBase._interpolate(t15, 4, local_m32);
+        final t17 = getOptionsHeaders(t15, 4, local_m32);
+        stack_p24 = local_m24;
+        stack_p32 = null;
+        stack_p8 = t17;
+        stack_p16 = local_m32;
+        stack_sp = local_m40;
+        local_m24 = _MixinApplication399.get(t15, 4, local_m32);
+        final t19 = AllocateClosure(VisitorRepository.getScheduledVisits.unresolved_anonymous_closure, null, local_m32);
+        stack_p16 = local_m16;
+        stack_p24 = TypeArgs: unresolved_List_Schedule>;
+        stack_sp = t19;
+        stack_p8 = local_m24;
+        final t20 = _MixinApplication132.process(VisitorRepository.getScheduledVisits.unresolved_anonymous_closure, null, local_m32);
+        return sub_5e31c(VisitorRepository.getScheduledVisits.unresolved_anonymous_closure, null, local_m32);
+      } else {
+        final t21 = InitLateFinalStaticField(local_m16, _log, local_m32);
+        goto block_5;
+      }
+    } else {
+      final t22 = InitLateFinalStaticField(arg1, locator, arg0);
+      goto block_3;
+    }
+    // --- code omitted by the structured walk, shown verbatim ---
+    // orphan block 6 @ 0x742b3c
+    final t23 = StackOverflowStubWithoutFpuRegs(arg1, arg2, arg0);
+    goto block_1;
+  }
+
+
+  dynamic postRestock_2f9a24() {
+    local_m8 = null;
+    local_m16 = arg0;
+    local_m24 = arg1;
+    block_1:;
+    final t1 = sub_225d0();
+    if (THR.field_table_values.f9592 != THR.f144) {
+      block_3:;
+      stack_sp = THR.field_table_values.f9592;
+      stack_p8 = TypeArgs: unresolved_Config;
+      final t2 = _GetItImplementation.call();
+      stack_sp = AllocateArray(null, 4)..f15 = "access_token"..f19 = local_m16.f11.f51;
+      stack_p8 = unresolved_TypeArguments;
+      local_m32 = new Map._fromLiteral(local_m16, local_m16.f11, local_m16.f11.f51);
+      final counter = AllocateArray(null, 4, local_m16.f11.f51)..f15 = "checkpoint_id";
+      if (local_m24 == counter >> 1) {
+        block_5:;
+        counter.f19 = counter;
+        stack_sp = counter;
+        stack_p8 = unresolved_TypeArguments;
+        final t6 = new Map._fromLiteral(null, counter, local_m24);
+        local_m48 = t6;
+        local_m40 = local_m16.f15;
+        local_m56 = VisitorRepository.get:visitorUrl(local_m16, t6, local_m16.f15);
+        final t8 = AllocateArray(null, 4, local_m16.f15)..f15 = local_m56..f19 = "/restocks";
+        stack_sp = t8;
+        local_m56 = _StringBase._interpolate(t8, 4, local_m16.f15);
+        final t10 = getOptionsHeaders(t8, 4, local_m16.f15);
+        stack_p32 = local_m40;
+        stack_p40 = null;
+        stack_p16 = t10;
+        stack_p24 = local_m56;
+        stack_sp = local_m32;
+        stack_p8 = local_m48;
+        local_m32 = _MixinApplication399.post(t8, 4, local_m16.f15);
+        final t12 = AllocateClosure(VisitorRepository.postRestock.unresolved_anonymous_closure, null, local_m16.f15);
+        stack_p16 = local_m16;
+        stack_p24 = TypeArgs: unresolved_DateTime;
+        stack_sp = t12;
+        stack_p8 = local_m32;
+        final t13 = _MixinApplication132.process(VisitorRepository.postRestock.unresolved_anonymous_closure, null, local_m16.f15);
+        local_m16 = t13;
+        final t14 = sub_22378(t13, null, local_m16.f15);
+        return sub_5e31c(t13, null, local_m16.f15);
+      } else {
+        AllocateMintWithoutFpuRegs(null, counter, local_m24).f7 = local_m24;
+        goto block_5;
+      }
+    } else {
+      final t16 = InitLateFinalStaticField(arg0, locator);
+      goto block_3;
+    }
+    // --- code omitted by the structured walk, shown verbatim ---
+    // orphan block 6 @ 0x77062c
+    final t17 = StackOverflowStubWithoutFpuRegs();
+    goto block_1;
+  }
+
+
+  dynamic patchVisit_2fb87c() {
+    local_m8 = null;
+    local_m16 = arg0;
+    local_m24 = arg1;
+    local_m32 = arg2;
+    block_1:;
+    final t1 = sub_225d0();
+    final t2 = CommonRepository.get:config(local_m16);
+    stack_sp = AllocateArray(null, 4)..f15 = "access_token"..f19 = local_m16.f11.f51;
+    stack_p8 = unresolved_TypeArguments;
+    final t4 = new Map._fromLiteral(local_m16, local_m16.f11, local_m16.f11.f51);
+    local_m48 = t4;
+    local_m40 = local_m16.f15;
+    local_m56 = VisitorRepository.get:visitorUrl(local_m16, t4, local_m16.f15);
+    final accumulator = AllocateArray(null, 6, local_m16.f15)..f15 = local_m56..f19 = "/scheduled_visits/";
+    if (local_m24 == local_m56 >> 1) {
+      block_3:;
+      accumulator.f23 = local_m56;
+      stack_sp = accumulator;
+      local_m56 = _StringBase._interpolate(null, accumulator, local_m24);
+      final t8 = getOptionsHeaders(null, accumulator, local_m24);
+      stack_p32 = local_m40;
+      stack_p40 = null;
+      stack_p16 = local_m32;
+      stack_p24 = local_m56;
+      stack_sp = local_m48;
+      stack_p8 = t8;
+      local_m32 = _MixinApplication399.patch(null, accumulator, local_m24);
+      final t10 = AllocateClosure(VisitorRepository.patchVisit.unresolved_anonymous_closure, null, local_m24);
+      stack_p16 = local_m16;
+      stack_p24 = unresolved_TypeArguments;
+      stack_sp = t10;
+      stack_p8 = local_m32;
+      final t11 = _MixinApplication132.process(VisitorRepository.patchVisit.unresolved_anonymous_closure, null, local_m24);
+      local_m16 = t11;
+      final t12 = sub_22378(t11, null, local_m24);
+      return sub_5e31c(t11, null, local_m24);
+    } else {
+      AllocateMintWithoutFpuRegs(null, accumulator, local_m24).f7 = local_m24;
+      goto block_3;
+    }
+    // --- code omitted by the structured walk, shown verbatim ---
+    // orphan block 4 @ 0x77243c
+    final t14 = StackOverflowStubWithoutFpuRegs(null, accumulator, local_m24);
+    goto block_1;
+  }
+
+
+  dynamic postVisitPhoto_331a20() {
+    local_m8 = null;
+    local_m24 = arg1;
+    local_m40 = arg3;
+    local_m16 = accumulator;
+    local_m32 = arg2;
+    local_m48 = arg4;
+    local_m56 = arg5;
+    block_1:;
+    final t1 = sub_225d0(arg5, arg3, arg2, accumulator);
+    if (THR.field_table_values.f9592 != THR.f144) {
+      block_3:;
+      stack_sp = THR.field_table_values.f9592;
+      stack_p8 = TypeArgs: unresolved_Config;
+      final t2 = _GetItImplementation.call(arg5, arg3, arg2, accumulator);
+      stack_sp = AllocateArray(null, 4, arg2, accumulator)..f15 = "access_token"..f19 = local_m16.f11.f51;
+      stack_p8 = unresolved_TypeArguments;
+      local_m64 = new Map._fromLiteral(local_m16, local_m16.f11, local_m16.f11.f51, accumulator);
+      final t5 = AllocateArray(null, 4, local_m16.f11.f51, accumulator);
+      local_m72 = t5;
+      t5.f15 = "visit_photo";
+      final flag = AllocateArray(null, 20, local_m16.f11.f51, accumulator)..f15 = "checkpoint_id";
+      if (local_m24 == flag >> 1) {
+        block_5:;
+        *((flag + 19)) = flag;
+        if ((flag & 1) == 0) {
+          block_8:;
+          flag.f23 = "furniture_type_id";
+          if (local_m32 == flag >> 1) {
+            block_10:;
+            *((flag + 27)) = flag;
+            if ((flag & 1) == 0) {
+              block_13:;
+              flag.f31 = "identification";
+              *((flag + 35)) = local_m40;
+              if ((local_m40 & 1) == 0) {
+                block_16:;
+                flag.f39 = "moment";
+                flag.f43 = ((local_m48 & 16) != 0 ? 1 : 0) << 1;
+                flag.f47 = "image_data";
+                *((flag + 51)) = local_m56;
+                if ((local_m56 & 1) == 0) {
+                  block_19:;
+                  stack_sp = flag;
+                  stack_p8 = TypeArgs: unresolved_String__Object;
+                  *((local_m72 + 19)) = new Map._fromLiteral(flag, flag, local_m32, accumulator);
+                  if ((t7 & 1) == 0) {
+                    block_22:;
+                    stack_sp = local_m72;
+                    stack_p8 = unresolved_TypeArguments;
+                    final t8 = new Map._fromLiteral(local_m72, flag, local_m32, accumulator);
+                    local_m48 = t8;
+                    local_m40 = local_m16.f15;
+                    local_m56 = VisitorRepository.get:visitorUrl(local_m16, t8, local_m16.f15, accumulator);
+                    final t10 = AllocateArray(null, 4, local_m16.f15, accumulator)..f15 = local_m56..f19 = "/visit_photos";
+                    stack_sp = t10;
+                    local_m56 = _StringBase._interpolate(t10, 4, local_m16.f15, accumulator);
+                    final t12 = getOptionsHeaders(t10, 4, local_m16.f15, accumulator);
+                    stack_p32 = local_m40;
+                    stack_p40 = null;
+                    stack_p16 = t12;
+                    stack_p24 = local_m56;
+                    stack_sp = local_m64;
+                    stack_p8 = local_m48;
+                    local_m40 = _MixinApplication399.post(t10, 4, local_m16.f15, accumulator);
+                    final t14 = AllocateClosure(VisitorRepository.postVisitPhoto.unresolved_anonymous_closure, null, local_m16.f15, accumulator);
+                    stack_p16 = local_m16;
+                    stack_p24 = TypeArgs: unresolved_Map;
+                    stack_sp = t14;
+                    stack_p8 = local_m40;
+                    final t15 = _MixinApplication132.process(VisitorRepository.postVisitPhoto.unresolved_anonymous_closure, null, local_m16.f15, accumulator);
+                    local_m16 = t15;
+                    final t16 = sub_22378(t15, null, local_m16.f15, accumulator);
+                    return sub_5e31c(t15, null, local_m16.f15, accumulator);
+                  } else {
+                    goto block_22;
+                  }
+                } else {
+                  goto block_19;
+                }
+              } else {
+                goto block_16;
+              }
+            } else {
+              goto block_13;
+            }
+          } else {
+            AllocateMintWithoutFpuRegs(flag, flag, local_m32, accumulator).f7 = local_m32;
+            goto block_10;
+          }
+        } else {
+          goto block_8;
+        }
+      } else {
+        AllocateMintWithoutFpuRegs(null, flag, local_m24, accumulator).f7 = local_m24;
+        goto block_5;
+      }
+    } else {
+      final t19 = InitLateFinalStaticField(arg5, locator, arg2, accumulator);
+      goto block_3;
+    }
+    // --- code omitted by the structured walk, shown verbatim ---
+    // orphan block 7 @ 0x7a85c0
+    final t20 = ArrayWriteBarrier(arg5, arg3, arg2, accumulator);
+    goto block_8;
+    // orphan block 12 @ 0x7a8608
+    final t21 = ArrayWriteBarrier(arg5, arg3, arg2, accumulator);
+    goto block_13;
+    // orphan block 15 @ 0x7a863c
+    final t22 = ArrayWriteBarrier(arg5, arg3, arg2, accumulator);
+    goto block_16;
+    // orphan block 18 @ 0x7a868c
+    final t23 = ArrayWriteBarrier(arg5, arg3, arg2, accumulator);
+    goto block_19;
+    // orphan block 21 @ 0x7a86c0
+    final t24 = ArrayWriteBarrier(arg5, arg3, arg2, accumulator);
+    goto block_22;
+    // orphan block 23 @ 0x7a8788
+    final t25 = StackOverflowStubWithoutFpuRegs(arg5, arg3, arg2, accumulator);
+    goto block_1;
+  }
+
+
+
+// Library: package:vmstock/common/states/session.dart
+
+  dynamic restoreIfNeeded_2fba9c() {
+    // null-safety: nullable variables: device_385bbc, local_m32, t10, visitorAuthToken_385a74
+      local_m8 = null;
+      local_m16 = arg0;
+      block_1:;
+      final t1 = sub_225d0();
+      if (local_m16.visitorAuthToken_385a74 != null) {
+        block_3:;
+        return sub_220a4(local_m16);
+      } else if (local_m16.separationAuthToken_385ac4 == null) {
+        final t2 = SharedPreferences.getInstance(local_m16);
+        local_m24 = t2;
+        final t3 = sub_22378(t2);
+        local_m24 = t3;
+        local_m16.visitorAuthToken_385a74 = SharedPreferences.getString(t3, "visitor_access_token");
+        block_6:;
+        local_m16.separationAuthToken_385ac4 = SharedPreferences.getString(local_m24, "stock_access_token", local_m16);
+        block_8:;
+        local_m16.operator_385b14 = SharedPreferences.getString(local_m24, "operator", local_m16);
+        block_10:;
+        if (local_m16.device_385bbc != null) {
+          block_21:;
+          final t7 = ChangeNotifier.notifyListeners(local_m16, "operator", local_m16);
+          return sub_220a4(local_m16, "operator", local_m16);
+        } else {
+          final t9 = DeviceInfoPlugin.get:androidInfo(new DeviceInfoPlugin(local_m16, "operator", local_m16), "operator", local_m16);
+          local_m24 = t9;
+          final t10 = sub_22378(t9, "operator", local_m16);
+          local_m32 = t10;
+          local_m16.f35 = t10;
+          block_13:;
+          if (t10 != null) {
+            block_16:;
+            local_m24 = t10.f15;
+            final accumulator = AllocateArray(null, 6, local_m16)..f15 = local_m24..f19 = " ";
+            if (local_m32 != null) {
+              block_19:;
+              accumulator.f23 = local_m32.f19;
+              stack_sp = accumulator;
+              local_m16.device_385bbc = _StringBase._interpolate(accumulator, local_m32.f19, local_m16);
+              goto block_21;
+            } else {
+              goto block_19;
+            }
+          } else {
+            goto block_16;
+          }
+        }
+      } else {
+        goto block_3;
+      }
+      // --- code omitted by the structured walk, shown verbatim ---
+      // orphan block 5 @ 0x7725b0
+      final t13 = sub_b5735c(local_m16);
+      goto block_6;
+      // orphan block 7 @ 0x7725e0
+      final t14 = sub_b5735c(local_m16);
+      goto block_8;
+      // orphan block 9 @ 0x772610
+      final t15 = sub_b5731c(local_m16);
+      goto block_10;
+      // orphan block 12 @ 0x772660
+      final t16 = sub_b5735c(local_m16);
+      goto block_13;
+      // orphan block 20 @ 0x7726e8
+      final t17 = sub_b5731c(local_m16);
+      goto block_21;
+      // orphan block 22 @ 0x7726f8
+      final t18 = StackOverflowStubWithoutFpuRegs(local_m16);
+      goto block_1;
+  }
+
+
+
+// Library: package:vmstock/common/services/qr_code_service.dart
+
+  dynamic isValidQrCode_389f0c() {
+    // null-safety: nullable variables: local_m24
+      local_m8 = accumulator;
+      local_m16 = arg1;
+      local_m24 = arg2;
+      block_1:;
+      final t1 = dispatchCall(selector: 4095, [arg2, "https"]);
+      if ((t1 >> 4 & 1) == 0) {
+        block_3:;
+        block_5:;
+        local_m8 = local_m24;
+        if (local_m24 == null) {
+          return Result(null, unresolved_Instance_5643, local_m24, accumulator)..f23 = "N\xe3o foi poss\xedvel ler o QR Code"..f11 = unresolved_Instance_5644..f19 = unresolved_Instance_5643;
+        } else {
+          final t3 = dispatchCall(selector: 4095, [local_m24, "http", local_m24]);
+          if ((t3 >> 4 & 1) == 0) {
+            block_8:;
+            final t4 = dispatchCall(selector: 4095, [local_m8, "access_token", local_m8]);
+            if ((t4 >> 4 & 1) != 0) {
+              block_10:;
+              return Result(null, "access_token", local_m8, accumulator)..f23 = "O QR Code \xe9 inv\xe1lido"..f11 = unresolved_Instance_5644..f19 = unresolved_Instance_5643;
+            } else {
+              return Result(null, "access_token", local_m8, accumulator)..f15 = local_m8..f11 = unresolved_Instance_5644;
+            }
+          } else {
+            final t7 = dispatchCall(selector: 4095, [local_m8, "https", local_m8]);
+            if ((t7 >> 4 & 1) != 0) {
+              goto block_10;
+            } else {
+              goto block_8;
+            }
+          }
+        }
+      } else {
+        final t8 = dispatchCall(selector: 4095, [local_m24, "http", local_m24]);
+        if ((t8 >> 4 & 1) != 0) {
+          final t9 = QRCodeService.getDecodedString(local_m8, local_m16, local_m24, accumulator);
+          goto block_5;
+        } else {
+          goto block_3;
+        }
+      }
+      // --- code omitted by the structured walk, shown verbatim ---
+      // orphan block 12 @ 0x800b40
+      final t10 = StackOverflowStubWithoutFpuRegs(arg2, "https", local_m24, accumulator);
+      goto block_1;
+  }
+
+
+  dynamic getDecodedString_38a0c8() {
+    // 1 try region(s) recovered from PcDescriptors + ExceptionHandlers:
+    //   try #0: PCs in [0x800b70, 0x800c64) -> catch (e) at 0x800b9c catch_all
+    // NOTE ranges are block-aligned LOWER BOUNDS. PcDescriptors only mark call
+    // sites, so a raw range can be one instruction; it is widened to whole basic
+    // blocks (sound: a block has one entry). A try may therefore cover less than
+    // the source's, and nested trys can merge, so region count != try-block count.
+    // Handler code is emitted inside the catch; it is suppressed at its
+    // natural CFG position to avoid duplication.
+    local_m96 = arg2;
+    local_m88 = arg1;
+    try {
+      block_1:;
+      final t1 = Base64Codec.decode(unresolved_Instance_5167, arg2, arg1);
+      local_m104 = t1;
+      final result = Utf8Codec.decode(unresolved_Instance_5169, t1, arg1);
+      return result;
+    } catch (e) {
+      // [still in try #0 -> catch (e) at 0x800b9c]
+      local_m96 = result;
+      final t3 = ScaffoldMessenger.of(local_m88, t1, arg1);
+      local_m88 = t3;
+      if ((local_m96 & 1) == 0) {
+        // [still in try #0 -> catch (e) at 0x800b9c]
+        block_4:;
+        stack_sp = local_m96;
+        local_m96 = dispatchCall([t3, 60, arg1]);
+        final Text accumulator = Text(t3, 60, arg1);
+        local_m104 = accumulator;
+        accumulator.f11 = local_m96;
+        final Duration t6 = Duration(accumulator, 60, arg1);
+        local_m96 = t6;
+        t6.f7 = 2000000;
+        final t8 = ScaffoldMessengerState.showSnackBar(local_m88, SnackBar(t6, 60, arg1)..f11 = local_m104..f63 = local_m96..f83 = unresolved_Instance_6000..f67 = false, arg1);
+        return null;
+      } else {
+        // [still in try #0 -> catch (e) at 0x800b9c]
+        goto block_4;
+      }
+    }
+    // --- code omitted by the structured walk, shown verbatim ---
+    // orphan block 5 @ 0x800c5c
+    // [still in try #0 -> catch (e) at 0x800b9c]
+    final t9 = StackOverflowStubWithoutFpuRegs(t3, 60, arg1);
+    goto block_1;
+  }
+}
+
+
+// Library: package:vmstock/common/utils/sockets.dart
+
+  dynamic _createSocket_1547430811_32a0fc() {
+    local_m8 = arg1;
+    block_1:;
+    final t1 = AllocateArray(null, 12);
+    local_m16 = t1;
+    t1.f15 = "transports";
+    final t2 = AllocateArray(null, 2);
+    local_m24 = t2;
+    t2.f15 = "websocket";
+    final result = AllocateGrowableArray(TypeArgs: unresolved_String, 2)..f15 = local_m24..f11 = 2;
+    local_m16.f19 = result;
+    local_m16.f23 = "autoConnect";
+    local_m16.f27 = false;
+    local_m16.f31 = "reconnection";
+    local_m16.f35 = false;
+    stack_sp = local_m16;
+    stack_p8 = unresolved_TypeArguments;
+    return _lookup(local_m8, new Map._fromLiteral(result, 2));
+    // --- code omitted by the structured walk, shown verbatim ---
+    // orphan block 2 @ 0x7a0c44
+  }

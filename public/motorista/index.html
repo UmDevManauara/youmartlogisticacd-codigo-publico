@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#102c2b" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="icon.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Youmart Motorista</title>
+  </head>
+  <body>
+    <main id="app">
+      <div class="loading">
+        <img src="icon.svg" alt="" />
+        <p>Conectando sua rota…</p>
+      </div>
+    </main>
+    <dialog id="scanner" aria-labelledby="scanner-title">
+      <div class="scanner-heading">
+        <h2 id="scanner-title">Registrar caixa</h2>
+        <button
+          type="button"
+          class="secondary scanner-close"
+          id="close-scan"
+          aria-label="Fechar leitor"
+          autofocus
+        >
+          ×
+        </button>
+      </div>
+      <div id="scan-progress" class="scan-progress" role="status" hidden>
+        <span class="scan-progress-check" aria-hidden="true"
+          ><svg viewBox="0 0 48 48"><path d="m12 24 8 8 16-17" /></svg
+        ></span>
+        <strong id="scan-progress-count"></strong>
+      </div>
+      <div id="camera-reader">
+        <div class="scan-viewport">
+          <video autoplay playsinline muted></video>
+          <div id="scan-success" aria-hidden="true" hidden>
+            <svg viewBox="0 0 48 48"><path d="m12 24 8 8 16-17" /></svg>
+          </div>
+        </div>
+        <button type="button" class="secondary" id="manual-mode">Digitar manualmente</button>
+      </div>
+      <p id="scan-hint" role="status">Aponte para o QR Code da etiqueta.</p>
+      <button type="button" id="retry-store-scan" class="secondary" hidden>Tentar novamente</button>
+      <form id="manual" hidden>
+        <label
+          >Código da caixa<input
+            name="code"
+            autocomplete="off"
+            autocapitalize="characters"
+            spellcheck="false"
+            enterkeyhint="done"
+            required
+            maxlength="100" /></label
+        ><button>Registrar código</button>
+      </form>
+      <button type="button" class="secondary" id="camera-mode" hidden>Voltar para a câmera</button>
+    </dialog>
+    <dialog id="workflow" aria-labelledby="workflow-title"></dialog>
+    <div id="scan-feedback" role="status" hidden></div>
+    <dialog id="notice">
+      <div id="notice-content"></div>
+      <button id="close-notice">Entendi</button>
+    </dialog>
+    <script src="modal-scroll.js"></script>
+    <script src="../pwa-progress.js"></script>
+    <script src="app.js" type="module"></script>
+  </body>
+</html>

@@ -1,0 +1,392 @@
+[
+  {
+    "category_id": 56421,
+    "category_name": "Bebidas Não Álcoolicas",
+    "good_id": 1993984
+  },
+  {
+    "category_id": 56421,
+    "category_name": "Bebidas Não Álcoolicas",
+    "good_id": 1993985
+  },
+  {
+    "category_id": 56420,
+    "category_name": "Bebidas Álcoolicas",
+    "good_id": 1993991
+  },
+  {
+    "category_id": 56421,
+    "category_name": "Bebidas Não Álcoolicas",
+    "good_id": 1994001
+  },
+  {
+    "category_id": 56421,
+    "category_name": "Bebidas Não Álcoolicas",
+    "good_id": 1994009
+  },
+  {
+    "category_id": 292629,
+    "category_name": "Limpeza Geral",
+    "good_id": 1994043
+  },
+  {
+    "category_id": 292629,
+    "category_name": "Limpeza Geral",
+    "good_id": 1994047
+  },
+  {
+    "category_id": 291027,
+    "category_name": "Mercearia Salgada",
+    "good_id": 1994064
+  },
+  {
+    "category_id": 291029,
+    "category_name": "Massas ",
+    "good_id": 1994082
+  },
+  {
+    "category_id": 291013,
+    "category_name": "Matinal",
+    "good_id": 1994088
+  },
+  {
+    "category_id": 292628,
+    "category_name": "Mercearia Seca",
+    "good_id": 1994090
+  },
+  {
+    "category_id": 292633,
+    "category_name": "Molhos",
+    "good_id": 1994092
+  },
+  {
+    "category_id": 292633,
+    "category_name": "Molhos",
+    "good_id": 1994099
+  },
+  {
+    "category_id": 291013,
+    "category_name": "Matinal",
+    "good_id": 1994106
+  },
+  {
+    "category_id": 377640,
+    "category_name": "Temperos e Condimentos ",
+    "good_id": 1994132
+  },
+  {
+    "category_id": 56425,
+    "category_name": "Mercearia Doce",
+    "good_id": 1994142
+  },
+  {
+    "category_id": 56425,
+    "category_name": "Mercearia Doce",
+    "good_id": 1994156
+  },
+  {
+    "category_id": 56425,
+    "category_name": "Mercearia Doce",
+    "good_id": 1994157
+  },
+  {
+    "category_id": 56426,
+    "category_name": "Snacks",
+    "good_id": 1994158
+  },
+  {
+    "category_id": 56426,
+    "category_name": "Snacks",
+    "good_id": 1994159
+  },
+  {
+    "category_id": 56426,
+    "category_name": "Snacks",
+    "good_id": 1994160
+  },
+  {
+    "category_id": 56426,
+    "category_name": "Snacks",
+    "good_id": 1994162
+  },
+  {
+    "category_id": 56425,
+    "category_name": "Mercearia Doce",
+    "good_id": 1994163
+  },
+  {
+    "category_id": 56426,
+    "category_name": "Snacks",
+    "good_id": 1994168
+  },
+  {
+    "category_id": 56426,
+    "category_name": "Snacks",
+    "good_id": 1994170
+  },
+  {
+    "category_id": 56425,
+    "category_name": "Mercearia Doce",
+    "good_id": 4027572
+  },
+  {
+    "category_id": 291027,
+    "category_name": "Mercearia Salgada",
+    "good_id": 4644409
+  },
+  {
+    "category_id": 56425,
+    "category_name": "Mercearia Doce",
+    "good_id": 4875602
+  },
+  {
+    "category_id": 291022,
+    "category_name": "Descartavel",
+    "good_id": 5668305
+  },
+  {
+    "category_id": 291013,
+    "category_name": "Matinal",
+    "good_id": 6139949
+  },
+  {
+    "category_id": 291013,
+    "category_name": "Matinal",
+    "good_id": 7829489
+  },
+  {
+    "category_id": 56425,
+    "category_name": "Mercearia Doce",
+    "good_id": 7884633
+  },
+  {
+    "category_id": 56425,
+    "category_name": "Mercearia Doce",
+    "good_id": 7884658
+  },
+  {
+    "category_id": 56425,
+    "category_name": "Mercearia Doce",
+    "good_id": 7884663
+  },
+  {
+    "category_id": 291029,
+    "category_name": "Massas ",
+    "good_id": 7899856
+  },
+  {
+    "category_id": 291029,
+    "category_name": "Massas ",
+    "good_id": 7899865
+  },
+  {
+    "category_id": 56426,
+    "category_name": "Snacks",
+    "good_id": 8135318
+  },
+  {
+    "category_id": 56426,
+    "category_name": "Snacks",
+    "good_id": 8135321
+  },
+  {
+    "category_id": 56426,
+    "category_name": "Snacks",
+    "good_id": 8135334
+  },
+  {
+    "category_id": 56426,
+    "category_name": "Snacks",
+    "good_id": 8137927
+  },
+  {
+    "category_id": 56425,
+    "category_name": "Mercearia Doce",
+    "good_id": 8227677
+  },
+  {
+    "category_id": 56421,
+    "category_name": "Bebidas Não Álcoolicas",
+    "good_id": 8797576
+  },
+  {
+    "category_id": 56426,
+    "category_name": "Snacks",
+    "good_id": 9421214
+  },
+  {
+    "category_id": 56426,
+    "category_name": "Snacks",
+    "good_id": 9442187
+  },
+  {
+    "category_id": 56426,
+    "category_name": "Snacks",
+    "good_id": 9442193
+  },
+  {
+    "category_id": 291013,
+    "category_name": "Matinal",
+    "good_id": 10062197
+  },
+  {
+    "category_id": 56425,
+    "category_name": "Mercearia Doce",
+    "good_id": 10062201
+  },
+  {
+    "category_id": 56423,
+    "category_name": "Perfumaria/Higiene",
+    "good_id": 10688458
+  },
+  {
+    "category_id": 56426,
+    "category_name": "Snacks",
+    "good_id": 10835878
+  },
+  {
+    "category_id": 56425,
+    "category_name": "Mercearia Doce",
+    "good_id": 13708263
+  },
+  {
+    "category_id": 127788,
+    "category_name": "Pet",
+    "good_id": 16797856
+  },
+  {
+    "category_id": 127788,
+    "category_name": "Pet",
+    "good_id": 16797962
+  },
+  {
+    "category_id": 291022,
+    "category_name": "Descartavel",
+    "good_id": 17107058
+  },
+  {
+    "category_id": 291013,
+    "category_name": "Matinal",
+    "good_id": 17527273
+  },
+  {
+    "category_id": 56423,
+    "category_name": "Perfumaria/Higiene",
+    "good_id": 17809767
+  },
+  {
+    "category_id": 291027,
+    "category_name": "Mercearia Salgada",
+    "good_id": 17974005
+  },
+  {
+    "category_id": 56420,
+    "category_name": "Bebidas Álcoolicas",
+    "good_id": 18815146
+  },
+  {
+    "category_id": 56420,
+    "category_name": "Bebidas Álcoolicas",
+    "good_id": 18815234
+  },
+  {
+    "category_id": 56425,
+    "category_name": "Mercearia Doce",
+    "good_id": 23222337
+  },
+  {
+    "category_id": 56425,
+    "category_name": "Mercearia Doce",
+    "good_id": 23416982
+  },
+  {
+    "category_id": 56420,
+    "category_name": "Bebidas Álcoolicas",
+    "good_id": 25159107
+  },
+  {
+    "category_id": 56420,
+    "category_name": "Bebidas Álcoolicas",
+    "good_id": 28084510
+  },
+  {
+    "category_id": 291021,
+    "category_name": "Lava Roupa",
+    "good_id": 28646340
+  },
+  {
+    "category_id": 56420,
+    "category_name": "Bebidas Álcoolicas",
+    "good_id": 31463019
+  },
+  {
+    "category_id": 56421,
+    "category_name": "Bebidas Não Álcoolicas",
+    "good_id": 31671675
+  },
+  {
+    "category_id": 76925,
+    "category_name": "Congelados/Frios",
+    "good_id": 35872199
+  },
+  {
+    "category_id": 56425,
+    "category_name": "Mercearia Doce",
+    "good_id": 36072568
+  },
+  {
+    "category_id": 292628,
+    "category_name": "Mercearia Seca",
+    "good_id": 39838310
+  },
+  {
+    "category_id": 56420,
+    "category_name": "Bebidas Álcoolicas",
+    "good_id": 40123166
+  },
+  {
+    "category_id": 221227,
+    "category_name": "Saudabilidade",
+    "good_id": 40123450
+  },
+  {
+    "category_id": 56426,
+    "category_name": "Snacks",
+    "good_id": 44541445
+  },
+  {
+    "category_id": 56426,
+    "category_name": "Snacks",
+    "good_id": 44541474
+  },
+  {
+    "category_id": 56426,
+    "category_name": "Snacks",
+    "good_id": 44541478
+  },
+  {
+    "category_id": 56426,
+    "category_name": "Snacks",
+    "good_id": 46325140
+  },
+  {
+    "category_id": 56426,
+    "category_name": "Snacks",
+    "good_id": 46325148
+  },
+  {
+    "category_id": 56426,
+    "category_name": "Snacks",
+    "good_id": 46325171
+  },
+  {
+    "category_id": 56425,
+    "category_name": "Mercearia Doce",
+    "good_id": 46326261
+  },
+  {
+    "category_id": 292633,
+    "category_name": "Molhos",
+    "good_id": 46326665
+  }
+]

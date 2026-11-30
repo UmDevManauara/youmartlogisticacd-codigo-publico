@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt-BR">
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" /><meta
+    name="theme-color"
+    content="#102c2b"
+  /><link rel="manifest" href="manifest.webmanifest" /><link rel="icon" href="icon.svg" /><title>
+    Instalar Youmart Motorista</title
+  ><style>
+    body {
+      font: 17px system-ui;
+      background: #f4f7f6;
+      color: #15332f;
+      margin: 0;
+      min-height: 100dvh;
+      display: grid;
+      place-items: center;
+    }
+    main {
+      max-width: 360px;
+      padding: 32px;
+      text-align: center;
+    }
+    img {
+      width: 96px;
+    }
+    button {
+      font: inherit;
+      background: #087c6b;
+      color: white;
+      border: 0;
+      border-radius: 16px;
+      padding: 18px;
+      width: 100%;
+      cursor: pointer;
+    }
+    p {
+      line-height: 1.6;
+      color: #536763;
+    }
+    small {
+      display: block;
+      margin-top: 24px;
+    }
+  </style>
+  <main>
+    <img src="icon.svg" alt="" />
+    <h1>Youmart Motorista</h1>
+    <p>Sua rota, coleta de caixas e entregas em um só aplicativo.</p>
+    <button id="install" hidden>Instalar aplicativo</button>
+    <p id="help">
+      No Chrome, abra o menu ⋮ e toque em <strong>Instalar aplicativo</strong> ou
+      <strong>Adicionar à tela inicial</strong>. No iPhone, use Compartilhar → Adicionar à Tela de
+      Início.
+    </p>
+    <small id="status">Depois de instalar, abra o ícone Motorista e entre com seu acesso.</small>
+  </main>
+  <script>
+    let promptInstall;
+    const btn = document.querySelector("#install");
+    navigator.serviceWorker?.register("sw.js", { scope: "/motorista/" });
+    addEventListener("beforeinstallprompt", (e) => {
+      e.preventDefault();
+      promptInstall = e;
+      btn.hidden = false;
+    });
+    btn.onclick = async () => {
+      await promptInstall.prompt();
+      const r = await promptInstall.userChoice;
+      if (r.outcome === "accepted")
+        document.querySelector("#status").textContent =
+          "Instalado. Abra o ícone Motorista na tela inicial.";
+    };
+    addEventListener("appinstalled", () => {
+      btn.hidden = true;
+      document.querySelector("#status").textContent =
+        "Instalado. Abra o ícone Motorista na tela inicial.";
+    });
+  </script>
+</html>

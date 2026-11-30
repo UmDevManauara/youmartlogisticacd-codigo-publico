@@ -1,0 +1,51 @@
+{
+  "date": "2026-10-19",
+  "app": {
+    "package": "br.com.vertitecnologia.vmpay.stock",
+    "version": "1.3.2",
+    "framework": "Flutter / Dart 3.12.0 android_arm64"
+  },
+  "method": "Static extraction of printable strings from copied APK native libapp.so. No HTTP requests or app actions.",
+  "confirmed_strings": [
+    "https://vmpay.vertitecnologia.com.br/api/",
+    "v1/vmstock_app",
+    "/api/v1/vmstock_app/login/",
+    "/pick_lists",
+    "/pick_lists/",
+    "/start_separation",
+    "/finish_separation",
+    "/items",
+    "/items/",
+    "/cancel_items",
+    "stock_access_token",
+    "Authorization",
+    "Bearer",
+    "operator_id",
+    "separated_quantity",
+    "pick_list_items_id",
+    "pick_list_id",
+    "separate_status",
+    "startPickListSeparation",
+    "finishPickListSeparation",
+    "separateListItem",
+    "updateSeparatedQuantity",
+    "deleteSeparatedItem",
+    "SeparationSocketService",
+    "pick-list-separation"
+  ],
+  "inference": "App uses a dedicated VMstock API namespace and separation-specific operations. Public generic quantity PATCH is not equivalent to native finalization.",
+  "unconfirmed": [
+    "Full URL composition for each operation",
+    "HTTP methods",
+    "Request and response schemas",
+    "Exact mapping of field strings to requests",
+    "Whether public API token is accepted by VMstock namespace",
+    "Official authorization/support for third-party VMstock API integration"
+  ],
+  "next_step": "Obtain supported VMstock endpoint contract and credentials from VM, or inspect function-level native references / authorized request capture. Do not guess a production write payload.",
+  "sha256": {
+    "vmstock-1.3.2.apk": "3dfce981619046a1d8d9111e8231fc302a95663d8a88cdf5562083bf0cd60a8d",
+    "arm64.apk": "cb961989c327557dfeeefd47aa48d2ae65a6db843cfeb0b39498d3ed2860871f",
+    "libapp.so": "d4fbcb3a794ceb474710aa1cb528a71fea2b28551d47a02078deb402bd0df841"
+  }
+}

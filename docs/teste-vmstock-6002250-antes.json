@@ -1,0 +1,134 @@
+{
+  "date": "2026-10-19",
+  "location": {
+    "id": 182548,
+    "name": "Youmart CD"
+  },
+  "reference": {
+    "id": 6002250,
+    "machineId": 51634,
+    "installationId": 147025
+  },
+  "product": {
+    "id": 44541478,
+    "name": "Pipoca Mitoka Doce 15G",
+    "requested": 3,
+    "lineId": 1085247591,
+    "planogramItemId": 240038517
+  },
+  "observations": "Demanda de um produto criada com autorizacao do usuario. Total CD 397 inalterado; reserva 86 para 89 apos criacao. Aguardando separacao e finalizacao pelo usuario no VMstock. Nao aplicar abastecimento nesta etapa. Comparacao de dados nao identifica sozinha o endpoint usado pelo aplicativo.",
+  "snapshots": [
+    {
+      "created": "2026-10-19 13:44:56.35943+00",
+      "id": 1465,
+      "snapshot": {
+        "barcode": "7897412400039",
+        "category_id": 56426,
+        "created_at": "2026-09-07T13:17:25.000Z",
+        "external_id": null,
+        "id": 44541478,
+        "inventories": [
+          {
+            "committed_quantity": 86,
+            "distribution_center_id": 2313,
+            "total_quantity": 397
+          }
+        ],
+        "manufacturer_id": 290783,
+        "name": "Pipoca Mitoka Doce 15G",
+        "type": "Product",
+        "upc_code": "0039",
+        "updated_at": "2026-09-07T14:29:39.000Z",
+        "url": "https://vmpay.vertitecnologia.com.br/api/v1/storables/44541478"
+      },
+      "status_code": 200
+    },
+    {
+      "created": "2026-10-19 13:45:30.543332+00",
+      "id": 1467,
+      "snapshot": {
+        "created_at": "2026-10-19T13:45:34.000Z",
+        "distribution_center_id": 2313,
+        "group_id": 12332771,
+        "id": 6002250,
+        "items": [],
+        "notes": "TESTE CONTROLADO YOUMART CD - 19/10/2026 - API separacao - somente Pipoca Mitoka Doce 15G, 3 unidades - nao aplicar abastecimento durante teste",
+        "pending": true,
+        "planogram_id": 1231957,
+        "routes": [
+          {
+            "id": 6547,
+            "name": "Géssica"
+          }
+        ],
+        "separate_status": "pending",
+        "status": "confirmed",
+        "supply_category_id": 10095,
+        "updated_at": "2026-10-19T13:45:34.000Z"
+      },
+      "status_code": 201
+    },
+    {
+      "created": "2026-10-19 13:45:44.427342+00",
+      "id": 1468,
+      "snapshot": {
+        "created_at": "2026-10-19T13:45:34.000Z",
+        "distribution_center_id": 2313,
+        "group_id": 12332771,
+        "id": 6002250,
+        "items": [
+          {
+            "barcodes": [
+              "7897412400039"
+            ],
+            "good_id": 44541478,
+            "id": 1085247591,
+            "ignore_reason": null,
+            "ignored": false,
+            "planogram_item_id": 240038517,
+            "quantity": 3
+          }
+        ],
+        "notes": "TESTE CONTROLADO YOUMART CD - 19/10/2026 - API separacao - somente Pipoca Mitoka Doce 15G, 3 unidades - nao aplicar abastecimento durante teste",
+        "pending": true,
+        "planogram_id": 1231957,
+        "routes": [
+          {
+            "id": 6547,
+            "name": "Géssica"
+          }
+        ],
+        "separate_status": "pending",
+        "status": "confirmed",
+        "supply_category_id": 10095,
+        "updated_at": "2026-10-19T13:45:34.000Z"
+      },
+      "status_code": 200
+    },
+    {
+      "created": "2026-10-19 13:45:44.427342+00",
+      "id": 1469,
+      "snapshot": {
+        "barcode": "7897412400039",
+        "category_id": 56426,
+        "created_at": "2026-09-07T13:17:25.000Z",
+        "external_id": null,
+        "id": 44541478,
+        "inventories": [
+          {
+            "committed_quantity": 89,
+            "distribution_center_id": 2313,
+            "total_quantity": 397
+          }
+        ],
+        "manufacturer_id": 290783,
+        "name": "Pipoca Mitoka Doce 15G",
+        "type": "Product",
+        "upc_code": "0039",
+        "updated_at": "2026-09-07T14:29:39.000Z",
+        "url": "https://vmpay.vertitecnologia.com.br/api/v1/storables/44541478"
+      },
+      "status_code": 200
+    }
+  ]
+}

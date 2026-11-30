@@ -1,0 +1,69 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1790606947266,
+      "tag": "0000_demandas_contagem",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1790710951250,
+      "tag": "0001_demandas_partes_colaboradores",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1790714082328,
+      "tag": "0002_recontagem_cascade_origem",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1790773110181,
+      "tag": "0003_create_erros_app",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1790967617053,
+      "tag": "0004_create_indicadores_acuracidade",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1790969343775,
+      "tag": "0005_create_acuracidade_demandas",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1792422471269,
+      "tag": "0006_equipe_operacao_cd",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1792422672270,
+      "tag": "0007_equipe_operacoes_atomicas",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1792424802227,
+      "tag": "0008_pwa_cd",
+      "breakpoints": true
+    }
+  ]
+}
